@@ -272,6 +272,7 @@ extension GBDeviceServer {
             "本地 SessionID \(pending.localSessionID)，对端 SessionID \(cSessionID)",
             peer: pending.peer
         )
+        otaOnSessionEstablished(session)
         if pending.permission == GBStackConstants.aclPermissionAll {
             _ = syncUTC(utc, at: now)
         }

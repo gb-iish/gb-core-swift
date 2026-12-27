@@ -203,6 +203,7 @@ public final class GBDeviceServer {
     var sessions: [UInt16: SessionState] = [:]
     var pendingSession: PendingSession?
     var pendingAssociation: PendingAssociation?
+    var ota = GBOTAServerState()
     var cachedAttestResponse: CachedAssociationResponse?
     var cachedProvisionResponse: CachedAssociationResponse?
     var aclRecords: [GBACLRecord] = []
@@ -907,6 +908,24 @@ public final class GBDeviceServer {
                 handleTimedActionInvoke(data: data, context: context)
             case GBOpCode.netConfigRequest:
                 handleNetConfigRequest(data: data, context: context)
+            case GBOpCode.otaAvailableRequest, GBOpCode.otaProgressReport:
+                log(.debug, "业务", "忽略设备侧响应操作码", String(format: "0x%02X", opcode), peer: context.peer)
+            case GBOpCode.otaAvailableResponse:
+                handleOTAAvailableResponse(data: data, context: context)
+            case GBOpCode.otaVersionRequest:
+                handleOTAVersionRequest(data: data, context: context)
+            case GBOpCode.otaUpgradeRequest:
+                handleOTAUpgradeRequest(data: data, context: context)
+            case GBOpCode.otaStartRequest:
+                handleOTAStartRequest(data: data, context: context)
+            case GBOpCode.otaTransferRequest:
+                handleOTATransferRequest(data: data, context: context)
+            case GBOpCode.otaStatusRequest:
+                handleOTAStatusRequest(data: data, context: context)
+            case GBOpCode.otaVersionResponse, GBOpCode.otaUpgradeResponse,
+                 GBOpCode.otaStartResponse, GBOpCode.otaTransferResponse,
+                 GBOpCode.otaStatusResponse:
+                log(.debug, "OTA", "忽略设备侧 OTA 响应操作码", String(format: "0x%02X", opcode), peer: context.peer)
             case GBOpCode.netConfigResponse, GBOpCode.netConfigResult:
                 log(.debug, "业务", "忽略设备侧响应操作码", String(format: "0x%02X", opcode), peer: context.peer)
             case GBOpCode.sessionReq, GBOpCode.sessionRsp, GBOpCode.sessionFinish:
@@ -947,7 +966,8 @@ public final class GBDeviceServer {
              GBOpCode.timedPropertyWriteRequest, GBOpCode.actionInvokeRequest,
              GBOpCode.timedActionInvokeRequest, GBOpCode.sessionClose,
              GBOpCode.heartbeat, GBOpCode.assocDeleteNotify,
-             GBOpCode.netConfigRequest:
+             GBOpCode.netConfigRequest,
+             GBOpCode.otaAvailableRequest ... GBOpCode.otaStatusResponse:
             log(.warning, "安全", "该操作码需要已建立的加密会话，忽略", String(format: "0x%02X", opcode), peer: context.peer)
         case GBOpCode.pbkdfParamResp, GBOpCode.pake2, GBOpCode.pakeResult,
              GBOpCode.attestResp, GBOpCode.provisionResult, GBOpCode.sessionRsp,

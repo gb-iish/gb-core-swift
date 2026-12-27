@@ -43,6 +43,19 @@ public enum GBProtocolNames {
         case GBOpCode.timedActionInvokeRequest: return "0x5F TimedActionInvokeRequest"
         case GBOpCode.propertyReport: return "0x60 PropertyReport"
         case GBOpCode.eventReport: return "0x61 EventReport"
+        case GBOpCode.otaAvailableRequest: return "0x62 OtaAvailableReq"
+        case GBOpCode.otaAvailableResponse: return "0x63 OtaAvailableRsp"
+        case GBOpCode.otaVersionRequest: return "0x64 OtaVersionReq"
+        case GBOpCode.otaVersionResponse: return "0x65 OtaVersionRsp"
+        case GBOpCode.otaUpgradeRequest: return "0x66 OtaUpgradeReq"
+        case GBOpCode.otaUpgradeResponse: return "0x67 OtaUpgradeRsp"
+        case GBOpCode.otaStartRequest: return "0x68 OtaStartReq"
+        case GBOpCode.otaStartResponse: return "0x69 OtaStartRsp"
+        case GBOpCode.otaTransferRequest: return "0x6A OtaTransferReq"
+        case GBOpCode.otaTransferResponse: return "0x6B OtaTransferRsp"
+        case GBOpCode.otaProgressReport: return "0x6C OtaProgressReport"
+        case GBOpCode.otaStatusRequest: return "0x6D OtaStatusReq"
+        case GBOpCode.otaStatusResponse: return "0x6E OtaStatusRsp"
         case GBOpCode.unsupported: return "0xFF Unsupported"
         default: return String(format: "0x%02X Unknown", code)
         }
@@ -162,6 +175,66 @@ public enum GBProtocolNames {
         case 16: return "ASSOC_UNKNOWN"
         case 17: return "DHCP_TIMEOUT"
         case 18: return "DHCP_UNKNOWN"
+        default: return "UNKNOWN(\(code))"
+        }
+    }
+
+    public static func otaRetCode(_ code: UInt8) -> String {
+        switch code {
+        case 0: return "SUCCESS"
+        case 11: return "MISSING_PARAM"
+        case 12: return "VENDOR_NOT_FOUND"
+        case 13: return "PRODUCT_NOT_FOUND"
+        case 14: return "RESOURCE_NOT_FOUND"
+        case 15: return "UNAUTHORIZED"
+        case 16: return "SERVICE_UNAVAILABLE"
+        case 17: return "INTERNAL_ERROR"
+        case 18: return "REJECTED"
+        case 19: return "JOB_NOT_FOUND"
+        case 20: return "CONTEXT_MISMATCH"
+        case 21: return "OFFSET_ERROR"
+        case 22: return "PACKAGE_ERROR"
+        case 23: return "VERSION_NOT_FOUND"
+        case 24: return "NO_UPDATE"
+        case 25: return "IN_PROGRESS"
+        case 26: return "DEVICE_OFFLINE"
+        case 27: return "BRIDGE_SUBNET_FAIL"
+        case 28: return "LOW_BATTERY"
+        case 29: return "INSUFFICIENT_STORAGE"
+        case 30: return "HASH_MISMATCH"
+        case 31: return "DOWNLOAD_FAIL"
+        case 32: return "FLASH_WRITE_FAIL"
+        case 33: return "VERIFY_FAIL"
+        case 34: return "VERSION_INCOMPATIBLE"
+        case 35: return "ABORTED"
+        case 36: return "TIMEOUT"
+        case 37: return "NOT_SUPPORTED"
+        case 38: return "BUSY"
+        default: return "UNKNOWN(\(code))"
+        }
+    }
+
+    public static func otaHashAlgorithm(_ code: UInt8) -> String {
+        switch code {
+        case 1: return "SM3 (1)"
+        case 2: return "SHA256 (2)"
+        default: return "UNKNOWN(\(code))"
+        }
+    }
+
+    public static func otaReadyState(_ code: UInt8) -> String {
+        switch code {
+        case 0: return "NO (0)"
+        case 1: return "NOW (1)"
+        case 2: return "DELAY (2)"
+        default: return "UNKNOWN(\(code))"
+        }
+    }
+
+    public static func otaUpgradeStatus(_ code: UInt8) -> String {
+        switch code {
+        case 0: return "SUCCESS (0)"
+        case 1: return "FAILED (1)"
         default: return "UNKNOWN(\(code))"
         }
     }
@@ -493,6 +566,7 @@ public enum InspectorError: Error, LocalizedError, Equatable, CustomStringConver
     case encoding(String)
     case modelTransfer(String)
     case netConfig(code: UInt8)
+    case ota(code: UInt8)
     case cancelled
 
     public var errorDescription: String? { description }
@@ -520,6 +594,8 @@ public enum InspectorError: Error, LocalizedError, Equatable, CustomStringConver
         case .modelTransfer(let reason): return "Model transfer error: \(reason)"
         case .netConfig(let code):
             return "NetConfig failed: \(GBProtocolNames.netConfigRetCode(code)) (\(code))"
+        case .ota(let code):
+            return "OTA failed: \(GBProtocolNames.otaRetCode(code)) (\(code))"
         case .cancelled: return "Operation cancelled"
         }
     }

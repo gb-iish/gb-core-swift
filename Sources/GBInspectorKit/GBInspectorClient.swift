@@ -74,6 +74,11 @@ public final class GBInspectorClient: @unchecked Sendable {
     public var onEventReport: ((GBEventReport) -> Void)?
     public var onACLDeleteNotification: ((GBACLDeleteNotification) -> Void)?
     public var onSessionClosed: ((UInt8) -> Void)?
+    /// Device-initiated AvailableUpdateReq (0x62). Reply with
+    /// `respondOTAAvailable(txid:retCode:)`.
+    public var onOTAAvailable: ((GBOTAAvailableReport) -> Void)?
+    /// Unsolicited OTA progress / final result report (0x6C).
+    public var onOTAReport: ((GBOTAProgressReport) -> Void)?
 
     // MARK: Queue-owned state
 
@@ -1115,6 +1120,234 @@ public final class GBInspectorClient: @unchecked Sendable {
         return GBNetConfigProvisioningResult(response: response, result: nil)
     }
 
+    // MARK: OTA (IF-12)
+
+    /// Sends AvailableUpdateRsp (0x63) answering a device-initiated 0x62.
+    public func respondOTAAvailable(txid: UInt8, retCode: UInt8 = 0) async throws {
+        try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<Void, Error>) in
+            queue.async { [weak self] in
+                guard let self else {
+                    continuation.resume(throwing: InspectorError.cancelled)
+                    return
+                }
+                do {
+                    try self.sendEncryptedLocked(
+                        opcode: GBOpCode.otaAvailableResponse,
+                        data: GBOTAAvailableResponse(txid: txid, retCode: retCode).encodeBody
+                    )
+                    self.log(
+                        retCode == 0 ? .info : .warning,
+                        .ota,
+                        "TX OtaAvailableRsp",
+                        "txid=\(txid) retCode=\(retCode) \(GBProtocolNames.otaRetCode(retCode))",
+                        direction: .local,
+                        opcode: GBOpCode.otaAvailableResponse
+                    )
+                    continuation.resume()
+                } catch {
+                    continuation.resume(throwing: error)
+                }
+            }
+        }
+    }
+
+    /// Convenience overload answering an `onOTAAvailable` report.
+    public func respondOTAAvailable(_ report: GBOTAAvailableReport, retCode: UInt8 = 0) async throws {
+        try await respondOTAAvailable(txid: report.txid, retCode: retCode)
+    }
+
+    /// Sends OtaVersionReq (0x64) and decodes OtaVersionRsp (0x65).
+    public func queryOTACurrentVersion(timeout: TimeInterval = 5) async throws -> GBOTAVersionResponse {
+        let txid = Self.makeTxID()
+        let body = try await requestEncrypted(
+            opcode: GBOpCode.otaVersionRequest,
+            data: Data([txid]),
+            expected: GBOpCode.otaVersionResponse,
+            expectedName: "OtaVersionRsp",
+            timeout: timeout
+        )
+        let response: GBOTAVersionResponse
+        do {
+            response = try GBOTAVersionResponse.decode(body)
+        } catch {
+            log(.error, .ota, "OtaVersionRsp parse failed", "\(error)", direction: .rx, opcode: GBOpCode.otaVersionResponse, hex: body)
+            throw InspectorError.invalidResponse("OtaVersionRsp: \(error)")
+        }
+        guard response.txid == txid else {
+            throw InspectorError.invalidResponse("OtaVersionRsp txid \(response.txid) mismatch (expected \(txid))")
+        }
+        log(
+            response.retCode == 0 ? .info : .warning,
+            .ota,
+            "OtaVersionRsp decoded",
+            "txid=\(response.txid) retCode=\(response.retCode) \(GBProtocolNames.otaRetCode(response.retCode)) currentVersion=\(response.currentVersion ?? "-")",
+            direction: .local,
+            opcode: GBOpCode.otaVersionResponse,
+            hex: body
+        )
+        return response
+    }
+
+    /// Sends OtaUpgradeReq (0x66) with the TLV8-encoded request and decodes
+    /// OtaUpgradeRsp (0x67). Non-zero RetCode and delay decisions are returned
+    /// in the response rather than thrown.
+    public func sendOTAUpgradeCommand(
+        _ request: GBOTAUpgradeRequest,
+        timeout: TimeInterval = 5
+    ) async throws -> GBOTAUpgradeResponse {
+        let encoded: Data
+        do {
+            encoded = try request.encode()
+        } catch {
+            throw InspectorError.encoding("OtaUpgradeReq: \(error.localizedDescription)")
+        }
+        let txid = Self.makeTxID()
+        var payload = Data([txid])
+        payload.append(encoded)
+        let body = try await requestEncrypted(
+            opcode: GBOpCode.otaUpgradeRequest,
+            data: payload,
+            expected: GBOpCode.otaUpgradeResponse,
+            expectedName: "OtaUpgradeRsp",
+            timeout: timeout
+        )
+        let response: GBOTAUpgradeResponse
+        do {
+            response = try GBOTAUpgradeResponse.decode(body)
+        } catch {
+            log(.error, .ota, "OtaUpgradeRsp parse failed", "\(error)", direction: .rx, opcode: GBOpCode.otaUpgradeResponse, hex: body)
+            throw InspectorError.invalidResponse("OtaUpgradeRsp: \(error)")
+        }
+        guard response.txid == txid else {
+            throw InspectorError.invalidResponse("OtaUpgradeRsp txid \(response.txid) mismatch (expected \(txid))")
+        }
+        var detail = "txid=\(response.txid) retCode=\(response.retCode) \(GBProtocolNames.otaRetCode(response.retCode))"
+        if response.retCode == 0 {
+            detail += " ready=\(response.upgradeReady) \(GBProtocolNames.otaReadyState(response.upgradeReady))"
+            if let jobID = response.jobID { detail += " jobID=\(jobID)" }
+            if let delay = response.delaySeconds { detail += " delay=\(delay)s" }
+            if let reason = response.reason, !reason.isEmpty { detail += " reason=\(reason)" }
+        }
+        log(
+            response.retCode == 0 ? .info : .warning,
+            .ota,
+            "OtaUpgradeRsp decoded",
+            detail,
+            direction: .local,
+            opcode: GBOpCode.otaUpgradeResponse,
+            hex: body
+        )
+        return response
+    }
+
+    /// Sends OtaStatusReq (0x6D) and decodes OtaStatusRsp (0x6E).
+    public func queryOTAStatus(timeout: TimeInterval = 5) async throws -> GBOTAStatusResponse {
+        let txid = Self.makeTxID()
+        let body = try await requestEncrypted(
+            opcode: GBOpCode.otaStatusRequest,
+            data: Data([txid]),
+            expected: GBOpCode.otaStatusResponse,
+            expectedName: "OtaStatusRsp",
+            timeout: timeout
+        )
+        let response: GBOTAStatusResponse
+        do {
+            response = try GBOTAStatusResponse.decode(body)
+        } catch {
+            log(.error, .ota, "OtaStatusRsp parse failed", "\(error)", direction: .rx, opcode: GBOpCode.otaStatusResponse, hex: body)
+            throw InspectorError.invalidResponse("OtaStatusRsp: \(error)")
+        }
+        guard response.txid == txid else {
+            throw InspectorError.invalidResponse("OtaStatusRsp txid \(response.txid) mismatch (expected \(txid))")
+        }
+        var detail = "txid=\(response.txid) retCode=\(response.retCode) \(GBProtocolNames.otaRetCode(response.retCode)) progress=\(response.progress)"
+        if response.hasTask { detail += " jobID=\(response.jobID)" }
+        if response.hasUpgradeStatus {
+            detail += " status=\(response.upgradeStatus) \(GBProtocolNames.otaUpgradeStatus(response.upgradeStatus))"
+        }
+        if response.hasErrno { detail += " errno=\(response.errnoCode)" }
+        if !response.newVersion.isEmpty { detail += " newVersion=\(response.newVersion)" }
+        log(
+            response.retCode == 0 ? .info : .warning,
+            .ota,
+            "OtaStatusRsp decoded",
+            detail,
+            direction: .local,
+            opcode: GBOpCode.otaStatusResponse,
+            hex: body
+        )
+        return response
+    }
+
+    private func handleOTAAvailableLocked(_ body: Data, endpoint: String) {
+        do {
+            let report = try GBOTAAvailableReport.decode(body)
+            var detail = "txid=\(report.txid) hasUpdate=\(report.hasUpdate ? 1 : 0)"
+            if let version = report.newVersion { detail += " newVersion=\(version)" }
+            if let note = report.releaseNote, !note.isEmpty { detail += " releaseNote=\(note)" }
+            log(
+                .info,
+                .ota,
+                "OtaAvailableReq received",
+                detail,
+                direction: .rx,
+                opcode: GBOpCode.otaAvailableRequest,
+                peer: endpoint,
+                hex: body
+            )
+            onOTAAvailable?(report)
+        } catch {
+            log(
+                .warning,
+                .ota,
+                "OtaAvailableReq parse failed",
+                "\(error)",
+                direction: .rx,
+                opcode: GBOpCode.otaAvailableRequest,
+                peer: endpoint,
+                hex: body
+            )
+        }
+    }
+
+    private func handleOTAProgressReportLocked(_ body: Data, endpoint: String) {
+        do {
+            let report = try GBOTAProgressReport.decode(body)
+            var detail = "progress=\(report.progress)"
+            if let jobID = report.jobID { detail += " jobID=\(jobID)" }
+            if report.isFinal {
+                let status = report.upgradeStatus ?? 0
+                detail += " final=1 status=\(status) \(GBProtocolNames.otaUpgradeStatus(status))"
+            } else {
+                detail += " final=0"
+            }
+            if let errno = report.errnoCode { detail += " errno=\(errno)" }
+            if let version = report.newVersion { detail += " newVersion=\(version)" }
+            log(
+                report.isFinal ? .info : .debug,
+                .ota,
+                report.isFinal ? "OtaProgressReport final result" : "OtaProgressReport progress",
+                detail,
+                direction: .rx,
+                opcode: GBOpCode.otaProgressReport,
+                peer: endpoint,
+                hex: body
+            )
+            onOTAReport?(report)
+        } catch {
+            log(
+                .warning,
+                .ota,
+                "OtaProgressReport parse failed",
+                "\(error)",
+                direction: .rx,
+                opcode: GBOpCode.otaProgressReport,
+                peer: endpoint,
+                hex: body
+            )
+        }
+    }
+
     // MARK: Business operations
 
     public func readProperties(tags: [UInt16]) async throws -> GBPropertyReadResult {
@@ -1832,6 +2065,10 @@ public final class GBInspectorClient: @unchecked Sendable {
             log(.debug, .session, "Heartbeat acknowledged/echoed by device", "\(body.count) B", direction: .rx, opcode: opcode, peer: endpoint)
         case GBOpCode.netConfigResult:
             handleNetConfigResultLocked(body, endpoint: endpoint)
+        case GBOpCode.otaAvailableRequest:
+            handleOTAAvailableLocked(body, endpoint: endpoint)
+        case GBOpCode.otaProgressReport:
+            handleOTAProgressReportLocked(body, endpoint: endpoint)
         default:
             log(.warning, .system, "Unhandled response/notification", "\(GBProtocolNames.opcode(opcode)) \(body.count) B", direction: .rx, opcode: opcode, peer: endpoint, hex: body)
         }
@@ -2476,6 +2713,8 @@ public final class GBInspectorClient: @unchecked Sendable {
             return .session
         case GBOpCode.netConfigRequest...GBOpCode.netConfigResult:
             return .business
+        case GBOpCode.otaAvailableRequest...GBOpCode.otaStatusResponse:
+            return .ota
         default:
             return .business
         }
@@ -2525,6 +2764,49 @@ public final class GBInspectorClient: @unchecked Sendable {
                 return "\(body.count) B statusCode=\(result.statusCode) \(GBProtocolNames.netConfigRetCode(result.statusCode))"
             }
             return "\(body.count) B malformed NetConfigResult"
+        case GBOpCode.otaAvailableRequest:
+            if let report = try? GBOTAAvailableReport.decode(body) {
+                return "\(body.count) B txid=\(report.txid) hasUpdate=\(report.hasUpdate ? 1 : 0) newVersion=\(report.newVersion ?? "-")"
+            }
+            return "\(body.count) B malformed OtaAvailableReq"
+        case GBOpCode.otaAvailableResponse:
+            if body.count >= 2 {
+                return "\(body.count) B txid=\(body[0]) retCode=\(GBProtocolNames.otaRetCode(body[1]))"
+            }
+            return "\(body.count) B"
+        case GBOpCode.otaVersionResponse:
+            if let response = try? GBOTAVersionResponse.decode(body) {
+                return "\(body.count) B txid=\(response.txid) retCode=\(GBProtocolNames.otaRetCode(response.retCode)) currentVersion=\(response.currentVersion ?? "-")"
+            }
+            return "\(body.count) B malformed OtaVersionRsp"
+        case GBOpCode.otaUpgradeResponse:
+            if let response = try? GBOTAUpgradeResponse.decode(body) {
+                var text = "\(body.count) B txid=\(response.txid) retCode=\(GBProtocolNames.otaRetCode(response.retCode))"
+                if response.retCode == 0 {
+                    text += " ready=\(GBProtocolNames.otaReadyState(response.upgradeReady))"
+                    if let jobID = response.jobID { text += " jobID=\(jobID)" }
+                    if let delay = response.delaySeconds { text += " delay=\(delay)s" }
+                }
+                return text
+            }
+            return "\(body.count) B malformed OtaUpgradeRsp"
+        case GBOpCode.otaProgressReport:
+            if let report = try? GBOTAProgressReport.decode(body) {
+                var text = "\(body.count) B progress=\(report.progress)"
+                if let jobID = report.jobID { text += " jobID=\(jobID)" }
+                if let status = report.upgradeStatus {
+                    text += " final=1 status=\(GBProtocolNames.otaUpgradeStatus(status))"
+                }
+                if let errno = report.errnoCode { text += " errno=\(errno)" }
+                if let version = report.newVersion { text += " newVersion=\(version)" }
+                return text
+            }
+            return "\(body.count) B malformed OtaProgressReport"
+        case GBOpCode.otaStatusResponse:
+            if let response = try? GBOTAStatusResponse.decode(body) {
+                return "\(body.count) B txid=\(response.txid) retCode=\(GBProtocolNames.otaRetCode(response.retCode)) progress=\(response.progress)"
+            }
+            return "\(body.count) B malformed OtaStatusRsp"
         default:
             return "\(body.count) B"
         }

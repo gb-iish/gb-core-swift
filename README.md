@@ -24,12 +24,13 @@ Sources/GBModel/         产品规范/模板/定义、运行时物模型、约�
 Sources/GBTransport/     传输帧、可靠传输（分片/ACK/重传/同步握手）、安全会话编解码、
                          mDNS 广播、UDP 传输；IP / BLE（非 IP）对端承载
 Sources/GBStack/         设备端服务：关联、会话、ACL、产品信息、模型查询、业务交互；
-                         BLE 帧入口/断开（0xFFF0 服务）、NetConfig 0x4F/0x50/0x51 配网
+                         BLE 帧入口/断开（0xFFF0 服务）、NetConfig 0x4F/0x50/0x51 配网；
+                         OTA 0x62–0x6E（IF-12 固件升级协议层，GBOTA / GBDeviceServer+OTA）
 Sources/GBPairing/       配网二维码格式（附录 E.1 表 E.1 载荷 + base64url + 厂商扩展 m）编解码与校验；
                          BLE 配网广播 GBBLEAdvertisement（表 8-1-7）解析/构造
 Sources/GBDeviceCoreKit/ 聚合 library product（@_exported 全部共享模块）
-Sources/GBInspectorKit/  控制器协议引擎：GBInspectorClient、GBMDNSBrowser、
-                         GBRemoteModelParser、InspectorModels、InspectorLog
+Sources/GBInspectorKit/  控制器协议引擎：GBInspectorClient（含 NetConfig/OTA 控制器 API）、
+                         GBMDNSBrowser、GBRemoteModelParser、InspectorModels、InspectorLog
 Tests/                   GBCodecTests、GBCryptoTests、GBTransportTests、
                          GBStackTests、GBPairingTests、GBInspectorKitTests
 doc/DESIGN.md            架构设计说明
@@ -47,7 +48,7 @@ Swift Package：
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/gb-t-46456/gb-core-swift.git", from: "0.6.0"),
+    .package(url: "https://github.com/gb-t-46456/gb-core-swift.git", from: "0.8.0"),
 ],
 targets: [
     .target(
@@ -65,7 +66,7 @@ XcodeGen：
 packages:
   GBDeviceCore:
     url: https://github.com/gb-t-46456/gb-core-swift.git
-    from: 0.6.0
+    from: 0.8.0
 
 targets:
   YourApp:
@@ -82,6 +83,6 @@ swift build
 swift test
 ```
 
-测试覆盖协议编解码、密码学与 PAKE、可靠传输与会话加密（含 BLE 4 字节 MIC）、BLE 配网广播、NetConfig TLV/响应/结果、设备端完整流程（关联 → 会话 → 模型查询 → 属性/方法/事件 → ACL → 出厂重置）以及控制器 IP/BLE 回环集成流程，不依赖真实网络或 mDNS。
+测试覆盖协议编解码、密码学与 PAKE、可靠传输与会话加密（含 BLE 4 字节 MIC）、BLE 配网广播、NetConfig TLV/响应/结果、OTA 0x62–0x6E 编解码/设备端/控制器流程、设备端完整流程（关联 → 会话 → 模型查询 → 属性/方法/事件 → ACL → OTA → 出厂重置）以及控制器 IP/BLE 回环集成流程，不依赖真实网络或 mDNS。
 
 设计详情见 `doc/DESIGN.md`，配网二维码格式见 `doc/PAIRING_QR.md`，开发约定见 `AGENTS.md`。

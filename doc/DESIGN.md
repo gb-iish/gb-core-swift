@@ -14,7 +14,7 @@ GBDeviceCoreKit (聚合库, @_exported)
   GBCrypto       P-256、AES-CCM、HMAC/HKDF/PBKDF2、PAKE、测试设备凭据
   GBModel        产品规范/模板/定义、运行时实例、约束校验、物模型 CBOR 编码
   GBTransport    传输帧、可靠传输（同步/分片/ACK/重传）、安全会话编解码、mDNS、UDP、BLE/IP 对端承载
-  GBStack        设备端服务编排（关联、会话、ACL、产品信息、模型查询、业务交互、BLE 入口、NetConfig）
+  GBStack        设备端服务编排（关联、会话、ACL、产品信息、模型查询、业务交互、BLE 入口、NetConfig、OTA）
   GBPairing      配网二维码（附录 E.1 表 E.1 + base64url + m 厂商扩展）与 BLE 广播（表 8-1-7）编解码与严格校验
 
 GBInspectorKit
@@ -89,6 +89,7 @@ GBInspectorKit
 5. **产品信息与本地模型查询**（`+ProductInfo.swift`）：ProductInfoResponse、LocalModelResponse 分段与 JobID/Offset 续传状态。
 6. **业务交互**（`+Business.swift`）：属性读/写、定时写、方法调用、定时调用、属性上报、事件上报与错误映射；本地 API `setProperty` / `reportProperty` / `emitEvent` 供模拟器应用使用。
 7. **BLE 与 NetConfig**（`+BLE.swift` / `+NetConfig.swift` / `GBNetConfig.swift`）：`handleBLEFrame(connHandle:attMTU:data:)` 入口按 `max(23, ATT_MTU) - 7` 设置 MSS 并送入可靠传输，`bleDisconnected(connHandle:)` 清理会话/待处理会话/关联/缓存；`setNetConfigHandler` 处理加密会话内 `0x4F` 并回复 `0x50`（RetCode 11：非 BLE 承载、权限不足、格式错误或未注册回调）；`reportNetConfigResult(_:)` 向最近活跃的非 IP 会话发送 `0x51`。
+8. **OTA**（`+OTA.swift` / `GBOTA.swift`）：实现 IF-12 路径 A（设备自升级）。`setOTACallbacks` 注册当前版本、升级指令与状态查询回调；加密会话内处理 `0x64` 当前版本、`0x66` 升级指令（TLV8 校验，非 HTTPS 或参数非法回 11，不支持的 HashAlg 回 37，成功回 `0x67` TLV8 Ready/JobID/Delay/Reason）、`0x6D` 状态查询（无任务回 19）；`0x68`/`0x6A` 在路径 A 固定回 `0x69`/`0x6B` RetCode=37 或权限不足=15。设备侧 `reportOTAAvailable` 发送 `0x62` 并在匹配 `0x63` 后回调；`reportOTAProgress` / `reportOTAResult` 发送 `0x6C`（进度上限 100），无读权限会话时仅保留最新进度/最终结果，并在新读权限会话建立后补报；`setOTAStatus` / `getOTAStatus` 可恢复/读取内部状态。
 
 ## `GBInspectorKit`
 
@@ -96,6 +97,7 @@ GBInspectorKit
 - `GBMDNSBrowser`：浏览 `_ISp._udp` / `_ISo._udp`，解析主机、地址、端口与 TXT。
 - `GBRemoteModelParser`：将设备本地 CBOR 模型转换为 `GBRemoteModel` / 服务 / 属性 / 动作 / 事件，并按 `scale` / valueRange 计算小数位与系数。
 - BLE 控制器入口：`connectBLE(identifier:attMTU:deviceDIDHex:send:)`、`handleBLEFrame(_:)`、`updateBLEAttMTU(_:)`，以及 NetConfig `requestNetConfig(_:)` / `waitForNetConfigResult(timeout:)` / `configureNetwork(_:)`；`GBBLEAdvertisement` 提供完整广播解析与 CoreBluetooth 服务数据值解析助手。
+- OTA 控制器：`onOTAAvailable` 接收设备 `0x62` 上报并用 `respondOTAAvailable(txid:retCode:)` 回复 `0x63`；`onOTAReport` 接收 `0x6C` 进度与最终结果；`queryOTACurrentVersion(timeout:)`（`0x64/0x65`）、`sendOTAUpgradeCommand(_:timeout:)`（`0x66/0x67`，请求 TLV8 由 `GBOTAUpgradeRequest` 编码，失败 RetCode/延迟决策随响应返回）、`queryOTAStatus(timeout:)`（`0x6D/0x6E`）。OTA 收发日志归入 `InspectorLogCategory.ota`。
 - 集成测试使用 `LoopbackLink` 将控制器 `sendDatagram` 接到真实 `GBDeviceServer.handleDatagram` 做回环验证；BLE 回环测试把 `send` 闭包接到 `GBDeviceServer.handleBLEFrame`，不依赖真实网络、CoreBluetooth 或 mDNS。
 
 ## 测试
@@ -103,7 +105,7 @@ GBInspectorKit
 - `GBCodecTests`：字节序、变长整数、TLV/TLV8、值编解码、CBOR。
 - `GBCryptoTests`：AES-CCM、KDF/凭据、NoOOB 常量、PAKE 全流程。
 - `GBTransportTests`：帧编解码、同步握手与分片、重传退避、会话加密/篡改/DID 镜像/会话 ID。
-- `GBStackTests`：完整配置关联→会话→产品信息→模型查询→属性读写/定时/方法/不支持操作码→ACL 查询/删除→出厂重置、明文产品信息与窗口关闭、PAKE 忙/非法点、事件上报。
+- `GBStackTests`：完整配置关联→会话→产品信息→模型查询→属性读写/定时/方法/不支持操作码→ACL 查询/删除→出厂重置、明文产品信息与窗口关闭、PAKE 忙/非法点、事件上报、OTA 0x62–0x6E 设备端流程与待补报队列。
 - `GBPairingTests`：附录 E.1 二维码、BLE 广播编解码/校验。
-- `GBStackTests`：NetConfig TLV/响应/结果与 BLE MSS。
-- `GBInspectorKitTests`：控制器完整流程、事件上报与关闭会话、动态 PIN / No-OOB / 不匹配口令来源、手动 DID 校验与未知操作码、BLE 配网回环（4 字节 MIC、NetConfig 成功/拒绝/失败/超时、StatusReport=0、MTU 更新、断开清理、IP 承载拒绝）。
+- `GBStackTests`：NetConfig TLV/响应/结果与 BLE MSS；OTA TLV/响应/状态/上报编解码严格校验。
+- `GBInspectorKitTests`：控制器完整流程、事件上报与关闭会话、动态 PIN / No-OOB / 不匹配口令来源、手动 DID 校验与未知操作码、BLE 配网回环（4 字节 MIC、NetConfig 成功/拒绝/失败/超时、StatusReport=0、MTU 更新、断开清理、IP 承载拒绝）、OTA 控制器回环（版本/升级/状态/上报应答/进度与最终结果）。

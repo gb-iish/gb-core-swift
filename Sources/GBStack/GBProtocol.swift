@@ -51,6 +51,21 @@ public enum GBOpCode {
     public static let propertyReport: UInt8 = 0x60
     public static let eventReport: UInt8 = 0x61
 
+    // Firmware upgrade (OTA, IF-12, inside an encrypted session)
+    public static let otaAvailableRequest: UInt8 = 0x62
+    public static let otaAvailableResponse: UInt8 = 0x63
+    public static let otaVersionRequest: UInt8 = 0x64
+    public static let otaVersionResponse: UInt8 = 0x65
+    public static let otaUpgradeRequest: UInt8 = 0x66
+    public static let otaUpgradeResponse: UInt8 = 0x67
+    public static let otaStartRequest: UInt8 = 0x68
+    public static let otaStartResponse: UInt8 = 0x69
+    public static let otaTransferRequest: UInt8 = 0x6A
+    public static let otaTransferResponse: UInt8 = 0x6B
+    public static let otaProgressReport: UInt8 = 0x6C
+    public static let otaStatusRequest: UInt8 = 0x6D
+    public static let otaStatusResponse: UInt8 = 0x6E
+
     /// Error response for an unsupported opcode: `0xFF | originalOpcode`.
     public static let unsupported: UInt8 = 0xFF
 }

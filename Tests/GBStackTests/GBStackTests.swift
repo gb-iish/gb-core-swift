@@ -326,10 +326,6 @@ final class GBStackTests: XCTestCase {
             micLength: 8
         )
         XCTAssertEqual(cFinished.count, 30)
-        try controller.sendPlain(Data([GBOpCode.sessionFinish]) + cFinished)
-        XCTAssertNil(controller.pop(GBOpCode.sessionRsp))
-        XCTAssertEqual(server.snapshot.sessionCount, 1)
-
         let cipher = GBSessionCipher(
             sessionKey: sk,
             localSessionID: controllerSessionID,
@@ -337,6 +333,9 @@ final class GBStackTests: XCTestCase {
             localDirection: 0
         )
         controller.sessionCipher = cipher
+        try controller.sendPlain(Data([GBOpCode.sessionFinish]) + cFinished)
+        XCTAssertNil(controller.pop(GBOpCode.sessionRsp))
+        XCTAssertEqual(server.snapshot.sessionCount, 1)
         return cipher
     }
 
@@ -536,5 +535,254 @@ final class GBStackTests: XCTestCase {
         try controller.sendPlain(Data([GBOpCode.pake1]) + Data(repeating: 0x00, count: 33))
         let pake2 = try XCTUnwrap(controller.pop(GBOpCode.pake2))
         XCTAssertEqual(pake2, Data([GBAssociationError.paramInvalid.rawValue]))
+    }
+
+    func testOTAProtocolFlowOnDeviceServer() throws {
+        let (server, controller, config, _, _) = try makeServerAndController()
+        defer { server.stop() }
+        let association = try associate(server: server, controller: controller, config: config)
+        _ = try establishSession(
+            server: server,
+            controller: controller,
+            ltk: association.ltk,
+            ltkID: association.ltkID
+        )
+
+        // 0x64 without callbacks -> NOT_SUPPORTED.
+        try controller.sendEncrypted(GBOpCode.otaVersionRequest, data: Data([0x11]))
+        let versionUnsupported = try XCTUnwrap(controller.pop(GBOpCode.otaVersionResponse))
+        XCTAssertEqual([UInt8](versionUnsupported), [0x11, 37])
+
+        var upgradeCall: (jobID: UInt32, request: GBOTAUpgradeRequest)?
+        var availableRetCode: UInt8?
+        server.setOTACallbacks(GBOTACallbacks(
+            currentVersion: { "1.2.3" },
+            upgradeRequest: { jobID, request in
+                upgradeCall = (jobID, request)
+                if request.newVersion == "2.0.0" {
+                    return (0, GBOTAUpgradeDecision(upgradeReady: .now))
+                }
+                return (0, GBOTAUpgradeDecision(upgradeReady: .delay, delaySeconds: 30, reason: "waiting"))
+            },
+            availableResult: { availableRetCode = $0 }
+        ))
+
+        // 0x64 current version.
+        try controller.sendEncrypted(GBOpCode.otaVersionRequest, data: Data([0x12]))
+        let versionResponse = try GBOTAVersionResponse.decode(try XCTUnwrap(controller.pop(GBOpCode.otaVersionResponse)))
+        XCTAssertEqual(versionResponse, GBOTAVersionResponse(txid: 0x12, retCode: 0, currentVersion: "1.2.3"))
+
+        // 0x66 malformed (non-HTTPS) -> MISSING_PARAM 11.
+        var badURL = Data([0x13, 0x06, 0x07]) + Array("http://".utf8)
+        try controller.sendEncrypted(GBOpCode.otaUpgradeRequest, data: badURL)
+        let badURLResp = try GBOTAUpgradeResponse.decode(try XCTUnwrap(controller.pop(GBOpCode.otaUpgradeResponse)))
+        XCTAssertEqual(badURLResp.txid, 0x13)
+        XCTAssertEqual(badURLResp.retCode, 11)
+
+        // Unsupported hash algorithm -> NOT_SUPPORTED 37.
+        try controller.sendEncrypted(GBOpCode.otaUpgradeRequest, data: Data([0x14, 0x03, 0x01, 0x09]))
+        let badHashResp = try GBOTAUpgradeResponse.decode(try XCTUnwrap(controller.pop(GBOpCode.otaUpgradeResponse)))
+        XCTAssertEqual(badHashResp.retCode, 37)
+
+        // 0x66 delay decision.
+        let request = GBOTAUpgradeRequest(
+            size: 12345,
+            hash: Data(repeating: 0xAB, count: 32),
+            hashAlgorithm: GBOTAHashAlgorithm.sm3.rawValue,
+            currentVersion: "1.2.3",
+            newVersion: "1.9.0",
+            url: "https://example.com/fw.bin",
+            releaseNote: "next",
+            extend: Data([1, 2])
+        )
+        let encoded = try request.encode()
+        try controller.sendEncrypted(GBOpCode.otaUpgradeRequest, data: Data([0x15]) + encoded)
+        let delayResp = try GBOTAUpgradeResponse.decode(try XCTUnwrap(controller.pop(GBOpCode.otaUpgradeResponse)))
+        XCTAssertEqual(delayResp.txid, 0x15)
+        XCTAssertEqual(delayResp.retCode, 0)
+        XCTAssertEqual(delayResp.readyState, .delay)
+        XCTAssertEqual(delayResp.delaySeconds, 30)
+        XCTAssertEqual(delayResp.reason, "waiting")
+        XCTAssertNil(delayResp.jobID)
+        XCTAssertEqual(upgradeCall?.request, request)
+        // Delay does not start an internal task.
+        XCTAssertNil(server.getOTAStatus())
+
+        // 0x66 ready=now starts a task with a generated non-zero JobID.
+        let nowRequest = GBOTAUpgradeRequest(newVersion: "2.0.0", url: "https://example.com/2.0.0.bin")
+        var nowBody = Data([0x16])
+        nowBody.append(try nowRequest.encode())
+        try controller.sendEncrypted(GBOpCode.otaUpgradeRequest, data: nowBody)
+        let nowResp = try GBOTAUpgradeResponse.decode(try XCTUnwrap(controller.pop(GBOpCode.otaUpgradeResponse)))
+        XCTAssertEqual(nowResp.txid, 0x16)
+        XCTAssertEqual(nowResp.retCode, 0)
+        XCTAssertEqual(nowResp.readyState, .now)
+        let jobID = try XCTUnwrap(nowResp.jobID)
+        XCTAssertNotEqual(jobID, 0)
+        XCTAssertEqual(upgradeCall?.jobID, jobID)
+        XCTAssertEqual(server.getOTAStatus()?.jobID, jobID)
+        XCTAssertEqual(server.getOTAStatus()?.newVersion, "2.0.0")
+
+        // 0x68 / 0x6A -> NOT_SUPPORTED with DID / JobID=0 Offset=0.
+        try controller.sendEncrypted(GBOpCode.otaStartRequest, data: Data([0x17]))
+        let startResp = try GBOTAStartResponse.decode(try XCTUnwrap(controller.pop(GBOpCode.otaStartResponse)))
+        XCTAssertEqual(startResp.txid, 0x17)
+        XCTAssertEqual(startResp.retCode, 37)
+        XCTAssertEqual(startResp.deviceDID, config.did)
+        XCTAssertEqual(startResp.upgradeStatus, 1)
+        try controller.sendEncrypted(GBOpCode.otaTransferRequest, data: Data([0x18]))
+        let transferResp = try GBOTATransferResponse.decode(try XCTUnwrap(controller.pop(GBOpCode.otaTransferResponse)))
+        XCTAssertEqual(transferResp.txid, 0x18)
+        XCTAssertEqual(transferResp.retCode, 37)
+        XCTAssertEqual(transferResp.deviceDID, config.did)
+        XCTAssertEqual(transferResp.jobID, 0)
+        XCTAssertEqual(transferResp.offset, 0)
+
+        // 0x6D status with internal task.
+        try controller.sendEncrypted(GBOpCode.otaStatusRequest, data: Data([0x19]))
+        let statusResp = try GBOTAStatusResponse.decode(try XCTUnwrap(controller.pop(GBOpCode.otaStatusResponse)))
+        XCTAssertEqual(statusResp.txid, 0x19)
+        XCTAssertEqual(statusResp.retCode, 0)
+        XCTAssertEqual(statusResp.deviceDID, config.did)
+        XCTAssertTrue(statusResp.hasTask)
+        XCTAssertEqual(statusResp.jobID, jobID)
+        XCTAssertEqual(statusResp.progress, 0)
+        XCTAssertFalse(statusResp.hasUpgradeStatus)
+
+        // Progress report (0x6C): clamped progress and JobID TLV.
+        server.reportOTAProgress(42)
+        let progressReport = try GBOTAProgressReport.decode(try XCTUnwrap(controller.pop(GBOpCode.otaProgressReport)))
+        XCTAssertEqual(progressReport.progress, 42)
+        XCTAssertEqual(progressReport.jobID, jobID)
+        XCTAssertFalse(progressReport.isFinal)
+        server.reportOTAProgress(250)
+        let clamped = try GBOTAProgressReport.decode(try XCTUnwrap(controller.pop(GBOpCode.otaProgressReport)))
+        XCTAssertEqual(clamped.progress, 100)
+
+        // Final failure result.
+        server.reportOTAResult(success: false, errnoCode: 30)
+        let failureReport = try GBOTAProgressReport.decode(try XCTUnwrap(controller.pop(GBOpCode.otaProgressReport)))
+        XCTAssertEqual(failureReport.progress, 100)
+        XCTAssertEqual(failureReport.jobID, jobID)
+        XCTAssertEqual(failureReport.upgradeStatus, 1)
+        XCTAssertEqual(failureReport.errnoCode, 30)
+        XCTAssertTrue(failureReport.isFinal)
+        try controller.sendEncrypted(GBOpCode.otaStatusRequest, data: Data([0x1A]))
+        let failStatus = try GBOTAStatusResponse.decode(try XCTUnwrap(controller.pop(GBOpCode.otaStatusResponse)))
+        XCTAssertEqual(failStatus.upgradeStatusState, .failed)
+        XCTAssertEqual(failStatus.errnoCode, 30)
+
+        // Final success requires a version.
+        server.setOTAStatus(GBOTAStatus(hasTask: true, jobID: jobID, newVersion: "", progress: 50))
+        XCTAssertFalse(server.reportOTAResult(success: true))
+        XCTAssertTrue(server.reportOTAResult(success: true, newVersion: "2.0.0"))
+        let successReport = try GBOTAProgressReport.decode(try XCTUnwrap(controller.pop(GBOpCode.otaProgressReport)))
+        XCTAssertEqual(successReport.progress, 100)
+        XCTAssertEqual(successReport.upgradeStatus, 0)
+        XCTAssertEqual(successReport.newVersion, "2.0.0")
+        XCTAssertNil(successReport.errnoCode)
+        try controller.sendEncrypted(GBOpCode.otaStatusRequest, data: Data([0x1B]))
+        let successStatus = try GBOTAStatusResponse.decode(try XCTUnwrap(controller.pop(GBOpCode.otaStatusResponse)))
+        XCTAssertEqual(successStatus.upgradeStatusState, .success)
+        XCTAssertEqual(successStatus.newVersion, "2.0.0")
+        XCTAssertFalse(successStatus.hasErrno)
+
+        // 0x62 report + matching 0x63 response; mismatched TxID ignored.
+        let report = GBOTAAvailableReport(txid: 0, hasUpdate: true, newVersion: "2.0.0", releaseNote: "Notes")
+        XCTAssertTrue(server.reportOTAAvailable(hasUpdate: true, newVersion: "2.0.0", releaseNote: "Notes"))
+        let availableBody = try XCTUnwrap(controller.pop(GBOpCode.otaAvailableRequest))
+        let available = try GBOTAAvailableReport.decode(availableBody)
+        XCTAssertTrue(available.hasUpdate)
+        XCTAssertEqual(available.newVersion, report.newVersion)
+        XCTAssertEqual(available.releaseNote, report.releaseNote)
+        XCTAssertNotEqual(available.txid, 0)
+        // Wrong TxID does not consume the pending report.
+        try controller.sendEncrypted(GBOpCode.otaAvailableResponse, data: Data([available.txid == 1 ? 2 : 1, 0]))
+        XCTAssertNil(availableRetCode)
+        try controller.sendEncrypted(GBOpCode.otaAvailableResponse, data: Data([available.txid, 24]))
+        XCTAssertEqual(availableRetCode, 24)
+        // Duplicate response ignored.
+        availableRetCode = nil
+        try controller.sendEncrypted(GBOpCode.otaAvailableResponse, data: Data([available.txid, 24]))
+        XCTAssertNil(availableRetCode)
+
+        // No update report.
+        XCTAssertTrue(server.reportOTAAvailable(hasUpdate: false))
+        let noUpdateBody = try XCTUnwrap(controller.pop(GBOpCode.otaAvailableRequest))
+        let noUpdate = try GBOTAAvailableReport.decode(noUpdateBody)
+        XCTAssertFalse(noUpdate.hasUpdate)
+        XCTAssertNil(noUpdate.newVersion)
+
+        // queryStatus callback overrides internal state.
+        server.setOTACallbacks(GBOTACallbacks(
+            queryStatus: { GBOTAStatus(hasTask: true, jobID: 99, newVersion: "3.0.0", progress: 77, hasUpgradeStatus: true, upgradeStatus: 0) }
+        ))
+        try controller.sendEncrypted(GBOpCode.otaStatusRequest, data: Data([0x1C]))
+        let overridden = try GBOTAStatusResponse.decode(try XCTUnwrap(controller.pop(GBOpCode.otaStatusResponse)))
+        XCTAssertEqual(overridden.jobID, 99)
+        XCTAssertEqual(overridden.progress, 77)
+        XCTAssertEqual(overridden.newVersion, "3.0.0")
+
+        // Plaintext OTA opcodes are ignored without response.
+        server.setOTACallbacks(nil)
+        try controller.sendPlain(Data([GBOpCode.otaAvailableResponse, 0x19, 0]))
+        XCTAssertNil(controller.pop(GBOpCode.otaAvailableResponse))
+    }
+
+    func testOTADeferredReportsFlushOnNewReadSession() throws {
+        let (server, controller, config, _, _) = try makeServerAndController()
+        defer { server.stop() }
+        let association = try associate(server: server, controller: controller, config: config)
+
+        // No active session yet: progress is queued and flushed once a
+        // read-permission session is established.
+        XCTAssertFalse(server.reportOTAProgress(35))
+        _ = try establishSession(
+            server: server,
+            controller: controller,
+            ltk: association.ltk,
+            ltkID: association.ltkID
+        )
+        let flushedProgress = try GBOTAProgressReport.decode(try XCTUnwrap(controller.pop(GBOpCode.otaProgressReport)))
+        XCTAssertEqual(flushedProgress.progress, 35)
+
+        // Close the session, queue a final result, then establish a new one.
+        try controller.sendEncrypted(GBOpCode.sessionClose, data: Data([0x00]))
+        XCTAssertEqual(server.snapshot.sessionCount, 0)
+        server.setOTAStatus(GBOTAStatus(hasTask: true, jobID: 7, newVersion: "4.0.0", progress: 80))
+        XCTAssertFalse(server.reportOTAResult(success: false, errnoCode: 31))
+        XCTAssertFalse(server.reportOTAProgress(90))
+        _ = try establishSession(
+            server: server,
+            controller: controller,
+            ltk: association.ltk,
+            ltkID: association.ltkID
+        )
+        // Final result takes precedence over queued progress.
+        XCTAssertEqual(controller.count(GBOpCode.otaProgressReport), 1)
+        let flushedResult = try GBOTAProgressReport.decode(try XCTUnwrap(controller.pop(GBOpCode.otaProgressReport)))
+        XCTAssertEqual(flushedResult.progress, 90)
+        XCTAssertEqual(flushedResult.jobID, 7)
+        XCTAssertEqual(flushedResult.upgradeStatus, 1)
+        XCTAssertEqual(flushedResult.errnoCode, 31)
+        XCTAssertTrue(flushedResult.isFinal)
+
+        // No queued report remains after flushing.
+        try controller.sendEncrypted(GBOpCode.sessionClose, data: Data([0x00]))
+        _ = try establishSession(
+            server: server,
+            controller: controller,
+            ltk: association.ltk,
+            ltkID: association.ltkID
+        )
+        XCTAssertEqual(controller.count(GBOpCode.otaProgressReport), 0)
+
+        // Clear the internal task/result -> JOB_NOT_FOUND (19).
+        server.setOTAStatus(GBOTAStatus())
+        try controller.sendEncrypted(GBOpCode.otaStatusRequest, data: Data([0x20]))
+        let notFound = try GBOTAStatusResponse.decode(try XCTUnwrap(controller.pop(GBOpCode.otaStatusResponse)))
+        XCTAssertEqual(notFound.retCode, 19)
+        XCTAssertEqual(notFound.progress, 0)
+        XCTAssertFalse(notFound.hasTask)
     }
 }

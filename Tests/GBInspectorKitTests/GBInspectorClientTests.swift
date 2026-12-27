@@ -323,6 +323,143 @@ final class GBInspectorClientTests: XCTestCase {
         }
     }
 
+    func testOTAFlowWithLoopbackServer() async throws {
+        let (server, client, _, logger, _) = try makeServerAndClient()
+        defer {
+            client.disconnect()
+            server.stop()
+        }
+        try await client.connect(host: "127.0.0.1", port: 41000, deviceDIDHex: deviceDID.hexString)
+        let association = try await client.associate(
+            passcode: passcode,
+            source: .staticPasscode,
+            unitName: "OTA Light",
+            unitID: Data(repeating: 0x99, count: 11),
+            requestCertChain: false
+        )
+        _ = try await client.establishSession(ltk: association.ltk, ltkID: association.ltkID)
+
+        var capturedRequest: GBOTAUpgradeRequest?
+        var capturedJobID: UInt32?
+        let availableExpectation = expectation(description: "available result callback")
+        let availableBox = LockedBox<UInt8?>(nil)
+        server.setOTACallbacks(GBOTACallbacks(
+            currentVersion: { "1.2.3" },
+            upgradeRequest: { jobID, request in
+                capturedJobID = jobID
+                capturedRequest = request
+                return (0, GBOTAUpgradeDecision(upgradeReady: .now))
+            },
+            availableResult: { retCode in
+                availableBox.set(retCode)
+                availableExpectation.fulfill()
+            }
+        ))
+
+        // 0x64 / 0x65.
+        let version = try await client.queryOTACurrentVersion()
+        XCTAssertEqual(version.txid, version.txid)
+        XCTAssertEqual(version.retCode, 0)
+        XCTAssertEqual(version.currentVersion, "1.2.3")
+
+        // 0x66 / 0x67: local validation error is surfaced as encoding error.
+        do {
+            _ = try await client.sendOTAUpgradeCommand(
+                GBOTAUpgradeRequest(newVersion: "2.0.0", url: "http://insecure.example/fw.bin")
+            )
+            XCTFail("Expected encoding error")
+        } catch let error as InspectorError {
+            guard case .encoding = error else {
+                XCTFail("Unexpected error: \(error)")
+                return
+            }
+        }
+
+        let request = GBOTAUpgradeRequest(
+            size: 4096,
+            hash: Data(repeating: 0x7A, count: 32),
+            hashAlgorithm: GBOTAHashAlgorithm.sha256.rawValue,
+            currentVersion: "1.2.3",
+            newVersion: "2.0.0",
+            url: "https://example.com/2.0.0.bin",
+            releaseNote: "Release",
+            extend: Data([0x01, 0x02, 0x03])
+        )
+        let upgrade = try await client.sendOTAUpgradeCommand(request)
+        XCTAssertEqual(upgrade.retCode, 0)
+        XCTAssertEqual(upgrade.readyState, .now)
+        XCTAssertEqual(upgrade.jobID, capturedJobID)
+        XCTAssertEqual(capturedRequest, request)
+
+        // 0x6D / 0x6E.
+        let status = try await client.queryOTAStatus()
+        XCTAssertEqual(status.retCode, 0)
+        XCTAssertTrue(status.hasTask)
+        XCTAssertEqual(status.jobID, capturedJobID)
+        XCTAssertFalse(status.hasUpgradeStatus)
+        XCTAssertEqual(status.progress, 0)
+
+        // 0x6C progress and final result.
+        let progressExpectation = expectation(description: "progress report")
+        let finalExpectation = expectation(description: "final report")
+        let reports = LockedBox<[GBOTAProgressReport]>([])
+        client.onOTAReport = { report in
+            reports.mutate { $0.append(report) }
+            if report.isFinal {
+                finalExpectation.fulfill()
+            } else {
+                progressExpectation.fulfill()
+            }
+        }
+        XCTAssertTrue(server.reportOTAProgress(55))
+        await fulfillment(of: [progressExpectation], timeout: 3)
+        XCTAssertTrue(server.reportOTAResult(success: true, newVersion: "2.0.0"))
+        await fulfillment(of: [finalExpectation], timeout: 3)
+        let collected = reports.value
+        XCTAssertEqual(collected.count, 2)
+        XCTAssertEqual(collected[0].progress, 55)
+        XCTAssertEqual(collected[0].jobID, capturedJobID)
+        XCTAssertFalse(collected[0].isFinal)
+        XCTAssertEqual(collected[1].progress, 100)
+        XCTAssertEqual(collected[1].upgradeStatusState, .success)
+        XCTAssertEqual(collected[1].newVersion, "2.0.0")
+        XCTAssertTrue(collected[1].isFinal)
+        let finalStatus = try await client.queryOTAStatus()
+        XCTAssertEqual(finalStatus.upgradeStatusState, .success)
+        XCTAssertEqual(finalStatus.progress, 100)
+        XCTAssertEqual(finalStatus.newVersion, "2.0.0")
+
+        // 0x62 / 0x63: device reports update, inspector replies.
+        let availableReportExpectation = expectation(description: "available report")
+        let availableReportBox = LockedBox<GBOTAAvailableReport?>(nil)
+        client.onOTAAvailable = { report in
+            availableReportBox.set(report)
+            availableReportExpectation.fulfill()
+        }
+        XCTAssertTrue(server.reportOTAAvailable(hasUpdate: true, newVersion: "2.0.0", releaseNote: "Notes"))
+        await fulfillment(of: [availableReportExpectation], timeout: 3)
+        let report = try XCTUnwrap(availableReportBox.value)
+        XCTAssertTrue(report.hasUpdate)
+        XCTAssertEqual(report.newVersion, "2.0.0")
+        XCTAssertEqual(report.releaseNote, "Notes")
+        try await client.respondOTAAvailable(report, retCode: GBOTARetCode.noUpdate.rawValue)
+        await fulfillment(of: [availableExpectation], timeout: 3)
+        XCTAssertEqual(availableBox.value, GBOTARetCode.noUpdate.rawValue)
+        client.onOTAAvailable = nil
+        client.onOTAReport = nil
+
+        // OTA logs use the dedicated category and include payload descriptions.
+        let otaLogs = logger.entries().filter { $0.category == .ota }
+        XCTAssertFalse(otaLogs.isEmpty)
+        XCTAssertTrue(otaLogs.contains { $0.title.contains("OtaVersionRsp") })
+        XCTAssertTrue(otaLogs.contains { $0.title.contains("OtaUpgradeRsp") })
+        XCTAssertTrue(otaLogs.contains { $0.title.contains("OtaStatusRsp") })
+        XCTAssertTrue(otaLogs.contains { $0.title.contains("OtaAvailableReq") })
+        XCTAssertTrue(otaLogs.contains { $0.title.contains("OtaProgressReport") })
+        XCTAssertEqual(GBProtocolNames.opcode(GBOpCode.otaUpgradeRequest), "0x66 OtaUpgradeReq")
+        XCTAssertEqual(GBProtocolNames.otaRetCode(37), "NOT_SUPPORTED")
+    }
+
     func testNoOOBAndDynamicPasscodeAssociation() async throws {
         // Dynamic PIN source (0x01), capability bit 0 set.
         let dynamic = try makeServerAndClient { config in

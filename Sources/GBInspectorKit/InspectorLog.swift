@@ -19,6 +19,7 @@ public enum InspectorLogCategory: String, CaseIterable, Sendable, Codable {
     case productInfo
     case model
     case business
+    case ota
     case acl
     case ui
 }
