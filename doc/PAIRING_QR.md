@@ -25,7 +25,7 @@ https://<host>/<path>#gb=<base64url>&m=<可选厂商扩展>
 
 附录 E.1 部分条款存在歧义或未给出具体数值，本实现采用以下约定（代码注释与测试同步约束）：
 
-1. **编码字母表**：E.1.1 曾出现 “Base38” 字样，但各详细条款均按 Base64 URL 安全字母表描述。实现采用 RFC 4648 base64url（`A-Z a-z 0-9 - _`），**不带 `=` 填充**，并要求解码后重新编码与原串完全一致（拒绝非规范编码）。
+1. **编码字母表**：各详细条款按 Base64 URL 安全字母表描述。实现采用 RFC 4648 base64url（`A-Z a-z 0-9 - _`），**不带 `=` 填充**，并要求解码后重新编码与原串完全一致（拒绝非规范编码）。
 2. **Version 字段**：3 bit 格式版本，标准未给出当前具体版本号；本实现固定 `GBAppendixE1.currentVersion = 1`，解析要求 `version == 1`。
 3. **位序**：3 bit Version + 16 bit Capability + 5 bit RFU 按 **MSB 优先**打包到前 3 字节，RFU/padding 必须为 0：
    - `byte0 = (version << 5) | ((capability >> 11) & 0x1F)`
