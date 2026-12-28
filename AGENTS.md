@@ -18,7 +18,7 @@
 2. **协议实现只有一份**。设备端与控制器共用 `GBCodec` / `GBCrypto` / `GBModel` / `GBTransport` / `GBStack`；配网二维码格式由 `GBPairing` 的 `GBDeviceQRCode` 统一编解码；`GBDeviceCoreKit` 用 `@_exported import` 聚合它们。控制器特有逻辑（状态机、DNS-SD 浏览、远端模型解析、日志条目）放在 `GBInspectorKit`。
 3. **不要为每个产品手写设备类**。设备来自 `Sources/GBModel/Resources/templates/*.json` 与 `products/*.json`；新增产品 = 新增 JSON。
 4. **设计与代码对齐 xiot-core 思路**：产品规范（`GBSpecification` / `gb-spec.json`）→ 产品模板（`GBDeviceTemplate`）→ 产品定义（`GBProductDefinition`）→ 运行时设备实例（`GBDeviceInstance` / `GBService` / `GBProperty`），约束与访问控制（`GBAccess` / `GBPropertyConstraint`）与数值缩放（`scale` 系数）统一校验。
-5. **规格以 Part 1 Markdown 为准**：`/Users/ouyang/works/gb-t-46456/gb-docs/gb-iot/智能家居互联互通_第1部分_局域网接入要求_12221500_清稿.md`。第 1 部分与第 2 部分操作码/mDNS 键不一致时以第 1 部分为准。**不要读取 `gb-iot/doc/` 里的 docx（用户明确要求）；只有用户明确核对原件时才动它**。
+5. **规格以 Part 1 Markdown 为准**：`/Users/ouyang/works/gb-iish/gb-docs/gb-iot/智能家居互联互通_第1部分_局域网接入要求_12221500_清稿.md`。第 1 部分与第 2 部分操作码/mDNS 键不一致时以第 1 部分为准。**不要读取 `gb-iot/doc/` 里的 docx（用户明确要求）；只有用户明确核对原件时才动它**。
 6. 语言模式：Swift 5（`swiftLanguageModes: [.v5]`），最低 macOS 14 / iOS 17；库代码不得依赖 AppKit / UIKit / SwiftUI。
 7. 物模型 URN 命名空间固定为 `gb-t-46456`，不要再写回 `gb-spec`。
 8. 改动实现必须同步文档：`doc/DESIGN.md`、`doc/PAIRING_QR.md`（二维码格式）、本文件、`README.md`（如涉及）。
