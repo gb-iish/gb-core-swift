@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:electric-curtain:00003830:lzjma:w87lvd:1",
+  "type": "urn:gb-iish:device:electric-curtain:00003830:lzjma:w87lvd:1",
   "description": {
     "en-US": "Smart curtain and awning drive device",
     "zh-CN": "智能窗帘、遮阳棚驱动装置",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:lzjma:w87lvd:1",
+      "type": "urn:gb-iish:service:device-info:00000000:lzjma:w87lvd:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:lzjma:w87lvd:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:curtain:00000700:lzjma:w87lvd:1",
+      "type": "urn:gb-iish:service:curtain:00000700:lzjma:w87lvd:1",
       "description": {
         "en-US": "Curtain",
         "zh-CN": "窗帘",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:work-status:0000396d:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:property:work-status:0000396d:lzjma:w87lvd:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -83,7 +83,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:motor-control:0000396e:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:property:motor-control:0000396e:lzjma:w87lvd:1",
           "description": {
             "en-US": "Motor control",
             "zh-CN": "电机控制",
@@ -146,7 +146,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:curtain-speed:0000396f:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:property:curtain-speed:0000396f:lzjma:w87lvd:1",
           "description": {
             "en-US": "Speed level",
             "zh-CN": "速度档位",
@@ -187,7 +187,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:curtain-speed-value:00003970:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:property:curtain-speed-value:00003970:lzjma:w87lvd:1",
           "description": {
             "en-US": "Stepless speed control",
             "zh-CN": "无级调速",
@@ -208,7 +208,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:motor-reverse:00003971:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:property:motor-reverse:00003971:lzjma:w87lvd:1",
           "description": {
             "en-US": "Motor reverse",
             "zh-CN": "电机反向",
@@ -241,7 +241,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:manual-mode:00003972:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:property:manual-mode:00003972:lzjma:w87lvd:1",
           "description": {
             "en-US": "Pull-to-start",
             "zh-CN": "手拉启动",
@@ -274,7 +274,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:current-position:00003973:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:property:current-position:00003973:lzjma:w87lvd:1",
           "description": {
             "en-US": "Current position<br>(Note: 0 means fully closed,<br>100 means fully open)",
             "zh-CN": "当前位置<br>(注:0对应全关闭，<br>100对应全打开)",
@@ -294,7 +294,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:target-position:00003974:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:property:target-position:00003974:lzjma:w87lvd:1",
           "description": {
             "en-US": "Set position<br>(Note: 0 means fully closed, <br>100 means fully open)",
             "zh-CN": "设置位置<br>(注:0对应全关闭，<br>100对应全打开)",
@@ -315,7 +315,7 @@
         },
         {
           "iid": 9,
-          "type": "urn:gb-t-46456:property:jog-direction:00003977:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:property:jog-direction:00003977:lzjma:w87lvd:1",
           "description": {
             "en-US": "Jog direction",
             "zh-CN": "点动方向",
@@ -346,7 +346,7 @@
         },
         {
           "iid": 10,
-          "type": "urn:gb-t-46456:property:travel-time:00003975:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:property:travel-time:00003975:lzjma:w87lvd:1",
           "description": {
             "en-US": "Total run time",
             "zh-CN": "全程运行时间",
@@ -366,7 +366,7 @@
         },
         {
           "iid": 11,
-          "type": "urn:gb-t-46456:property:angle:00003976:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:property:angle:00003976:lzjma:w87lvd:1",
           "description": {
             "en-US": "Dimming angle",
             "zh-CN": "调光角度",
@@ -389,7 +389,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:curtain-control:0000396d:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:action:curtain-control:0000396d:lzjma:w87lvd:1",
           "description": {
             "en-US": "Open/close control",
             "zh-CN": "开合控制",
@@ -397,7 +397,7 @@
           },
           "in": [
             {
-              "type": "urn:gb-t-46456:property:motor-control:0000396e:lzjma:w87lvd:1",
+              "type": "urn:gb-iish:property:motor-control:0000396e:lzjma:w87lvd:1",
               "repeat": [
                 1,
                 1
@@ -408,7 +408,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:clear-travel:0000396e:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:action:clear-travel:0000396e:lzjma:w87lvd:1",
           "description": {
             "en-US": "Clear route",
             "zh-CN": "清除行程",
@@ -419,7 +419,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:action:adjust-travel:0000396f:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:action:adjust-travel:0000396f:lzjma:w87lvd:1",
           "description": {
             "en-US": "Calibration stroke",
             "zh-CN": "校准行程",
@@ -430,7 +430,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:action:jog-control:00003970:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:action:jog-control:00003970:lzjma:w87lvd:1",
           "description": {
             "en-US": "Jog control",
             "zh-CN": "点动控制",
@@ -438,7 +438,7 @@
           },
           "in": [
             {
-              "type": "urn:gb-t-46456:property:jog-direction:00003977:lzjma:w87lvd:1",
+              "type": "urn:gb-iish:property:jog-direction:00003977:lzjma:w87lvd:1",
               "repeat": [
                 1,
                 1
@@ -452,7 +452,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:fault-alert:00000703:lzjma:w87lvd:1",
+      "type": "urn:gb-iish:service:fault-alert:00000703:lzjma:w87lvd:1",
       "description": {
         "en-US": "Faults and alerts",
         "zh-CN": "故障与提醒",
@@ -461,7 +461,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00003978:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:property:err-list:00003978:lzjma:w87lvd:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",
@@ -488,7 +488,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:overheat-protection:0000396e:lzjma:w87lvd:1",
+          "type": "urn:gb-iish:event:overheat-protection:0000396e:lzjma:w87lvd:1",
           "description": {
             "en-US": "Overtemperature protection",
             "zh-CN": "过温保护",

@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:passive-infrared-detector:00005345:ascb:xpub9n:1",
+  "type": "urn:gb-iish:device:passive-infrared-detector:00005345:ascb:xpub9n:1",
   "description": {
     "en-US": "Passive infrared intrusion detector",
     "zh-CN": "被动红外入侵探测器",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:ascb:xpub9n:1",
+      "type": "urn:gb-iish:service:device-info:00000000:ascb:xpub9n:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:ascb:xpub9n:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:ascb:xpub9n:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:pir-detector:00000e06:ascb:xpub9n:1",
+      "type": "urn:gb-iish:service:pir-detector:00000e06:ascb:xpub9n:1",
       "description": {
         "en-US": "Passive infrared intrusion detector",
         "zh-CN": "被动红外入侵探测器",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:pir-alarm-status:00006401:ascb:xpub9n:1",
+          "type": "urn:gb-iish:property:pir-alarm-status:00006401:ascb:xpub9n:1",
           "description": {
             "en-US": "PIR alarm status",
             "zh-CN": "PIR告警状态",
@@ -78,7 +78,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:pir-move-alarm:00006401:ascb:xpub9n:1",
+          "type": "urn:gb-iish:event:pir-move-alarm:00006401:ascb:xpub9n:1",
           "description": {
             "en-US": "Motion alarm",
             "zh-CN": "有人移动告警",

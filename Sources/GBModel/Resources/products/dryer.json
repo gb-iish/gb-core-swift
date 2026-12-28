@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:dryer:00003134:ssia:h0kxzu:1",
+  "type": "urn:gb-iish:device:dryer:00003134:ssia:h0kxzu:1",
   "description": {
     "en-US": "Dryer",
     "zh-CN": "干衣机",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:ssia:h0kxzu:1",
+      "type": "urn:gb-iish:service:device-info:00000000:ssia:h0kxzu:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:ssia:h0kxzu:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:ssia:h0kxzu:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:ssia:h0kxzu:1",
+      "type": "urn:gb-iish:service:on-off:00000001:ssia:h0kxzu:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:ssia:h0kxzu:1",
+          "type": "urn:gb-iish:property:on:00000065:ssia:h0kxzu:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:dryer:00000106:ssia:h0kxzu:1",
+      "type": "urn:gb-iish:service:dryer:00000106:ssia:h0kxzu:1",
       "description": {
         "en-US": "Dryer",
         "zh-CN": "干衣机",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:dry-cycle:00001771:ssia:h0kxzu:1",
+          "type": "urn:gb-iish:property:dry-cycle:00001771:ssia:h0kxzu:1",
           "description": {
             "en-US": "Drying program",
             "zh-CN": "烘干程序",
@@ -170,7 +170,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:work-status:00001772:ssia:h0kxzu:1",
+          "type": "urn:gb-iish:property:work-status:00001772:ssia:h0kxzu:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -234,7 +234,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:remaining-time:00001773:ssia:h0kxzu:1",
+          "type": "urn:gb-iish:property:remaining-time:00001773:ssia:h0kxzu:1",
           "description": {
             "en-US": "Remaining run time",
             "zh-CN": "剩余运行时间",
@@ -254,7 +254,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:dry-level:00001774:ssia:h0kxzu:1",
+          "type": "urn:gb-iish:property:dry-level:00001774:ssia:h0kxzu:1",
           "description": {
             "en-US": "Dryness level",
             "zh-CN": "干燥程度",
@@ -303,7 +303,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:door-status:00001713:ssia:h0kxzu:1",
+          "type": "urn:gb-iish:property:door-status:00001713:ssia:h0kxzu:1",
           "description": {
             "en-US": "Door status",
             "zh-CN": "门状态",
@@ -335,7 +335,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:door-lock-status:00001714:ssia:h0kxzu:1",
+          "type": "urn:gb-iish:property:door-lock-status:00001714:ssia:h0kxzu:1",
           "description": {
             "en-US": "Door lock status",
             "zh-CN": "门锁状态",
@@ -367,7 +367,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:dry-time:00001775:ssia:h0kxzu:1",
+          "type": "urn:gb-iish:property:dry-time:00001775:ssia:h0kxzu:1",
           "description": {
             "en-US": "Drying time",
             "zh-CN": "烘干时间",
@@ -390,7 +390,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:start:00000065:ssia:h0kxzu:1",
+          "type": "urn:gb-iish:action:start:00000065:ssia:h0kxzu:1",
           "description": {
             "en-US": "Start",
             "zh-CN": "启动",
@@ -401,7 +401,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:pause:00000066:ssia:h0kxzu:1",
+          "type": "urn:gb-iish:action:pause:00000066:ssia:h0kxzu:1",
           "description": {
             "en-US": "Pause",
             "zh-CN": "暂停",
@@ -412,7 +412,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:action:stop:00000067:ssia:h0kxzu:1",
+          "type": "urn:gb-iish:action:stop:00000067:ssia:h0kxzu:1",
           "description": {
             "en-US": "Stop",
             "zh-CN": "停止",
@@ -425,7 +425,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:dry-finished:00001771:ssia:h0kxzu:1",
+          "type": "urn:gb-iish:event:dry-finished:00001771:ssia:h0kxzu:1",
           "description": {
             "en-US": "Drying complete",
             "zh-CN": "烘干完成",
@@ -437,7 +437,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:ssia:h0kxzu:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:ssia:h0kxzu:1",
       "description": {
         "en-US": "Child lock",
         "zh-CN": "童锁",
@@ -446,7 +446,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:ssia:h0kxzu:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:ssia:h0kxzu:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",
@@ -483,7 +483,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:remote-control:00000003:ssia:h0kxzu:1",
+      "type": "urn:gb-iish:service:remote-control:00000003:ssia:h0kxzu:1",
       "description": {
         "en-US": "Remote control authorization",
         "zh-CN": "远程控制授权",
@@ -492,7 +492,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:remote-control:00000066:ssia:h0kxzu:1",
+          "type": "urn:gb-iish:property:remote-control:00000066:ssia:h0kxzu:1",
           "description": {
             "en-US": "Remote control authorization",
             "zh-CN": "远程控制授权",
@@ -528,7 +528,7 @@
     },
     {
       "iid": 6,
-      "type": "urn:gb-t-46456:service:fault-alert:0000010d:ssia:h0kxzu:1",
+      "type": "urn:gb-iish:service:fault-alert:0000010d:ssia:h0kxzu:1",
       "description": {
         "en-US": "Faults and alerts",
         "zh-CN": "故障与提醒",
@@ -537,7 +537,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00001778:ssia:h0kxzu:1",
+          "type": "urn:gb-iish:property:err-list:00001778:ssia:h0kxzu:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:dishwasher:00003138:ifrk:y9wq0:1",
+  "type": "urn:gb-iish:device:dishwasher:00003138:ifrk:y9wq0:1",
   "description": {
     "en-US": "Dishwasher",
     "zh-CN": "洗碗机",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:ifrk:y9wq0:1",
+      "type": "urn:gb-iish:service:device-info:00000000:ifrk:y9wq0:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:ifrk:y9wq0:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:ifrk:y9wq0:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:ifrk:y9wq0:1",
+      "type": "urn:gb-iish:service:on-off:00000001:ifrk:y9wq0:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:ifrk:y9wq0:1",
+          "type": "urn:gb-iish:property:on:00000065:ifrk:y9wq0:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:dishwasher:00000107:ifrk:y9wq0:1",
+      "type": "urn:gb-iish:service:dishwasher:00000107:ifrk:y9wq0:1",
       "description": {
         "en-US": "Dishwasher",
         "zh-CN": "洗碗机",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:wash-prog:000017d5:ifrk:y9wq0:1",
+          "type": "urn:gb-iish:property:wash-prog:000017d5:ifrk:y9wq0:1",
           "description": {
             "en-US": "Wash program",
             "zh-CN": "洗涤程序",
@@ -210,7 +210,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:work-status:000017d6:ifrk:y9wq0:1",
+          "type": "urn:gb-iish:property:work-status:000017d6:ifrk:y9wq0:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -282,7 +282,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:remaining-time:000017d7:ifrk:y9wq0:1",
+          "type": "urn:gb-iish:property:remaining-time:000017d7:ifrk:y9wq0:1",
           "description": {
             "en-US": "Remaining run time",
             "zh-CN": "剩余运行时间",
@@ -302,7 +302,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:storage-time:000017db:ifrk:y9wq0:1",
+          "type": "urn:gb-iish:property:storage-time:000017db:ifrk:y9wq0:1",
           "description": {
             "en-US": "Set storage time",
             "zh-CN": "设置存储时间",
@@ -323,7 +323,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:door-lock-status:00001714:ifrk:y9wq0:1",
+          "type": "urn:gb-iish:property:door-lock-status:00001714:ifrk:y9wq0:1",
           "description": {
             "en-US": "Door lock status",
             "zh-CN": "门锁状态",
@@ -357,7 +357,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:start:00000065:ifrk:y9wq0:1",
+          "type": "urn:gb-iish:action:start:00000065:ifrk:y9wq0:1",
           "description": {
             "en-US": "Start",
             "zh-CN": "启动",
@@ -368,7 +368,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:pause:00000066:ifrk:y9wq0:1",
+          "type": "urn:gb-iish:action:pause:00000066:ifrk:y9wq0:1",
           "description": {
             "en-US": "Pause",
             "zh-CN": "暂停",
@@ -379,7 +379,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:action:stop:00000067:ifrk:y9wq0:1",
+          "type": "urn:gb-iish:action:stop:00000067:ifrk:y9wq0:1",
           "description": {
             "en-US": "Stop",
             "zh-CN": "停止",
@@ -392,7 +392,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:wash-finished:0000170d:ifrk:y9wq0:1",
+          "type": "urn:gb-iish:event:wash-finished:0000170d:ifrk:y9wq0:1",
           "description": {
             "en-US": "Wash complete",
             "zh-CN": "洗涤完成",
@@ -404,7 +404,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:consumables:00000108:ifrk:y9wq0:1",
+      "type": "urn:gb-iish:service:consumables:00000108:ifrk:y9wq0:1",
       "description": {
         "en-US": "Consumable management",
         "zh-CN": "耗材管理",
@@ -413,7 +413,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:salt-lack-flag:000017d8:ifrk:y9wq0:1",
+          "type": "urn:gb-iish:property:salt-lack-flag:000017d8:ifrk:y9wq0:1",
           "description": {
             "en-US": "Water softener salt status",
             "zh-CN": "软水盐状态",
@@ -445,7 +445,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:brightener-lack-flag:000017d9:ifrk:y9wq0:1",
+          "type": "urn:gb-iish:property:brightener-lack-flag:000017d9:ifrk:y9wq0:1",
           "description": {
             "en-US": "Rinse aid status",
             "zh-CN": "漂洗剂状态",
@@ -477,7 +477,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:detergent-lack-flag:000017da:ifrk:y9wq0:1",
+          "type": "urn:gb-iish:property:detergent-lack-flag:000017da:ifrk:y9wq0:1",
           "description": {
             "en-US": "Dishwasher detergent status",
             "zh-CN": "洗碗液状态",
@@ -513,7 +513,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:ifrk:y9wq0:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:ifrk:y9wq0:1",
       "description": {
         "en-US": "Child lock",
         "zh-CN": "童锁",
@@ -522,7 +522,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:ifrk:y9wq0:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:ifrk:y9wq0:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",
@@ -559,7 +559,7 @@
     },
     {
       "iid": 6,
-      "type": "urn:gb-t-46456:service:remote-control:00000003:ifrk:y9wq0:1",
+      "type": "urn:gb-iish:service:remote-control:00000003:ifrk:y9wq0:1",
       "description": {
         "en-US": "Remote control authorization",
         "zh-CN": "远程控制授权",
@@ -568,7 +568,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:remote-control:00000066:ifrk:y9wq0:1",
+          "type": "urn:gb-iish:property:remote-control:00000066:ifrk:y9wq0:1",
           "description": {
             "en-US": "Remote control authorization",
             "zh-CN": "远程控制授权",

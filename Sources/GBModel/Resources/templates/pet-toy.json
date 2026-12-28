@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:pet-toy:00003936:gb:pet-toy:1",
+  "type": "urn:gb-iish:device:pet-toy:00003936:gb:pet-toy:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Pet toy",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:pet-toy:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:pet-toy:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:pet-toy:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:pet-toy:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:pet-patrol-bot:00000804:gb:pet-toy:1",
+      "type": "urn:gb-iish:service:pet-patrol-bot:00000804:gb:pet-toy:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:move-control:00003c8d:gb:pet-toy:1",
+          "type": "urn:gb-iish:property:move-control:00003c8d:gb:pet-toy:1",
           "description": {
             "en-US": "Movement control",
             "zh-CN": "移动控制",
@@ -111,7 +111,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:speed-level:00003c8e:gb:pet-toy:1",
+          "type": "urn:gb-iish:property:speed-level:00003c8e:gb:pet-toy:1",
           "description": {
             "en-US": "Movement speed",
             "zh-CN": "移动速度",
@@ -166,7 +166,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:battery:00000005:gb:pet-toy:1",
+      "type": "urn:gb-iish:service:battery:00000005:gb:pet-toy:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -178,7 +178,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:gb:pet-toy:1",
+          "type": "urn:gb-iish:property:battery:0000006a:gb:pet-toy:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",
@@ -199,7 +199,7 @@
         },
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:charging-status:0000006b:gb:pet-toy:1",
+          "type": "urn:gb-iish:property:charging-status:0000006b:gb:pet-toy:1",
           "description": {
             "en-US": "Battery charging status",
             "zh-CN": "电池充电状态",
@@ -243,7 +243,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:low-battery-alarm:00000065:gb:pet-toy:1",
+          "type": "urn:gb-iish:event:low-battery-alarm:00000065:gb:pet-toy:1",
           "description": {
             "en-US": "Low battery alarm",
             "zh-CN": "低电量告警",

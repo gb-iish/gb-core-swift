@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:smart-aquarium:00003938:gypmfx:ei5m:1",
+  "type": "urn:gb-iish:device:smart-aquarium:00003938:gypmfx:ei5m:1",
   "description": {
     "en-US": "Smart fish tank",
     "zh-CN": "智能鱼缸",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gypmfx:ei5m:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gypmfx:ei5m:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gypmfx:ei5m:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:gypmfx:ei5m:1",
+      "type": "urn:gb-iish:service:on-off:00000001:gypmfx:ei5m:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:property:on:00000065:gypmfx:ei5m:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:aquarium-water:00000805:gypmfx:ei5m:1",
+      "type": "urn:gb-iish:service:aquarium-water:00000805:gypmfx:ei5m:1",
       "description": {
         "en-US": "Water body",
         "zh-CN": "水体",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:water-temperature:00002070:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:property:water-temperature:00002070:gypmfx:ei5m:1",
           "description": {
             "en-US": "Current water temperature",
             "zh-CN": "当前水温",
@@ -114,7 +114,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:water-pump:00000806:gypmfx:ei5m:1",
+      "type": "urn:gb-iish:service:water-pump:00000806:gypmfx:ei5m:1",
       "description": {
         "en-US": "Water pump",
         "zh-CN": "水泵",
@@ -123,7 +123,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:pump-switch:00003cf2:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:property:pump-switch:00003cf2:gypmfx:ei5m:1",
           "description": {
             "en-US": "Water pump switch",
             "zh-CN": "水泵开关",
@@ -156,7 +156,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:pump-status:00003cf3:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:property:pump-status:00003cf3:gypmfx:ei5m:1",
           "description": {
             "en-US": "Water pump running status",
             "zh-CN": "水泵运行状态",
@@ -224,7 +224,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:lighting:00000004:gypmfx:ei5m:1",
+      "type": "urn:gb-iish:service:lighting:00000004:gypmfx:ei5m:1",
       "description": {
         "en-US": "Lighting",
         "zh-CN": "照明",
@@ -233,7 +233,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:light-on-off:0000006e:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:property:light-on-off:0000006e:gypmfx:ei5m:1",
           "description": {
             "en-US": "Lighting switch",
             "zh-CN": "照明开关",
@@ -266,7 +266,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:brightness:0000006f:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:property:brightness:0000006f:gypmfx:ei5m:1",
           "description": {
             "en-US": "Lighting brightness",
             "zh-CN": "照明亮度",
@@ -287,7 +287,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:light-mode:00003cf1:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:property:light-mode:00003cf1:gypmfx:ei5m:1",
           "description": {
             "en-US": "Light mode",
             "zh-CN": "灯光模式",
@@ -362,7 +362,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:light-mode-switch:00003cf1:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:action:light-mode-switch:00003cf1:gypmfx:ei5m:1",
           "description": {
             "en-US": "Switch light mode",
             "zh-CN": "切换灯光模式",
@@ -376,7 +376,7 @@
     },
     {
       "iid": 6,
-      "type": "urn:gb-t-46456:service:feeding:00000807:gypmfx:ei5m:1",
+      "type": "urn:gb-iish:service:feeding:00000807:gypmfx:ei5m:1",
       "description": {
         "en-US": "Feeding",
         "zh-CN": "喂食",
@@ -385,7 +385,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:feed-source:00003cf5:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:property:feed-source:00003cf5:gypmfx:ei5m:1",
           "description": {
             "en-US": "Feeding command source",
             "zh-CN": "喂食指令来源",
@@ -434,7 +434,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:feed-portions:00003cf6:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:property:feed-portions:00003cf6:gypmfx:ei5m:1",
           "description": {
             "en-US": "Feeding portions",
             "zh-CN": "喂食份数",
@@ -454,7 +454,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:feeder-status:00003cf7:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:property:feeder-status:00003cf7:gypmfx:ei5m:1",
           "description": {
             "en-US": "Feeder status",
             "zh-CN": "喂食器状态",
@@ -502,7 +502,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:feed-success-portions:00003cf8:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:property:feed-success-portions:00003cf8:gypmfx:ei5m:1",
           "description": {
             "en-US": "Successful feeding portions",
             "zh-CN": "成功喂食份数",
@@ -521,7 +521,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:total-feed-portions:00003cf9:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:property:total-feed-portions:00003cf9:gypmfx:ei5m:1",
           "description": {
             "en-US": "Cumulative feeding portions",
             "zh-CN": "累计喂食份数",
@@ -540,7 +540,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:feed-timestamp:00003cfa:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:property:feed-timestamp:00003cfa:gypmfx:ei5m:1",
           "description": {
             "en-US": "Feeding timestamp",
             "zh-CN": "喂食时间戳",
@@ -559,7 +559,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:feed-error-code:00003cfb:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:property:feed-error-code:00003cfb:gypmfx:ei5m:1",
           "description": {
             "en-US": "Feeding error code",
             "zh-CN": "喂食错误码",
@@ -615,7 +615,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:light-mode:00003cf1:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:property:light-mode:00003cf1:gypmfx:ei5m:1",
           "description": {
             "en-US": "Light mode",
             "zh-CN": "灯光模式",
@@ -690,7 +690,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:feed-now:00003cf2:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:action:feed-now:00003cf2:gypmfx:ei5m:1",
           "description": {
             "en-US": "Feed now",
             "zh-CN": "立即喂食",
@@ -698,14 +698,14 @@
           },
           "in": [
             {
-              "type": "urn:gb-t-46456:property:feed-source:00003cf5:gypmfx:ei5m:1",
+              "type": "urn:gb-iish:property:feed-source:00003cf5:gypmfx:ei5m:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:feed-portions:00003cf6:gypmfx:ei5m:1",
+              "type": "urn:gb-iish:property:feed-portions:00003cf6:gypmfx:ei5m:1",
               "repeat": [
                 1,
                 1
@@ -718,7 +718,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:feed-record:00003cf1:gypmfx:ei5m:1",
+          "type": "urn:gb-iish:event:feed-record:00003cf1:gypmfx:ei5m:1",
           "description": {
             "en-US": "Feeding record",
             "zh-CN": "喂食记录",
@@ -726,42 +726,42 @@
           },
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:feed-error-code:00003cfb:gypmfx:ei5m:1",
+              "type": "urn:gb-iish:property:feed-error-code:00003cfb:gypmfx:ei5m:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:light-mode:00003cf1:gypmfx:ei5m:1",
+              "type": "urn:gb-iish:property:light-mode:00003cf1:gypmfx:ei5m:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:feed-source:00003cf5:gypmfx:ei5m:1",
+              "type": "urn:gb-iish:property:feed-source:00003cf5:gypmfx:ei5m:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:feed-portions:00003cf6:gypmfx:ei5m:1",
+              "type": "urn:gb-iish:property:feed-portions:00003cf6:gypmfx:ei5m:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:feed-success-portions:00003cf8:gypmfx:ei5m:1",
+              "type": "urn:gb-iish:property:feed-success-portions:00003cf8:gypmfx:ei5m:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:total-feed-portions:00003cf9:gypmfx:ei5m:1",
+              "type": "urn:gb-iish:property:total-feed-portions:00003cf9:gypmfx:ei5m:1",
               "repeat": [
                 1,
                 1

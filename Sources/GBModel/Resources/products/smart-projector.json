@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:smart-projector:00006130:twjvw:y33tz:1",
+  "type": "urn:gb-iish:device:smart-projector:00006130:twjvw:y33tz:1",
   "description": {
     "en-US": "Smart projector",
     "zh-CN": "智能投影仪",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:twjvw:y33tz:1",
+      "type": "urn:gb-iish:service:device-info:00000000:twjvw:y33tz:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:twjvw:y33tz:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:twjvw:y33tz:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:speaker:0000000a:twjvw:y33tz:1",
+      "type": "urn:gb-iish:service:speaker:0000000a:twjvw:y33tz:1",
       "description": {
         "en-US": "Speaker",
         "zh-CN": "扬声器",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:volume:0000006c:twjvw:y33tz:1",
+          "type": "urn:gb-iish:property:volume:0000006c:twjvw:y33tz:1",
           "description": {
             "en-US": "Volume",
             "zh-CN": "音量",
@@ -68,7 +68,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:virtual-remote-control:00001200:twjvw:y33tz:1",
+      "type": "urn:gb-iish:service:virtual-remote-control:00001200:twjvw:y33tz:1",
       "description": {
         "en-US": "Virtual remote control",
         "zh-CN": "虚拟遥控",
@@ -77,7 +77,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:keyboard-operation:00007b0e:twjvw:y33tz:1",
+          "type": "urn:gb-iish:property:keyboard-operation:00007b0e:twjvw:y33tz:1",
           "description": {
             "en-US": "Keypad operation",
             "zh-CN": "键盘操作",
@@ -214,7 +214,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:keyboard-control:00007b0d:twjvw:y33tz:1",
+          "type": "urn:gb-iish:action:keyboard-control:00007b0d:twjvw:y33tz:1",
           "description": {
             "en-US": "Button control",
             "zh-CN": "按键控制",
@@ -222,7 +222,7 @@
           },
           "in": [
             {
-              "type": "urn:gb-t-46456:property:keyboard-operation:00007b0e:twjvw:y33tz:1",
+              "type": "urn:gb-iish:property:keyboard-operation:00007b0e:twjvw:y33tz:1",
               "repeat": [
                 1,
                 1
@@ -236,7 +236,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:display:00001201:twjvw:y33tz:1",
+      "type": "urn:gb-iish:service:display:00001201:twjvw:y33tz:1",
       "description": {
         "en-US": "Display",
         "zh-CN": "显示",
@@ -245,7 +245,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:screen-on-off:0000006d:twjvw:y33tz:1",
+          "type": "urn:gb-iish:property:screen-on-off:0000006d:twjvw:y33tz:1",
           "description": {
             "en-US": "Screen switch",
             "zh-CN": "屏幕开关",
@@ -280,7 +280,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:keystone-correction:00007b0f:twjvw:y33tz:1",
+          "type": "urn:gb-iish:action:keystone-correction:00007b0f:twjvw:y33tz:1",
           "description": {
             "en-US": "Auto keystone correction",
             "zh-CN": "自动梯形校正",
@@ -291,7 +291,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:auto-focus:00007b0e:twjvw:y33tz:1",
+          "type": "urn:gb-iish:action:auto-focus:00007b0e:twjvw:y33tz:1",
           "description": {
             "en-US": "Auto focus",
             "zh-CN": "自动对焦",
@@ -305,7 +305,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:playback-control:00001202:twjvw:y33tz:1",
+      "type": "urn:gb-iish:service:playback-control:00001202:twjvw:y33tz:1",
       "description": {
         "en-US": "Playback control",
         "zh-CN": "播放控制",
@@ -314,7 +314,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:play-status:00007b0d:twjvw:y33tz:1",
+          "type": "urn:gb-iish:property:play-status:00007b0d:twjvw:y33tz:1",
           "description": {
             "en-US": "Playback status",
             "zh-CN": "播放状态",

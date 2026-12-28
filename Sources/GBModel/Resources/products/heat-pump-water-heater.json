@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:heat-pump-water-heater:00003432:gvvw:m02rf1:1",
+  "type": "urn:gb-iish:device:heat-pump-water-heater:00003432:gvvw:m02rf1:1",
   "description": {
     "en-US": "Heat pump water heater",
     "zh-CN": "热泵热水器",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gvvw:m02rf1:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gvvw:m02rf1:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gvvw:m02rf1:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gvvw:m02rf1:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:gvvw:m02rf1:1",
+      "type": "urn:gb-iish:service:on-off:00000001:gvvw:m02rf1:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gvvw:m02rf1:1",
+          "type": "urn:gb-iish:property:on:00000065:gvvw:m02rf1:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:heat-pump-water-heater:00000402:gvvw:m02rf1:1",
+      "type": "urn:gb-iish:service:heat-pump-water-heater:00000402:gvvw:m02rf1:1",
       "description": {
         "en-US": "Heat pump water heater",
         "zh-CN": "热泵热水器",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:target-water-temperature:00002c89:gvvw:m02rf1:1",
+          "type": "urn:gb-iish:property:target-water-temperature:00002c89:gvvw:m02rf1:1",
           "description": {
             "en-US": "Set water temperature",
             "zh-CN": "设置水温",
@@ -111,7 +111,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:water-temperature:00002070:gvvw:m02rf1:1",
+          "type": "urn:gb-iish:property:water-temperature:00002070:gvvw:m02rf1:1",
           "description": {
             "en-US": "Current water temperature",
             "zh-CN": "当前水温",
@@ -132,7 +132,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:work-status:00002c8a:gvvw:m02rf1:1",
+          "type": "urn:gb-iish:property:work-status:00002c8a:gvvw:m02rf1:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",

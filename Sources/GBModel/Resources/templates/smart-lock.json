@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:smart-lock:00004f30:gb:smart-lock:1",
+  "type": "urn:gb-iish:device:smart-lock:00004f30:gb:smart-lock:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Smart lock",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:smart-lock:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:smart-lock:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:smart-lock:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:smart-lock:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:door:00000c00:gb:smart-lock:1",
+      "type": "urn:gb-iish:service:door:00000c00:gb:smart-lock:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:entry-lock-status:000059d9:gb:smart-lock:1",
+          "type": "urn:gb-iish:property:entry-lock-status:000059d9:gb:smart-lock:1",
           "description": {
             "en-US": "Entry door lock status",
             "zh-CN": "入户门锁状态",
@@ -131,7 +131,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:battery:00000005:gb:smart-lock:1",
+      "type": "urn:gb-iish:service:battery:00000005:gb:smart-lock:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -143,7 +143,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:gb:smart-lock:1",
+          "type": "urn:gb-iish:property:battery:0000006a:gb:smart-lock:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",
@@ -169,7 +169,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:door-lock:00000c01:gb:smart-lock:1",
+      "type": "urn:gb-iish:service:door-lock:00000c01:gb:smart-lock:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -181,7 +181,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:open-way:000059da:gb:smart-lock:1",
+          "type": "urn:gb-iish:property:open-way:000059da:gb:smart-lock:1",
           "description": {
             "en-US": "Unlock type",
             "zh-CN": "开锁类型",
@@ -277,7 +277,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:alarm-type:000059db:gb:smart-lock:1",
+          "type": "urn:gb-iish:property:alarm-type:000059db:gb:smart-lock:1",
           "description": {
             "en-US": "Alarm type",
             "zh-CN": "告警类型",
@@ -365,7 +365,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:cert-id:000059dc:gb:smart-lock:1",
+          "type": "urn:gb-iish:property:cert-id:000059dc:gb:smart-lock:1",
           "description": {
             "en-US": "Credential number",
             "zh-CN": "凭证编号",
@@ -383,7 +383,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:doorbell-ring:000059d9:gb:smart-lock:1",
+          "type": "urn:gb-iish:event:doorbell-ring:000059d9:gb:smart-lock:1",
           "description": {
             "en-US": "Doorbell call",
             "zh-CN": "门铃呼叫",
@@ -394,7 +394,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:unlock-notice:000059da:gb:smart-lock:1",
+          "type": "urn:gb-iish:event:unlock-notice:000059da:gb:smart-lock:1",
           "description": {
             "en-US": "Unlock notification",
             "zh-CN": "开锁通知",
@@ -403,14 +403,14 @@
           "x-required": true,
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:open-way:000059da:gb:smart-lock:1",
+              "type": "urn:gb-iish:property:open-way:000059da:gb:smart-lock:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:cert-id:000059dc:gb:smart-lock:1",
+              "type": "urn:gb-iish:property:cert-id:000059dc:gb:smart-lock:1",
               "repeat": [
                 1,
                 1
@@ -420,7 +420,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:event:door-lock-alarm:000059db:gb:smart-lock:1",
+          "type": "urn:gb-iish:event:door-lock-alarm:000059db:gb:smart-lock:1",
           "description": {
             "en-US": "Door lock alarm",
             "zh-CN": "门锁报警",
@@ -429,7 +429,7 @@
           "x-required": true,
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:alarm-type:000059db:gb:smart-lock:1",
+              "type": "urn:gb-iish:property:alarm-type:000059db:gb:smart-lock:1",
               "repeat": [
                 1,
                 1

@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:vacuum-cleaner:00003143:hqdm:namu:1",
+  "type": "urn:gb-iish:device:vacuum-cleaner:00003143:hqdm:namu:1",
   "description": {
     "en-US": "Vacuum cleaner",
     "zh-CN": "吸尘器",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:hqdm:namu:1",
+      "type": "urn:gb-iish:service:device-info:00000000:hqdm:namu:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:hqdm:namu:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:hqdm:namu:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:battery:00000005:hqdm:namu:1",
+      "type": "urn:gb-iish:service:battery:00000005:hqdm:namu:1",
       "description": {
         "en-US": "Battery",
         "zh-CN": "电池",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:hqdm:namu:1",
+          "type": "urn:gb-iish:property:battery:0000006a:hqdm:namu:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",
@@ -67,7 +67,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:vacuum-cleaner:0000010a:hqdm:namu:1",
+      "type": "urn:gb-iish:service:vacuum-cleaner:0000010a:hqdm:namu:1",
       "description": {
         "en-US": "Vacuum cleaner",
         "zh-CN": "吸尘器",
@@ -76,7 +76,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:work-status:0000189d:hqdm:namu:1",
+          "type": "urn:gb-iish:property:work-status:0000189d:hqdm:namu:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -116,7 +116,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:base-station-status:0000189e:hqdm:namu:1",
+          "type": "urn:gb-iish:property:base-station-status:0000189e:hqdm:namu:1",
           "description": {
             "en-US": "Base station separation status",
             "zh-CN": "基站分离状态",

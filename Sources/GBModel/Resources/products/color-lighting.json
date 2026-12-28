@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:color-lighting:00000000:ltef:k3b3nl:1",
+  "type": "urn:gb-iish:device:color-lighting:00000000:ltef:k3b3nl:1",
   "description": {
     "en-US": "Color adjustable lighting product",
     "zh-CN": "调颜色照明产品",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:ltef:k3b3nl:1",
+      "type": "urn:gb-iish:service:device-info:00000000:ltef:k3b3nl:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:ltef:k3b3nl:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:ltef:k3b3nl:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:color-cct-light:000007d3:ltef:k3b3nl:1",
+      "type": "urn:gb-iish:service:color-cct-light:000007d3:ltef:k3b3nl:1",
       "description": {
         "en-US": "Color light fixture, extended color light",
         "zh-CN": "彩光灯具 扩展色灯",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:light-on-off:0000006e:ltef:k3b3nl:1",
+          "type": "urn:gb-iish:property:light-on-off:0000006e:ltef:k3b3nl:1",
           "description": {
             "en-US": "Lighting switch",
             "zh-CN": "照明开关",
@@ -76,7 +76,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:brightness:0000006f:ltef:k3b3nl:1",
+          "type": "urn:gb-iish:property:brightness:0000006f:ltef:k3b3nl:1",
           "description": {
             "en-US": "Lighting brightness",
             "zh-CN": "照明亮度",
@@ -97,7 +97,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:color-temperature:00003a3e:ltef:k3b3nl:1",
+          "type": "urn:gb-iish:property:color-temperature:00003a3e:ltef:k3b3nl:1",
           "description": {
             "en-US": "Color temperature",
             "zh-CN": "色温",
@@ -118,7 +118,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:color-mode:00004a39:ltef:k3b3nl:1",
+          "type": "urn:gb-iish:property:color-mode:00004a39:ltef:k3b3nl:1",
           "description": {
             "en-US": "Color mode",
             "zh-CN": "颜色模式",
@@ -174,7 +174,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:light-on-gradient-time:00004a3a:ltef:k3b3nl:1",
+          "type": "urn:gb-iish:property:light-on-gradient-time:00004a3a:ltef:k3b3nl:1",
           "description": {
             "en-US": "Light-on fade-in duration",
             "zh-CN": "开灯渐亮时长",
@@ -196,7 +196,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:light-off-gradient-time:00004a3b:ltef:k3b3nl:1",
+          "type": "urn:gb-iish:property:light-off-gradient-time:00004a3b:ltef:k3b3nl:1",
           "description": {
             "en-US": "Light fade-out duration",
             "zh-CN": "关灯渐灭时长",
@@ -218,7 +218,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:color-xy:00004a3c:ltef:k3b3nl:1",
+          "type": "urn:gb-iish:property:color-xy:00004a3c:ltef:k3b3nl:1",
           "description": {
             "en-US": "Current color XY coordinates",
             "zh-CN": "当前颜色XY坐标",
@@ -239,7 +239,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:color-rgb:00004a3e:ltef:k3b3nl:1",
+          "type": "urn:gb-iish:property:color-rgb:00004a3e:ltef:k3b3nl:1",
           "description": {
             "en-US": "RGB color",
             "zh-CN": "RGB色彩",
@@ -259,7 +259,7 @@
         },
         {
           "iid": 9,
-          "type": "urn:gb-t-46456:property:hue:00004a3f:ltef:k3b3nl:1",
+          "type": "urn:gb-iish:property:hue:00004a3f:ltef:k3b3nl:1",
           "description": {
             "en-US": "Hue",
             "zh-CN": "色相",
@@ -279,7 +279,7 @@
         },
         {
           "iid": 10,
-          "type": "urn:gb-t-46456:property:saturation:00004a40:ltef:k3b3nl:1",
+          "type": "urn:gb-iish:property:saturation:00004a40:ltef:k3b3nl:1",
           "description": {
             "en-US": "Saturation",
             "zh-CN": "饱和度",
@@ -300,7 +300,7 @@
         },
         {
           "iid": 11,
-          "type": "urn:gb-t-46456:property:trans-time:00000070:ltef:k3b3nl:1",
+          "type": "urn:gb-iish:property:trans-time:00000070:ltef:k3b3nl:1",
           "description": {
             "en-US": "Fade duration",
             "zh-CN": "渐变时长",
@@ -322,7 +322,7 @@
         },
         {
           "iid": 12,
-          "type": "urn:gb-t-46456:property:default-power-on-status:00004a42:ltef:k3b3nl:1",
+          "type": "urn:gb-iish:property:default-power-on-status:00004a42:ltef:k3b3nl:1",
           "description": {
             "en-US": "Default power-on state",
             "zh-CN": "默认上电状态",
@@ -363,7 +363,7 @@
         },
         {
           "iid": 13,
-          "type": "urn:gb-t-46456:property:wall-switch-enabled:00004a43:ltef:k3b3nl:1",
+          "type": "urn:gb-iish:property:wall-switch-enabled:00004a43:ltef:k3b3nl:1",
           "description": {
             "en-US": "Wall switch toggle mode enable",
             "zh-CN": "墙壁开关切换模式使能",
@@ -398,7 +398,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:toggle:00000068:ltef:k3b3nl:1",
+          "type": "urn:gb-iish:action:toggle:00000068:ltef:k3b3nl:1",
           "description": {
             "en-US": "On-off state toggle",
             "zh-CN": "开关状态切换",
@@ -409,7 +409,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:dev-identify:00004a39:ltef:k3b3nl:1",
+          "type": "urn:gb-iish:action:dev-identify:00004a39:ltef:k3b3nl:1",
           "description": {
             "en-US": "Device identification",
             "zh-CN": "设备识别",
@@ -423,7 +423,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:fault-alert:000007d7:ltef:k3b3nl:1",
+      "type": "urn:gb-iish:service:fault-alert:000007d7:ltef:k3b3nl:1",
       "description": {
         "en-US": "Faults and alerts",
         "zh-CN": "故障与提醒",
@@ -432,7 +432,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00004a46:ltef:k3b3nl:1",
+          "type": "urn:gb-iish:property:err-list:00004a46:ltef:k3b3nl:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

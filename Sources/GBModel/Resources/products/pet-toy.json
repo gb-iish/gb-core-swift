@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:pet-toy:00003936:unmtr:atbpuj:1",
+  "type": "urn:gb-iish:device:pet-toy:00003936:unmtr:atbpuj:1",
   "description": {
     "en-US": "Pet toy",
     "zh-CN": "宠物玩具",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:unmtr:atbpuj:1",
+      "type": "urn:gb-iish:service:device-info:00000000:unmtr:atbpuj:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:unmtr:atbpuj:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:unmtr:atbpuj:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:pet-patrol-bot:00000804:unmtr:atbpuj:1",
+      "type": "urn:gb-iish:service:pet-patrol-bot:00000804:unmtr:atbpuj:1",
       "description": {
         "en-US": "Pet cart",
         "zh-CN": "宠物小车",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:move-control:00003c8d:unmtr:atbpuj:1",
+          "type": "urn:gb-iish:property:move-control:00003c8d:unmtr:atbpuj:1",
           "description": {
             "en-US": "Movement control",
             "zh-CN": "移动控制",
@@ -100,7 +100,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:speed-level:00003c8e:unmtr:atbpuj:1",
+          "type": "urn:gb-iish:property:speed-level:00003c8e:unmtr:atbpuj:1",
           "description": {
             "en-US": "Movement speed",
             "zh-CN": "移动速度",
@@ -153,7 +153,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:battery:00000005:unmtr:atbpuj:1",
+      "type": "urn:gb-iish:service:battery:00000005:unmtr:atbpuj:1",
       "description": {
         "en-US": "Battery",
         "zh-CN": "电池",
@@ -162,7 +162,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:unmtr:atbpuj:1",
+          "type": "urn:gb-iish:property:battery:0000006a:unmtr:atbpuj:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",
@@ -182,7 +182,7 @@
         },
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:charging-status:0000006b:unmtr:atbpuj:1",
+          "type": "urn:gb-iish:property:charging-status:0000006b:unmtr:atbpuj:1",
           "description": {
             "en-US": "Battery charging status",
             "zh-CN": "电池充电状态",
@@ -225,7 +225,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:low-battery-alarm:00000065:unmtr:atbpuj:1",
+          "type": "urn:gb-iish:event:low-battery-alarm:00000065:unmtr:atbpuj:1",
           "description": {
             "en-US": "Low battery alarm",
             "zh-CN": "低电量告警",

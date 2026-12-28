@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:electric-pressure-cooker:00003341:gb:electric-pressure-cooker:1",
+  "type": "urn:gb-iish:device:electric-pressure-cooker:00003341:gb:electric-pressure-cooker:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Electric pressure cooker",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:electric-pressure-cooker:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:electric-pressure-cooker:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:electric-pressure-cooker:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:electric-pressure-cooker:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:pressure-cooker:00000304:gb:electric-pressure-cooker:1",
+      "type": "urn:gb-iish:service:pressure-cooker:00000304:gb:electric-pressure-cooker:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:0000251d:gb:electric-pressure-cooker:1",
+          "type": "urn:gb-iish:property:operation-mode:0000251d:gb:electric-pressure-cooker:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -119,7 +119,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:work-status:0000251e:gb:electric-pressure-cooker:1",
+          "type": "urn:gb-iish:property:work-status:0000251e:gb:electric-pressure-cooker:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -200,7 +200,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:cook-time:0000251f:gb:electric-pressure-cooker:1",
+          "type": "urn:gb-iish:property:cook-time:0000251f:gb:electric-pressure-cooker:1",
           "description": {
             "en-US": "Set cooking time",
             "zh-CN": "设置烹饪时间",
@@ -222,7 +222,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:remaining-cook-time:00002520:gb:electric-pressure-cooker:1",
+          "type": "urn:gb-iish:property:remaining-cook-time:00002520:gb:electric-pressure-cooker:1",
           "description": {
             "en-US": "Remaining cooking time",
             "zh-CN": "剩余烹饪时间",
@@ -243,7 +243,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:reservation-time:00002521:gb:electric-pressure-cooker:1",
+          "type": "urn:gb-iish:property:reservation-time:00002521:gb:electric-pressure-cooker:1",
           "description": {
             "en-US": "Reservation time",
             "zh-CN": "预约时间",
@@ -265,7 +265,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:heat-keeping-time:00002522:gb:electric-pressure-cooker:1",
+          "type": "urn:gb-iish:property:heat-keeping-time:00002522:gb:electric-pressure-cooker:1",
           "description": {
             "en-US": "Keep-warm elapsed time",
             "zh-CN": "已保温时间",
@@ -286,7 +286,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:cook-pressure:00002523:gb:electric-pressure-cooker:1",
+          "type": "urn:gb-iish:property:cook-pressure:00002523:gb:electric-pressure-cooker:1",
           "description": {
             "en-US": "Pressure",
             "zh-CN": "压力",
@@ -308,7 +308,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:taste:00002524:gb:electric-pressure-cooker:1",
+          "type": "urn:gb-iish:property:taste:00002524:gb:electric-pressure-cooker:1",
           "description": {
             "en-US": "Flavor",
             "zh-CN": "口感",
@@ -358,7 +358,7 @@
         },
         {
           "iid": 9,
-          "type": "urn:gb-t-46456:property:lid-state:00002525:gb:electric-pressure-cooker:1",
+          "type": "urn:gb-iish:property:lid-state:00002525:gb:electric-pressure-cooker:1",
           "description": {
             "en-US": "Pot lid open/close status",
             "zh-CN": "锅盖开合状态",
@@ -393,7 +393,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:pause:00000066:gb:electric-pressure-cooker:1",
+          "type": "urn:gb-iish:action:pause:00000066:gb:electric-pressure-cooker:1",
           "description": {
             "en-US": "Pause",
             "zh-CN": "暂停",
@@ -405,7 +405,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:stop:00000067:gb:electric-pressure-cooker:1",
+          "type": "urn:gb-iish:action:stop:00000067:gb:electric-pressure-cooker:1",
           "description": {
             "en-US": "Stop",
             "zh-CN": "停止",
@@ -417,7 +417,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:action:start-cooking:0000251d:gb:electric-pressure-cooker:1",
+          "type": "urn:gb-iish:action:start-cooking:0000251d:gb:electric-pressure-cooker:1",
           "description": {
             "en-US": "Start cooking program",
             "zh-CN": "开始烹饪程序",
@@ -426,28 +426,28 @@
           "x-required": true,
           "in": [
             {
-              "type": "urn:gb-t-46456:property:operation-mode:0000251d:gb:electric-pressure-cooker:1",
+              "type": "urn:gb-iish:property:operation-mode:0000251d:gb:electric-pressure-cooker:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:cook-time:0000251f:gb:electric-pressure-cooker:1",
+              "type": "urn:gb-iish:property:cook-time:0000251f:gb:electric-pressure-cooker:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:taste:00002524:gb:electric-pressure-cooker:1",
+              "type": "urn:gb-iish:property:taste:00002524:gb:electric-pressure-cooker:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:cook-pressure:00002523:gb:electric-pressure-cooker:1",
+              "type": "urn:gb-iish:property:cook-pressure:00002523:gb:electric-pressure-cooker:1",
               "repeat": [
                 1,
                 1
@@ -460,7 +460,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:cook-finished:0000238d:gb:electric-pressure-cooker:1",
+          "type": "urn:gb-iish:event:cook-finished:0000238d:gb:electric-pressure-cooker:1",
           "description": {
             "en-US": "Cooking complete",
             "zh-CN": "烹饪完成",
@@ -474,7 +474,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:remote-control:00000003:gb:electric-pressure-cooker:1",
+      "type": "urn:gb-iish:service:remote-control:00000003:gb:electric-pressure-cooker:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -486,7 +486,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:remote-control:00000066:gb:electric-pressure-cooker:1",
+          "type": "urn:gb-iish:property:remote-control:00000066:gb:electric-pressure-cooker:1",
           "description": {
             "en-US": "Remote control authorization",
             "zh-CN": "远程控制授权",

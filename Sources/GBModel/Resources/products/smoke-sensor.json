@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:smoke-sensor:00005330:klgp:lwr8pj:1",
+  "type": "urn:gb-iish:device:smoke-sensor:00005330:klgp:lwr8pj:1",
   "description": {
     "en-US": "Smoke sensor",
     "zh-CN": "烟雾传感器",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:klgp:lwr8pj:1",
+      "type": "urn:gb-iish:service:device-info:00000000:klgp:lwr8pj:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:klgp:lwr8pj:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:klgp:lwr8pj:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:smoke-sensor:00000e00:klgp:lwr8pj:1",
+      "type": "urn:gb-iish:service:smoke-sensor:00000e00:klgp:lwr8pj:1",
       "description": {
         "en-US": "Smoke sensor",
         "zh-CN": "烟雾传感器",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:smoke-alarm-status:000061a9:klgp:lwr8pj:1",
+          "type": "urn:gb-iish:property:smoke-alarm-status:000061a9:klgp:lwr8pj:1",
           "description": {
             "en-US": "Smoke alarm status",
             "zh-CN": "烟雾告警状态",
@@ -94,7 +94,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:smoke-alarm:000061a9:klgp:lwr8pj:1",
+          "type": "urn:gb-iish:event:smoke-alarm:000061a9:klgp:lwr8pj:1",
           "description": {
             "en-US": "Smoke alarm",
             "zh-CN": "烟雾告警",
@@ -104,7 +104,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:smoke-alarm-clear:000061aa:klgp:lwr8pj:1",
+          "type": "urn:gb-iish:event:smoke-alarm-clear:000061aa:klgp:lwr8pj:1",
           "description": {
             "en-US": "Smoke alarm cleared",
             "zh-CN": "烟雾告警解除",
@@ -116,7 +116,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:battery:00000005:klgp:lwr8pj:1",
+      "type": "urn:gb-iish:service:battery:00000005:klgp:lwr8pj:1",
       "description": {
         "en-US": "Battery",
         "zh-CN": "电池",
@@ -125,7 +125,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:klgp:lwr8pj:1",
+          "type": "urn:gb-iish:property:battery:0000006a:klgp:lwr8pj:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",
@@ -145,7 +145,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:low-battery:000061aa:klgp:lwr8pj:1",
+          "type": "urn:gb-iish:property:low-battery:000061aa:klgp:lwr8pj:1",
           "description": {
             "en-US": "Low battery status",
             "zh-CN": "低电量状态",

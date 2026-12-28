@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:temperature-humidity-sensor:00005730:kcni:udn7s:1",
+  "type": "urn:gb-iish:device:temperature-humidity-sensor:00005730:kcni:udn7s:1",
   "description": {
     "en-US": "Temperature sensor, humidity sensor, temperature and humidity sensor",
     "zh-CN": "温度传感器、湿度传感器、温湿度传感器",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:kcni:udn7s:1",
+      "type": "urn:gb-iish:service:device-info:00000000:kcni:udn7s:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:kcni:udn7s:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:kcni:udn7s:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:environment-data:00000006:kcni:udn7s:1",
+      "type": "urn:gb-iish:service:environment-data:00000006:kcni:udn7s:1",
       "description": {
         "en-US": "Environmental parameters",
         "zh-CN": "环境参数",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:current-temperature:00000068:kcni:udn7s:1",
+          "type": "urn:gb-iish:property:current-temperature:00000068:kcni:udn7s:1",
           "description": {
             "en-US": "Current temperature",
             "zh-CN": "当前温度",
@@ -64,7 +64,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:current-humidity:00000069:kcni:udn7s:1",
+          "type": "urn:gb-iish:property:current-humidity:00000069:kcni:udn7s:1",
           "description": {
             "en-US": "Current humidity",
             "zh-CN": "当前湿度",
@@ -89,7 +89,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:display-unit:00001000:kcni:udn7s:1",
+      "type": "urn:gb-iish:service:display-unit:00001000:kcni:udn7s:1",
       "description": {
         "en-US": "Product display unit",
         "zh-CN": "产品显示单位",
@@ -98,7 +98,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:temperature-unit:0000714a:kcni:udn7s:1",
+          "type": "urn:gb-iish:property:temperature-unit:0000714a:kcni:udn7s:1",
           "description": {
             "en-US": "Temperature display unit",
             "zh-CN": "温度显示单位",
@@ -135,7 +135,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:battery:00000005:kcni:udn7s:1",
+      "type": "urn:gb-iish:service:battery:00000005:kcni:udn7s:1",
       "description": {
         "en-US": "Battery",
         "zh-CN": "电池",
@@ -144,7 +144,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:kcni:udn7s:1",
+          "type": "urn:gb-iish:property:battery:0000006a:kcni:udn7s:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",

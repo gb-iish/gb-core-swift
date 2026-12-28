@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:dehumidifier:00003238:gb:dehumidifier:1",
+  "type": "urn:gb-iish:device:dehumidifier:00003238:gb:dehumidifier:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Dehumidifier",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:dehumidifier:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:dehumidifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:dehumidifier:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:dehumidifier:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:gb:dehumidifier:1",
+      "type": "urn:gb-iish:service:on-off:00000001:gb:dehumidifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gb:dehumidifier:1",
+          "type": "urn:gb-iish:property:on:00000065:gb:dehumidifier:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -92,7 +92,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:dehumidifier:00000208:gb:dehumidifier:1",
+      "type": "urn:gb-iish:service:dehumidifier:00000208:gb:dehumidifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -104,7 +104,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:00001edd:gb:dehumidifier:1",
+          "type": "urn:gb-iish:property:operation-mode:00001edd:gb:dehumidifier:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -170,7 +170,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:target-humidity:00001edf:gb:dehumidifier:1",
+          "type": "urn:gb-iish:property:target-humidity:00001edf:gb:dehumidifier:1",
           "description": {
             "en-US": "Set humidity",
             "zh-CN": "设置湿度",
@@ -193,7 +193,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:wind-speed:00001ede:gb:dehumidifier:1",
+          "type": "urn:gb-iish:property:wind-speed:00001ede:gb:dehumidifier:1",
           "description": {
             "en-US": "Wind speed level",
             "zh-CN": "风速档位",
@@ -238,7 +238,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:water-full-alarm:00001e7a:gb:dehumidifier:1",
+          "type": "urn:gb-iish:event:water-full-alarm:00001e7a:gb:dehumidifier:1",
           "description": {
             "en-US": "Water full alarm",
             "zh-CN": "水满告警",
@@ -252,7 +252,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:environment-data:00000006:gb:dehumidifier:1",
+      "type": "urn:gb-iish:service:environment-data:00000006:gb:dehumidifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -264,7 +264,7 @@
       "properties": [
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:current-humidity:00000069:gb:dehumidifier:1",
+          "type": "urn:gb-iish:property:current-humidity:00000069:gb:dehumidifier:1",
           "description": {
             "en-US": "Current humidity",
             "zh-CN": "当前湿度",
@@ -291,7 +291,7 @@
     {
       "x-required": true,
       "iid": 5,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:gb:dehumidifier:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:gb:dehumidifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -303,7 +303,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:gb:dehumidifier:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:gb:dehumidifier:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",

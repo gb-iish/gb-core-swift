@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:gas-water-heater:00004f36:oruik:knkr16:1",
+  "type": "urn:gb-iish:device:gas-water-heater:00004f36:oruik:knkr16:1",
   "description": {
     "en-US": "Gas water heater",
     "zh-CN": "燃气热水器",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:oruik:knkr16:1",
+      "type": "urn:gb-iish:service:device-info:00000000:oruik:knkr16:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:oruik:knkr16:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:oruik:knkr16:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:oruik:knkr16:1",
+      "type": "urn:gb-iish:service:on-off:00000001:oruik:knkr16:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:oruik:knkr16:1",
+          "type": "urn:gb-iish:property:on:00000065:oruik:knkr16:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:gas-water-heater:00000401:oruik:knkr16:1",
+      "type": "urn:gb-iish:service:gas-water-heater:00000401:oruik:knkr16:1",
       "description": {
         "en-US": "Gas water heater",
         "zh-CN": "燃气热水器",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:target-water-temperature:00005aa1:oruik:knkr16:1",
+          "type": "urn:gb-iish:property:target-water-temperature:00005aa1:oruik:knkr16:1",
           "description": {
             "en-US": "Set water temperature",
             "zh-CN": "设置水温",
@@ -111,7 +111,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:flame-status:0000200f:oruik:knkr16:1",
+          "type": "urn:gb-iish:property:flame-status:0000200f:oruik:knkr16:1",
           "description": {
             "en-US": "Flame presence",
             "zh-CN": "火焰有无",
@@ -143,7 +143,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:zero-cold-water-status:00005aa2:oruik:knkr16:1",
+          "type": "urn:gb-iish:property:zero-cold-water-status:00005aa2:oruik:knkr16:1",
           "description": {
             "en-US": "Zero-cold-water switch",
             "zh-CN": "零冷水开关",
@@ -176,7 +176,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:work-status:00005aa3:oruik:knkr16:1",
+          "type": "urn:gb-iish:property:work-status:00005aa3:oruik:knkr16:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -216,7 +216,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:pressurize-mode:00005aa4:oruik:knkr16:1",
+          "type": "urn:gb-iish:property:pressurize-mode:00005aa4:oruik:knkr16:1",
           "description": {
             "en-US": "Boost function",
             "zh-CN": "增压功能",
@@ -253,7 +253,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:fault-alert:00000408:oruik:knkr16:1",
+      "type": "urn:gb-iish:service:fault-alert:00000408:oruik:knkr16:1",
       "description": {
         "en-US": "Faults and alerts",
         "zh-CN": "故障与提醒",
@@ -262,7 +262,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00005aa5:oruik:knkr16:1",
+          "type": "urn:gb-iish:property:err-list:00005aa5:oruik:knkr16:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

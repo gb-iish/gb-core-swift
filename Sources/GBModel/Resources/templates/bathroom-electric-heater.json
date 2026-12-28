@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:bathroom-electric-heater:00003532:gb:bathroom-electric-heater:1",
+  "type": "urn:gb-iish:device:bathroom-electric-heater:00003532:gb:bathroom-electric-heater:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Household bathroom electric heater",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:bathroom-electric-heater:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:bathroom-electric-heater:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:bathroom-electric-heater:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:bathroom-electric-heater:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:bathroom-heater:00000501:gb:bathroom-electric-heater:1",
+      "type": "urn:gb-iish:service:bathroom-heater:00000501:gb:bathroom-electric-heater:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gb:bathroom-electric-heater:1",
+          "type": "urn:gb-iish:property:on:00000065:gb:bathroom-electric-heater:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -87,7 +87,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:warm-wind-status:00003201:gb:bathroom-electric-heater:1",
+          "type": "urn:gb-iish:property:warm-wind-status:00003201:gb:bathroom-electric-heater:1",
           "description": {
             "en-US": "Warm air function",
             "zh-CN": "暖风功能",
@@ -121,7 +121,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:heating-level:00003202:gb:bathroom-electric-heater:1",
+          "type": "urn:gb-iish:property:heating-level:00003202:gb:bathroom-electric-heater:1",
           "description": {
             "en-US": "Heating level",
             "zh-CN": "取暖档位",
@@ -163,7 +163,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:target-temperature:00003203:gb:bathroom-electric-heater:1",
+          "type": "urn:gb-iish:property:target-temperature:00003203:gb:bathroom-electric-heater:1",
           "description": {
             "en-US": "Set temperature",
             "zh-CN": "设置温度",
@@ -186,7 +186,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:wind-status:00002135:gb:bathroom-electric-heater:1",
+          "type": "urn:gb-iish:property:wind-status:00002135:gb:bathroom-electric-heater:1",
           "description": {
             "en-US": "Blowing function",
             "zh-CN": "吹风功能",
@@ -220,7 +220,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:wind-level:00003204:gb:bathroom-electric-heater:1",
+          "type": "urn:gb-iish:property:wind-level:00003204:gb:bathroom-electric-heater:1",
           "description": {
             "en-US": "Blowing level",
             "zh-CN": "吹风档位",
@@ -241,7 +241,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:ventilation-status:00002137:gb:bathroom-electric-heater:1",
+          "type": "urn:gb-iish:property:ventilation-status:00002137:gb:bathroom-electric-heater:1",
           "description": {
             "en-US": "Ventilation function",
             "zh-CN": "换气功能",
@@ -275,7 +275,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:ventilation-level:00003205:gb:bathroom-electric-heater:1",
+          "type": "urn:gb-iish:property:ventilation-level:00003205:gb:bathroom-electric-heater:1",
           "description": {
             "en-US": "Ventilation level",
             "zh-CN": "换气档位",
@@ -296,7 +296,7 @@
         },
         {
           "iid": 9,
-          "type": "urn:gb-t-46456:property:swing-status:00002136:gb:bathroom-electric-heater:1",
+          "type": "urn:gb-iish:property:swing-status:00002136:gb:bathroom-electric-heater:1",
           "description": {
             "en-US": "Swing function",
             "zh-CN": "摆风功能",
@@ -335,7 +335,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:lighting:00000004:gb:bathroom-electric-heater:1",
+      "type": "urn:gb-iish:service:lighting:00000004:gb:bathroom-electric-heater:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -347,7 +347,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:light-on-off:0000006e:gb:bathroom-electric-heater:1",
+          "type": "urn:gb-iish:property:light-on-off:0000006e:gb:bathroom-electric-heater:1",
           "description": {
             "en-US": "Lighting switch",
             "zh-CN": "照明开关",
@@ -381,7 +381,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:brightness:0000006f:gb:bathroom-electric-heater:1",
+          "type": "urn:gb-iish:property:brightness:0000006f:gb:bathroom-electric-heater:1",
           "description": {
             "en-US": "Lighting brightness",
             "zh-CN": "照明亮度",
@@ -403,7 +403,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:night-light-on-off:0000190a:gb:bathroom-electric-heater:1",
+          "type": "urn:gb-iish:property:night-light-on-off:0000190a:gb:bathroom-electric-heater:1",
           "description": {
             "en-US": "Night light function",
             "zh-CN": "夜灯功能",
@@ -442,7 +442,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:environment-data:00000006:gb:bathroom-electric-heater:1",
+      "type": "urn:gb-iish:service:environment-data:00000006:gb:bathroom-electric-heater:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -454,7 +454,7 @@
       "properties": [
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:current-temperature:00000068:gb:bathroom-electric-heater:1",
+          "type": "urn:gb-iish:property:current-temperature:00000068:gb:bathroom-electric-heater:1",
           "description": {
             "en-US": "Current temperature",
             "zh-CN": "当前温度",
@@ -481,7 +481,7 @@
     {
       "x-required": true,
       "iid": 5,
-      "type": "urn:gb-t-46456:service:fault-alert:00000505:gb:bathroom-electric-heater:1",
+      "type": "urn:gb-iish:service:fault-alert:00000505:gb:bathroom-electric-heater:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -493,7 +493,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00003206:gb:bathroom-electric-heater:1",
+          "type": "urn:gb-iish:property:err-list:00003206:gb:bathroom-electric-heater:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

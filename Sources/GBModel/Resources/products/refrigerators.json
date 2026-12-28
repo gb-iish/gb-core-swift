@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:refrigerators:00003030:vpvjws:zhsd:1",
+  "type": "urn:gb-iish:device:refrigerators:00003030:vpvjws:zhsd:1",
   "description": {
     "en-US": "Refrigerator, freezer, refrigerator-freezer, chest freezer",
     "zh-CN": "冷藏箱、冷冻箱、冷藏冷冻箱、冷柜",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:vpvjws:zhsd:1",
+      "type": "urn:gb-iish:service:device-info:00000000:vpvjws:zhsd:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:vpvjws:zhsd:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:vpvjws:zhsd:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:refrigerator-compartment:00000100:vpvjws:zhsd:1",
+      "type": "urn:gb-iish:service:refrigerator-compartment:00000100:vpvjws:zhsd:1",
       "description": {
         "en-US": "Refrigerator compartment",
         "zh-CN": "冷藏室",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:refrigerator-target-temperature:00001389:vpvjws:zhsd:1",
+          "type": "urn:gb-iish:property:refrigerator-target-temperature:00001389:vpvjws:zhsd:1",
           "description": {
             "en-US": "Refrigerator set temperature",
             "zh-CN": "冷藏室设置温度",
@@ -65,7 +65,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:refrigerator-current-temperature:0000138c:vpvjws:zhsd:1",
+          "type": "urn:gb-iish:property:refrigerator-current-temperature:0000138c:vpvjws:zhsd:1",
           "description": {
             "en-US": "Refrigerator current temperature",
             "zh-CN": "冷藏室当前温度",
@@ -86,7 +86,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:quick-refrigerating-mode:0000138f:vpvjws:zhsd:1",
+          "type": "urn:gb-iish:property:quick-refrigerating-mode:0000138f:vpvjws:zhsd:1",
           "description": {
             "en-US": "Fast cooling mode",
             "zh-CN": "速冷模式",
@@ -123,7 +123,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:freezer-compartment:00000101:vpvjws:zhsd:1",
+      "type": "urn:gb-iish:service:freezer-compartment:00000101:vpvjws:zhsd:1",
       "description": {
         "en-US": "Freezer compartment",
         "zh-CN": "冷冻室",
@@ -132,7 +132,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:freezer-target-temperature:0000138a:vpvjws:zhsd:1",
+          "type": "urn:gb-iish:property:freezer-target-temperature:0000138a:vpvjws:zhsd:1",
           "description": {
             "en-US": "Freezer set temperature",
             "zh-CN": "冷冻室设置温度",
@@ -154,7 +154,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:freezer-current-temperature:0000138d:vpvjws:zhsd:1",
+          "type": "urn:gb-iish:property:freezer-current-temperature:0000138d:vpvjws:zhsd:1",
           "description": {
             "en-US": "Freezer current temperature",
             "zh-CN": "冷冻室当前温度",
@@ -175,7 +175,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:quick-freezing-mode:00001390:vpvjws:zhsd:1",
+          "type": "urn:gb-iish:property:quick-freezing-mode:00001390:vpvjws:zhsd:1",
           "description": {
             "en-US": "Fast freezing mode",
             "zh-CN": "速冻模式",
@@ -212,7 +212,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:variable-temp-compartment:00000102:vpvjws:zhsd:1",
+      "type": "urn:gb-iish:service:variable-temp-compartment:00000102:vpvjws:zhsd:1",
       "description": {
         "en-US": "Variable temperature compartment",
         "zh-CN": "变温室",
@@ -221,7 +221,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:flex-zone-target-temperature:0000138b:vpvjws:zhsd:1",
+          "type": "urn:gb-iish:property:flex-zone-target-temperature:0000138b:vpvjws:zhsd:1",
           "description": {
             "en-US": "Set temperature of variable temperature compartment",
             "zh-CN": "变温室设置温度",
@@ -243,7 +243,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:flex-zone-current-temperature:0000138e:vpvjws:zhsd:1",
+          "type": "urn:gb-iish:property:flex-zone-current-temperature:0000138e:vpvjws:zhsd:1",
           "description": {
             "en-US": "Current temperature of variable temperature compartment",
             "zh-CN": "变温室当前温度",
@@ -268,7 +268,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:fault-alert:00000103:vpvjws:zhsd:1",
+      "type": "urn:gb-iish:service:fault-alert:00000103:vpvjws:zhsd:1",
       "description": {
         "en-US": "Faults and alerts",
         "zh-CN": "故障与提醒",
@@ -277,7 +277,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00001392:vpvjws:zhsd:1",
+          "type": "urn:gb-iish:property:err-list:00001392:vpvjws:zhsd:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",
@@ -317,7 +317,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:chamber-type:00001391:vpvjws:zhsd:1",
+          "type": "urn:gb-iish:property:chamber-type:00001391:vpvjws:zhsd:1",
           "description": {
             "en-US": "Compartment type",
             "zh-CN": "舱室类型",
@@ -367,7 +367,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:door-open-overtime:00001389:vpvjws:zhsd:1",
+          "type": "urn:gb-iish:event:door-open-overtime:00001389:vpvjws:zhsd:1",
           "description": {
             "en-US": "Door-open timeout reminder",
             "zh-CN": "开门超时提醒",
@@ -375,7 +375,7 @@
           },
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:chamber-type:00001391:vpvjws:zhsd:1",
+              "type": "urn:gb-iish:property:chamber-type:00001391:vpvjws:zhsd:1",
               "repeat": [
                 1,
                 1

@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:humidifier:00003236:gb:humidifier:1",
+  "type": "urn:gb-iish:device:humidifier:00003236:gb:humidifier:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Humidifier",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:humidifier:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:humidifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:humidifier:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:humidifier:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:gb:humidifier:1",
+      "type": "urn:gb-iish:service:on-off:00000001:gb:humidifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gb:humidifier:1",
+          "type": "urn:gb-iish:property:on:00000065:gb:humidifier:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -89,7 +89,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:toggle:00000068:gb:humidifier:1",
+          "type": "urn:gb-iish:action:toggle:00000068:gb:humidifier:1",
           "description": {
             "en-US": "On-off state toggle",
             "zh-CN": "开关状态切换",
@@ -105,7 +105,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:humidifier:00000207:gb:humidifier:1",
+      "type": "urn:gb-iish:service:humidifier:00000207:gb:humidifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -117,7 +117,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:00001e79:gb:humidifier:1",
+          "type": "urn:gb-iish:property:operation-mode:00001e79:gb:humidifier:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -159,7 +159,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:target-humidity:00001e7a:gb:humidifier:1",
+          "type": "urn:gb-iish:property:target-humidity:00001e7a:gb:humidifier:1",
           "description": {
             "en-US": "Set humidity",
             "zh-CN": "设置湿度",
@@ -182,7 +182,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:work-level:00001e7b:gb:humidifier:1",
+          "type": "urn:gb-iish:property:work-level:00001e7b:gb:humidifier:1",
           "description": {
             "en-US": "Humidification level",
             "zh-CN": "加湿档位",
@@ -240,7 +240,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:remaining-air-dry-time:00001e7d:gb:humidifier:1",
+          "type": "urn:gb-iish:property:remaining-air-dry-time:00001e7d:gb:humidifier:1",
           "description": {
             "en-US": "Remaining air-dry time",
             "zh-CN": "剩余风干时间",
@@ -261,7 +261,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:remaining-water:00001e7c:gb:humidifier:1",
+          "type": "urn:gb-iish:property:remaining-water:00001e7c:gb:humidifier:1",
           "description": {
             "en-US": "Remaining water volume",
             "zh-CN": "剩余水量",
@@ -284,7 +284,7 @@
       "actions": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:filter-replace-reset:00001e15:gb:humidifier:1",
+          "type": "urn:gb-iish:action:filter-replace-reset:00001e15:gb:humidifier:1",
           "description": {
             "en-US": "Filter/filter cartridge replacement reset",
             "zh-CN": "滤网/滤芯更换复位",
@@ -298,7 +298,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:water-lack-alarm:00001e79:gb:humidifier:1",
+          "type": "urn:gb-iish:event:water-lack-alarm:00001e79:gb:humidifier:1",
           "description": {
             "en-US": "Water shortage alarm",
             "zh-CN": "缺水告警",
@@ -309,7 +309,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:water-full-alarm:00001e7a:gb:humidifier:1",
+          "type": "urn:gb-iish:event:water-full-alarm:00001e7a:gb:humidifier:1",
           "description": {
             "en-US": "Water full alarm",
             "zh-CN": "水满告警",
@@ -323,7 +323,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:environment-data:00000006:gb:humidifier:1",
+      "type": "urn:gb-iish:service:environment-data:00000006:gb:humidifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -335,7 +335,7 @@
       "properties": [
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:current-temperature:00000068:gb:humidifier:1",
+          "type": "urn:gb-iish:property:current-temperature:00000068:gb:humidifier:1",
           "description": {
             "en-US": "Current temperature",
             "zh-CN": "当前温度",
@@ -357,7 +357,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:current-humidity:00000069:gb:humidifier:1",
+          "type": "urn:gb-iish:property:current-humidity:00000069:gb:humidifier:1",
           "description": {
             "en-US": "Current humidity",
             "zh-CN": "当前湿度",
@@ -384,7 +384,7 @@
     {
       "x-required": true,
       "iid": 5,
-      "type": "urn:gb-t-46456:service:filter:0000000b:gb:humidifier:1",
+      "type": "urn:gb-iish:service:filter:0000000b:gb:humidifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -396,7 +396,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:filter-life-remained:0000183e:gb:humidifier:1",
+          "type": "urn:gb-iish:property:filter-life-remained:0000183e:gb:humidifier:1",
           "description": {
             "en-US": "Filter/filter cartridge remaining life",
             "zh-CN": "滤网/滤芯剩余寿命",
@@ -422,7 +422,7 @@
     {
       "x-required": true,
       "iid": 6,
-      "type": "urn:gb-t-46456:service:screen-display:00000007:gb:humidifier:1",
+      "type": "urn:gb-iish:service:screen-display:00000007:gb:humidifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -434,7 +434,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:screen-display-status:00001d53:gb:humidifier:1",
+          "type": "urn:gb-iish:property:screen-display-status:00001d53:gb:humidifier:1",
           "description": {
             "en-US": "Screen display function",
             "zh-CN": "屏显功能",
@@ -473,7 +473,7 @@
     {
       "x-required": true,
       "iid": 7,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:gb:humidifier:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:gb:humidifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -485,7 +485,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:gb:humidifier:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:gb:humidifier:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",
@@ -524,7 +524,7 @@
     {
       "x-required": true,
       "iid": 8,
-      "type": "urn:gb-t-46456:service:notification:00000008:gb:humidifier:1",
+      "type": "urn:gb-iish:service:notification:00000008:gb:humidifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -536,7 +536,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:warn-on-off:00000072:gb:humidifier:1",
+          "type": "urn:gb-iish:property:warn-on-off:00000072:gb:humidifier:1",
           "description": {
             "en-US": "Notification sound switch",
             "zh-CN": "提示音开关",

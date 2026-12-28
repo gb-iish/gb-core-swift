@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:indoor-electric-heater:00003530:lbyn:vhumz:1",
+  "type": "urn:gb-iish:device:indoor-electric-heater:00003530:lbyn:vhumz:1",
   "description": {
     "en-US": "Household indoor electric heater",
     "zh-CN": "家用室内电加热器",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:lbyn:vhumz:1",
+      "type": "urn:gb-iish:service:device-info:00000000:lbyn:vhumz:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:lbyn:vhumz:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:lbyn:vhumz:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:lbyn:vhumz:1",
+      "type": "urn:gb-iish:service:on-off:00000001:lbyn:vhumz:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:lbyn:vhumz:1",
+          "type": "urn:gb-iish:property:on:00000065:lbyn:vhumz:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:electric-heater:00000500:lbyn:vhumz:1",
+      "type": "urn:gb-iish:service:electric-heater:00000500:lbyn:vhumz:1",
       "description": {
         "en-US": "Electric heater",
         "zh-CN": "电暖器",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:0000319d:lbyn:vhumz:1",
+          "type": "urn:gb-iish:property:operation-mode:0000319d:lbyn:vhumz:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -154,7 +154,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:heating-level:0000319e:lbyn:vhumz:1",
+          "type": "urn:gb-iish:property:heating-level:0000319e:lbyn:vhumz:1",
           "description": {
             "en-US": "Heating level",
             "zh-CN": "取暖档位",
@@ -195,7 +195,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:target-temperature:0000319f:lbyn:vhumz:1",
+          "type": "urn:gb-iish:property:target-temperature:0000319f:lbyn:vhumz:1",
           "description": {
             "en-US": "Set temperature",
             "zh-CN": "设置温度",
@@ -221,7 +221,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:environment-data:00000006:lbyn:vhumz:1",
+      "type": "urn:gb-iish:service:environment-data:00000006:lbyn:vhumz:1",
       "description": {
         "en-US": "Environmental parameters",
         "zh-CN": "环境参数",
@@ -230,7 +230,7 @@
       "properties": [
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:current-temperature:00000068:lbyn:vhumz:1",
+          "type": "urn:gb-iish:property:current-temperature:00000068:lbyn:vhumz:1",
           "description": {
             "en-US": "Current temperature",
             "zh-CN": "当前温度",
@@ -255,7 +255,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:lbyn:vhumz:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:lbyn:vhumz:1",
       "description": {
         "en-US": "Child lock",
         "zh-CN": "童锁",
@@ -264,7 +264,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:lbyn:vhumz:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:lbyn:vhumz:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",
@@ -301,7 +301,7 @@
     },
     {
       "iid": 6,
-      "type": "urn:gb-t-46456:service:screen-display:00000007:lbyn:vhumz:1",
+      "type": "urn:gb-iish:service:screen-display:00000007:lbyn:vhumz:1",
       "description": {
         "en-US": "Display screen",
         "zh-CN": "显示屏",
@@ -310,7 +310,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:screen-display-status:00001d53:lbyn:vhumz:1",
+          "type": "urn:gb-iish:property:screen-display-status:00001d53:lbyn:vhumz:1",
           "description": {
             "en-US": "Screen display function",
             "zh-CN": "屏显功能",
@@ -347,7 +347,7 @@
     },
     {
       "iid": 7,
-      "type": "urn:gb-t-46456:service:remote-control:00000003:lbyn:vhumz:1",
+      "type": "urn:gb-iish:service:remote-control:00000003:lbyn:vhumz:1",
       "description": {
         "en-US": "Remote control authorization",
         "zh-CN": "远程控制授权",
@@ -356,7 +356,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:remote-control:00000066:lbyn:vhumz:1",
+          "type": "urn:gb-iish:property:remote-control:00000066:lbyn:vhumz:1",
           "description": {
             "en-US": "Remote control authorization",
             "zh-CN": "远程控制授权",
@@ -392,7 +392,7 @@
     },
     {
       "iid": 8,
-      "type": "urn:gb-t-46456:service:fault-alert:00000504:lbyn:vhumz:1",
+      "type": "urn:gb-iish:service:fault-alert:00000504:lbyn:vhumz:1",
       "description": {
         "en-US": "Faults and alerts",
         "zh-CN": "故障与提醒",
@@ -401,7 +401,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:000031a0:lbyn:vhumz:1",
+          "type": "urn:gb-iish:property:err-list:000031a0:lbyn:vhumz:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

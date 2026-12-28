@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:pet-feeder:00003932:kiuns:nqn9:1",
+  "type": "urn:gb-iish:device:pet-feeder:00003932:kiuns:nqn9:1",
   "description": {
     "en-US": "Pet feeder",
     "zh-CN": "宠物喂食器",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:kiuns:nqn9:1",
+      "type": "urn:gb-iish:service:device-info:00000000:kiuns:nqn9:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:kiuns:nqn9:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:kiuns:nqn9:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:kiuns:nqn9:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:kiuns:nqn9:1",
       "description": {
         "en-US": "Child lock",
         "zh-CN": "童锁",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:kiuns:nqn9:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:kiuns:nqn9:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:pet-feeder:00000801:kiuns:nqn9:1",
+      "type": "urn:gb-iish:service:pet-feeder:00000801:kiuns:nqn9:1",
       "description": {
         "en-US": "Pet feeding machine",
         "zh-CN": "宠物喂食机",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:work-status:00003bc5:kiuns:nqn9:1",
+          "type": "urn:gb-iish:property:work-status:00003bc5:kiuns:nqn9:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -121,7 +121,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:bucket-remaining:00003bc6:kiuns:nqn9:1",
+          "type": "urn:gb-iish:property:bucket-remaining:00003bc6:kiuns:nqn9:1",
           "description": {
             "en-US": "Remaining food level in hopper",
             "zh-CN": "储粮桶余量",
@@ -141,7 +141,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:food-portion:00003bc7:kiuns:nqn9:1",
+          "type": "urn:gb-iish:property:food-portion:00003bc7:kiuns:nqn9:1",
           "description": {
             "en-US": "Food dispense amount",
             "zh-CN": "出粮量",
@@ -161,7 +161,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:consumed-weight:00003bc8:kiuns:nqn9:1",
+          "type": "urn:gb-iish:property:consumed-weight:00003bc8:kiuns:nqn9:1",
           "description": {
             "en-US": "Intake weight",
             "zh-CN": "进食重量",
@@ -183,7 +183,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:manual-food-supply:00003bc5:kiuns:nqn9:1",
+          "type": "urn:gb-iish:action:manual-food-supply:00003bc5:kiuns:nqn9:1",
           "description": {
             "en-US": "Manual food dispensing",
             "zh-CN": "手动出粮",
@@ -191,7 +191,7 @@
           },
           "in": [
             {
-              "type": "urn:gb-t-46456:property:food-portion:00003bc7:kiuns:nqn9:1",
+              "type": "urn:gb-iish:property:food-portion:00003bc7:kiuns:nqn9:1",
               "repeat": [
                 1,
                 1
@@ -202,7 +202,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:stop-food-supply:00003bc6:kiuns:nqn9:1",
+          "type": "urn:gb-iish:action:stop-food-supply:00003bc6:kiuns:nqn9:1",
           "description": {
             "en-US": "Stop food dispensing",
             "zh-CN": "停止出粮",
@@ -215,7 +215,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:food-lack-alarm:00003bc5:kiuns:nqn9:1",
+          "type": "urn:gb-iish:event:food-lack-alarm:00003bc5:kiuns:nqn9:1",
           "description": {
             "en-US": "Food shortage alarm",
             "zh-CN": "缺粮告警",
@@ -223,7 +223,7 @@
           },
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:bucket-remaining:00003bc6:kiuns:nqn9:1",
+              "type": "urn:gb-iish:property:bucket-remaining:00003bc6:kiuns:nqn9:1",
               "repeat": [
                 1,
                 1
@@ -233,7 +233,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:food-blocked-alarm:00003bc6:kiuns:nqn9:1",
+          "type": "urn:gb-iish:event:food-blocked-alarm:00003bc6:kiuns:nqn9:1",
           "description": {
             "en-US": "Food dispense blockage",
             "zh-CN": "出粮堵塞",
@@ -243,7 +243,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:event:food-supply-finished:00003bc7:kiuns:nqn9:1",
+          "type": "urn:gb-iish:event:food-supply-finished:00003bc7:kiuns:nqn9:1",
           "description": {
             "en-US": "Food dispense complete",
             "zh-CN": "出粮完成",
@@ -251,7 +251,7 @@
           },
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:food-portion:00003bc7:kiuns:nqn9:1",
+              "type": "urn:gb-iish:property:food-portion:00003bc7:kiuns:nqn9:1",
               "repeat": [
                 1,
                 1
@@ -263,7 +263,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:indicator-light:00000009:kiuns:nqn9:1",
+      "type": "urn:gb-iish:service:indicator-light:00000009:kiuns:nqn9:1",
       "description": {
         "en-US": "Indicator light",
         "zh-CN": "指示灯",
@@ -272,7 +272,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:indicator-light-on-off:00000071:kiuns:nqn9:1",
+          "type": "urn:gb-iish:property:indicator-light-on-off:00000071:kiuns:nqn9:1",
           "description": {
             "en-US": "Indicator light switch",
             "zh-CN": "指示灯开关",
@@ -309,7 +309,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:desiccant:00000802:kiuns:nqn9:1",
+      "type": "urn:gb-iish:service:desiccant:00000802:kiuns:nqn9:1",
       "description": {
         "en-US": "Desiccant",
         "zh-CN": "干燥剂",
@@ -318,7 +318,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:desiccant-status:00003bc9:kiuns:nqn9:1",
+          "type": "urn:gb-iish:property:desiccant-status:00003bc9:kiuns:nqn9:1",
           "description": {
             "en-US": "Desiccant status",
             "zh-CN": "干燥剂状态",
@@ -350,7 +350,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:desiccant-life-remained:00003bca:kiuns:nqn9:1",
+          "type": "urn:gb-iish:property:desiccant-life-remained:00003bca:kiuns:nqn9:1",
           "description": {
             "en-US": "Desiccant remaining life",
             "zh-CN": "干燥剂剩余寿命",

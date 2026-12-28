@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:induction-cooker:00003345:zhcd:uk6z:1",
+  "type": "urn:gb-iish:device:induction-cooker:00003345:zhcd:uk6z:1",
   "description": {
     "en-US": "Induction cooktop",
     "zh-CN": "电磁灶",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:zhcd:uk6z:1",
+      "type": "urn:gb-iish:service:device-info:00000000:zhcd:uk6z:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:zhcd:uk6z:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:zhcd:uk6z:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:induction-cooker:00000309:zhcd:uk6z:1",
+      "type": "urn:gb-iish:service:induction-cooker:00000309:zhcd:uk6z:1",
       "description": {
         "en-US": "Induction cooktop",
         "zh-CN": "电磁灶",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:work-status:00002649:zhcd:uk6z:1",
+          "type": "urn:gb-iish:property:work-status:00002649:zhcd:uk6z:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -83,7 +83,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:remaining-delay-time:0000264a:zhcd:uk6z:1",
+          "type": "urn:gb-iish:property:remaining-delay-time:0000264a:zhcd:uk6z:1",
           "description": {
             "en-US": "Remaining time until scheduled shutdown",
             "zh-CN": "定时关机剩余时间",
@@ -105,7 +105,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:start:00000065:zhcd:uk6z:1",
+          "type": "urn:gb-iish:action:start:00000065:zhcd:uk6z:1",
           "description": {
             "en-US": "Start",
             "zh-CN": "启动",
@@ -116,7 +116,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:pause:00000066:zhcd:uk6z:1",
+          "type": "urn:gb-iish:action:pause:00000066:zhcd:uk6z:1",
           "description": {
             "en-US": "Pause",
             "zh-CN": "暂停",
@@ -130,7 +130,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:zhcd:uk6z:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:zhcd:uk6z:1",
       "description": {
         "en-US": "Child lock",
         "zh-CN": "童锁",
@@ -139,7 +139,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:zhcd:uk6z:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:zhcd:uk6z:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",
@@ -176,7 +176,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:remote-control:00000003:zhcd:uk6z:1",
+      "type": "urn:gb-iish:service:remote-control:00000003:zhcd:uk6z:1",
       "description": {
         "en-US": "Remote control authorization",
         "zh-CN": "远程控制授权",
@@ -185,7 +185,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:remote-control:00000066:zhcd:uk6z:1",
+          "type": "urn:gb-iish:property:remote-control:00000066:zhcd:uk6z:1",
           "description": {
             "en-US": "Remote control authorization",
             "zh-CN": "远程控制授权",

@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:audio-visual-synchronizer:00004c34:gb:audio-visual-synchronizer:1",
+  "type": "urn:gb-iish:device:audio-visual-synchronizer:00004c34:gb:audio-visual-synchronizer:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Sound, light, and shadow synchronizer product",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:audio-visual-synchronizer:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:audio-visual-synchronizer:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:color-cct-light:000007d3:gb:audio-visual-synchronizer:1",
+      "type": "urn:gb-iish:service:color-cct-light:000007d3:gb:audio-visual-synchronizer:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:light-on-off:0000006e:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:light-on-off:0000006e:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Lighting switch",
             "zh-CN": "照明开关",
@@ -87,7 +87,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:brightness:0000006f:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:brightness:0000006f:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Lighting brightness",
             "zh-CN": "照明亮度",
@@ -109,7 +109,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:color-temperature:00003a3e:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:color-temperature:00003a3e:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Color temperature",
             "zh-CN": "色温",
@@ -131,7 +131,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:color-mode:00004a39:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:color-mode:00004a39:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Color mode",
             "zh-CN": "颜色模式",
@@ -188,7 +188,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:light-on-gradient-time:00004a3a:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:light-on-gradient-time:00004a3a:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Light-on fade-in duration",
             "zh-CN": "开灯渐亮时长",
@@ -211,7 +211,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:light-off-gradient-time:00004a3b:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:light-off-gradient-time:00004a3b:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Light fade-out duration",
             "zh-CN": "关灯渐灭时长",
@@ -234,7 +234,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:color-xy:00004a3c:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:color-xy:00004a3c:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Current color XY coordinates",
             "zh-CN": "当前颜色XY坐标",
@@ -256,7 +256,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:color-rgb:00004a3e:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:color-rgb:00004a3e:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "RGB color",
             "zh-CN": "RGB色彩",
@@ -277,7 +277,7 @@
         },
         {
           "iid": 9,
-          "type": "urn:gb-t-46456:property:hue:00004a3f:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:hue:00004a3f:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Hue",
             "zh-CN": "色相",
@@ -298,7 +298,7 @@
         },
         {
           "iid": 10,
-          "type": "urn:gb-t-46456:property:saturation:00004a40:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:saturation:00004a40:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Saturation",
             "zh-CN": "饱和度",
@@ -320,7 +320,7 @@
         },
         {
           "iid": 11,
-          "type": "urn:gb-t-46456:property:trans-time:00000070:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:trans-time:00000070:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Fade duration",
             "zh-CN": "渐变时长",
@@ -343,7 +343,7 @@
         },
         {
           "iid": 12,
-          "type": "urn:gb-t-46456:property:default-power-on-status:00004a42:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:default-power-on-status:00004a42:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Default power-on state",
             "zh-CN": "默认上电状态",
@@ -385,7 +385,7 @@
         },
         {
           "iid": 13,
-          "type": "urn:gb-t-46456:property:wall-switch-enabled:00004a43:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:wall-switch-enabled:00004a43:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Wall switch toggle mode enable",
             "zh-CN": "墙壁开关切换模式使能",
@@ -421,7 +421,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:toggle:00000068:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:action:toggle:00000068:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "On-off state toggle",
             "zh-CN": "开关状态切换",
@@ -433,7 +433,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:dev-identify:00004a39:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:action:dev-identify:00004a39:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Device identification",
             "zh-CN": "设备识别",
@@ -449,7 +449,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:sound-sync:000007d6:gb:audio-visual-synchronizer:1",
+      "type": "urn:gb-iish:service:sound-sync:000007d6:gb:audio-visual-synchronizer:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -461,7 +461,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:sound-sync-status:00004bc9:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:sound-sync-status:00004bc9:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Sound and light sync function",
             "zh-CN": "声光同步功能",
@@ -508,7 +508,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:image-sync:000007d8:gb:audio-visual-synchronizer:1",
+      "type": "urn:gb-iish:service:image-sync:000007d8:gb:audio-visual-synchronizer:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -520,7 +520,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:image-sync-status:00004bca:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:image-sync-status:00004bca:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Light sync function",
             "zh-CN": "光影同步功能",
@@ -567,7 +567,7 @@
     {
       "x-required": true,
       "iid": 5,
-      "type": "urn:gb-t-46456:service:sound-image-sync:000007d9:gb:audio-visual-synchronizer:1",
+      "type": "urn:gb-iish:service:sound-image-sync:000007d9:gb:audio-visual-synchronizer:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -579,7 +579,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:sound-sync-status:00004bc9:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:sound-sync-status:00004bc9:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Sound and light sync function",
             "zh-CN": "声光同步功能",
@@ -621,7 +621,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:image-sync-status:00004bca:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:image-sync-status:00004bca:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Light sync function",
             "zh-CN": "光影同步功能",
@@ -668,7 +668,7 @@
     {
       "x-required": true,
       "iid": 6,
-      "type": "urn:gb-t-46456:service:fault-alert:000007d7:gb:audio-visual-synchronizer:1",
+      "type": "urn:gb-iish:service:fault-alert:000007d7:gb:audio-visual-synchronizer:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -680,7 +680,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00004a46:gb:audio-visual-synchronizer:1",
+          "type": "urn:gb-iish:property:err-list:00004a46:gb:audio-visual-synchronizer:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

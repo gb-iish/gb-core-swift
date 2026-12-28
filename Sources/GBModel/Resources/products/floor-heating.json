@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:floor-heating:00003534:jzvgrk:rmu8:1",
+  "type": "urn:gb-iish:device:floor-heating:00003534:jzvgrk:rmu8:1",
   "description": {
     "en-US": "Floor heating",
     "zh-CN": "地暖",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:jzvgrk:rmu8:1",
+      "type": "urn:gb-iish:service:device-info:00000000:jzvgrk:rmu8:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:jzvgrk:rmu8:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:jzvgrk:rmu8:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:jzvgrk:rmu8:1",
+      "type": "urn:gb-iish:service:on-off:00000001:jzvgrk:rmu8:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:jzvgrk:rmu8:1",
+          "type": "urn:gb-iish:property:on:00000065:jzvgrk:rmu8:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:floor-heating:00000502:jzvgrk:rmu8:1",
+      "type": "urn:gb-iish:service:floor-heating:00000502:jzvgrk:rmu8:1",
       "description": {
         "en-US": "Floor heating",
         "zh-CN": "地暖",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:target-temperature:00003265:jzvgrk:rmu8:1",
+          "type": "urn:gb-iish:property:target-temperature:00003265:jzvgrk:rmu8:1",
           "description": {
             "en-US": "Set temperature",
             "zh-CN": "设置温度",
@@ -111,7 +111,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:current-temperature:00000068:jzvgrk:rmu8:1",
+          "type": "urn:gb-iish:property:current-temperature:00000068:jzvgrk:rmu8:1",
           "description": {
             "en-US": "Current temperature",
             "zh-CN": "当前温度",
@@ -132,7 +132,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:target-water-temperature:00003266:jzvgrk:rmu8:1",
+          "type": "urn:gb-iish:property:target-water-temperature:00003266:jzvgrk:rmu8:1",
           "description": {
             "en-US": "Set water temperature",
             "zh-CN": "设置水温",

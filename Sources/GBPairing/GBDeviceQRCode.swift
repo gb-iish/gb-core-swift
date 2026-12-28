@@ -49,22 +49,11 @@ extension GBDeviceQRCodeError: LocalizedError {
 /// (`https://<host>/<path>#gb=...&m=...`) is also accepted and can be emitted
 /// with `encodedString(httpsBaseURL:)`.
 ///
-/// Legacy `gb://?did=...` and `gb-t-46456://add?v=1|2` payloads are still
-/// accepted by `parse(_:)` for compatibility, but `encodedString()` always
-/// emits the Appendix E.1 format.
+/// Minimal `gb://?did=...` payloads are still accepted by `parse(_:)` for
+/// compatibility, but `encodedString()` always emits the Appendix E.1 format.
 /// See `doc/PAIRING_QR.md` in the core repository for the full specification.
 public struct GBDeviceQRCode: Equatable, Hashable, Sendable {
     public static let scheme = "gb"
-    /// Legacy v1/v2 QR payload scheme.
-    public static let legacyScheme = "gb-t-46456"
-    /// Legacy action host used by `legacyScheme`.
-    public static let action = "add"
-    /// Legacy v1 payloads carried extra metadata fields. They are parsed but
-    /// never emitted by `encodedString()`.
-    public static let legacyVersion = 1
-    /// Legacy v2 payloads carried the minimal pairing set under `legacyScheme`.
-    /// They are parsed but never emitted by `encodedString()`.
-    public static let legacyMinimalVersion = 2
 
     /// Device DID, exactly 11 bytes.
     public var did: Data
@@ -78,17 +67,17 @@ public struct GBDeviceQRCode: Equatable, Hashable, Sendable {
     /// `.scanProductQR` (0x03).
     public var passcodeSource: GBPasscodeSource
     /// Appendix E.1 metadata: device capability bitmask (`GBDeviceCapability`).
-    /// Legacy v1 payloads also carried this field.
     public var capability: UInt16?
-    /// Legacy v1 metadata: category ID, two ASCII alphanumeric characters.
+    /// Optional metadata: category ID, two ASCII alphanumeric characters.
+    /// Not carried by Appendix E.1 QRs or `gb://` payloads; callers may set it.
     public var categoryID: String?
-    /// Legacy v1 metadata: category code, exactly 3 bytes.
+    /// Optional metadata: category code, exactly 3 bytes.
     public var categoryCode: Data?
-    /// Legacy v1 metadata: model ID, 1...64 bytes.
+    /// Optional metadata: model ID, 1...64 bytes.
     public var modelID: Data?
     /// Product info query ID, printable ASCII when representable.
     public var productInfoQueryID: String?
-    /// Legacy v1 metadata: device type URN (`urn:gb-t-46456:device:...`).
+    /// Optional metadata: device type URN (`urn:gb-iish:device:...`).
     public var typeURN: String?
     /// Appendix E.1 payload format version (3-bit Version field).
     public var formatVersion: UInt8?
@@ -297,8 +286,8 @@ public struct GBDeviceQRCode: Equatable, Hashable, Sendable {
     // MARK: Parsing
 
     /// Parses and validates a pairing QR payload (Appendix E.1 or legacy
-    /// `gb://?...`/`gb-t-46456://add?...`). Leading/trailing whitespace is
-    /// ignored; all other syntax is checked strictly.
+    /// `gb://?...` minimal format). Leading/trailing whitespace is ignored;
+    /// all other syntax is checked strictly.
     public static func parse(_ payload: String) throws -> GBDeviceQRCode {
         let trimmed = payload.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmed.isEmpty else {
@@ -312,7 +301,7 @@ public struct GBDeviceQRCode: Equatable, Hashable, Sendable {
         }
         let loweredScheme = scheme?.lowercased()
 
-        if loweredScheme == Self.scheme || loweredScheme == Self.legacyScheme {
+        if loweredScheme == Self.scheme {
             guard let components = URLComponents(string: trimmed) else {
                 throw GBDeviceQRCodeError.malformedPayload
             }
@@ -325,10 +314,7 @@ public struct GBDeviceQRCode: Equatable, Hashable, Sendable {
             guard components.fragment == nil else {
                 throw GBDeviceQRCodeError.malformedPayload
             }
-            if loweredScheme == Self.scheme {
-                return try parseMinimal(components: components)
-            }
-            return try parseLegacy(components: components)
+            return try parseMinimal(components: components)
         }
 
         if loweredScheme == "https" {
@@ -386,54 +372,6 @@ public struct GBDeviceQRCode: Equatable, Hashable, Sendable {
         }
         let fields = try queryFields(from: components)
         let minimal = try parseMinimalFields(from: fields)
-        return try GBDeviceQRCode(
-            did: minimal.did,
-            host: minimal.host,
-            port: minimal.port,
-            passcode: minimal.passcode,
-            passcodeSource: minimal.passcodeSource
-        )
-    }
-
-    private static func parseLegacy(components: URLComponents) throws -> GBDeviceQRCode {
-        guard let hostAction = components.host else {
-            throw GBDeviceQRCodeError.malformedPayload
-        }
-        guard hostAction.lowercased() == Self.action else {
-            throw GBDeviceQRCodeError.unsupportedAction(hostAction)
-        }
-        let fields = try queryFields(from: components)
-        let version = try requiredField("v", in: fields)
-        guard version == String(Self.legacyMinimalVersion) || version == String(Self.legacyVersion) else {
-            throw GBDeviceQRCodeError.unsupportedVersion(version)
-        }
-        let minimal = try parseMinimalFields(from: fields)
-
-        if version == String(Self.legacyVersion) {
-            let capabilityString = try requiredField("cap", in: fields)
-            guard capabilityString.count == 4, let capability = UInt16(capabilityString, radix: 16) else {
-                throw GBDeviceQRCodeError.invalidField(field: "cap", reason: "must be 4 hex digits")
-            }
-            let categoryID = try requiredField("cat", in: fields)
-            let categoryCode = try parseHex(try requiredField("catcode", in: fields), field: "catcode", exactBytes: 3)
-            let modelID = try parseHex(try requiredField("model", in: fields), field: "model", minBytes: 1, maxBytes: 64)
-            let productInfoQueryID = try requiredField("piq", in: fields)
-            let typeURN = fields["type"]
-            return try GBDeviceQRCode(
-                did: minimal.did,
-                host: minimal.host,
-                port: minimal.port,
-                passcode: minimal.passcode,
-                passcodeSource: minimal.passcodeSource,
-                capability: capability,
-                categoryID: categoryID,
-                categoryCode: categoryCode,
-                modelID: modelID,
-                productInfoQueryID: productInfoQueryID,
-                typeURN: typeURN
-            )
-        }
-
         return try GBDeviceQRCode(
             did: minimal.did,
             host: minimal.host,

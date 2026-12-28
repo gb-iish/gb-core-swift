@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:fresh-air-ventilator:00003234:vafgs:i9w944:1",
+  "type": "urn:gb-iish:device:fresh-air-ventilator:00003234:vafgs:i9w944:1",
   "description": {
     "en-US": "Fresh air unit",
     "zh-CN": "新风机",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:vafgs:i9w944:1",
+      "type": "urn:gb-iish:service:device-info:00000000:vafgs:i9w944:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:vafgs:i9w944:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:vafgs:i9w944:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:vafgs:i9w944:1",
+      "type": "urn:gb-iish:service:on-off:00000001:vafgs:i9w944:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:vafgs:i9w944:1",
+          "type": "urn:gb-iish:property:on:00000065:vafgs:i9w944:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:fresh-air-ventilator:00000205:vafgs:i9w944:1",
+      "type": "urn:gb-iish:service:fresh-air-ventilator:00000205:vafgs:i9w944:1",
       "description": {
         "en-US": "Fresh air",
         "zh-CN": "新风",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:00001e15:vafgs:i9w944:1",
+          "type": "urn:gb-iish:property:operation-mode:00001e15:vafgs:i9w944:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -154,7 +154,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:wind-speed:00001e19:vafgs:i9w944:1",
+          "type": "urn:gb-iish:property:wind-speed:00001e19:vafgs:i9w944:1",
           "description": {
             "en-US": "Wind speed level",
             "zh-CN": "风速档位",
@@ -206,7 +206,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:filter-replace-reminder:00001e15:vafgs:i9w944:1",
+          "type": "urn:gb-iish:event:filter-replace-reminder:00001e15:vafgs:i9w944:1",
           "description": {
             "en-US": "Filter/filter cartridge replacement reminder",
             "zh-CN": "滤网/滤芯更换提醒",
@@ -216,7 +216,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:filter-clean-reminder:00001e16:vafgs:i9w944:1",
+          "type": "urn:gb-iish:event:filter-clean-reminder:00001e16:vafgs:i9w944:1",
           "description": {
             "en-US": "Filter/filter cartridge cleaning reminder",
             "zh-CN": "滤网/滤芯清洁提醒",
@@ -228,7 +228,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:environment-data:00000006:vafgs:i9w944:1",
+      "type": "urn:gb-iish:service:environment-data:00000006:vafgs:i9w944:1",
       "description": {
         "en-US": "Environmental parameters",
         "zh-CN": "环境参数",
@@ -237,7 +237,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:indoor-pm2p5-value:00001e17:vafgs:i9w944:1",
+          "type": "urn:gb-iish:property:indoor-pm2p5-value:00001e17:vafgs:i9w944:1",
           "description": {
             "en-US": "Indoor PM2.5 concentration",
             "zh-CN": "室内PM2.5浓度",
@@ -257,7 +257,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:co2-value:00001e18:vafgs:i9w944:1",
+          "type": "urn:gb-iish:property:co2-value:00001e18:vafgs:i9w944:1",
           "description": {
             "en-US": "Indoor CO2 concentration",
             "zh-CN": "室内CO2浓度",
@@ -277,7 +277,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:current-temperature:00000068:vafgs:i9w944:1",
+          "type": "urn:gb-iish:property:current-temperature:00000068:vafgs:i9w944:1",
           "description": {
             "en-US": "Current temperature",
             "zh-CN": "当前温度",
@@ -298,7 +298,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:current-humidity:00000069:vafgs:i9w944:1",
+          "type": "urn:gb-iish:property:current-humidity:00000069:vafgs:i9w944:1",
           "description": {
             "en-US": "Current humidity",
             "zh-CN": "当前湿度",
@@ -323,7 +323,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:filter:0000000b:vafgs:i9w944:1",
+      "type": "urn:gb-iish:service:filter:0000000b:vafgs:i9w944:1",
       "description": {
         "en-US": "Filter/filter cartridge",
         "zh-CN": "滤网/滤芯",
@@ -332,7 +332,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:filter-life-remained:0000183e:vafgs:i9w944:1",
+          "type": "urn:gb-iish:property:filter-life-remained:0000183e:vafgs:i9w944:1",
           "description": {
             "en-US": "Filter/filter cartridge remaining life",
             "zh-CN": "滤网/滤芯剩余寿命",
@@ -354,7 +354,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:filter-replace-reset:00001e15:vafgs:i9w944:1",
+          "type": "urn:gb-iish:action:filter-replace-reset:00001e15:vafgs:i9w944:1",
           "description": {
             "en-US": "Filter/filter cartridge replacement reset",
             "zh-CN": "滤网/滤芯更换复位",
@@ -368,7 +368,7 @@
     },
     {
       "iid": 6,
-      "type": "urn:gb-t-46456:service:humidification:00000206:vafgs:i9w944:1",
+      "type": "urn:gb-iish:service:humidification:00000206:vafgs:i9w944:1",
       "description": {
         "en-US": "Humidifying",
         "zh-CN": "加湿",
@@ -377,7 +377,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:humidification-status:00001e16:vafgs:i9w944:1",
+          "type": "urn:gb-iish:property:humidification-status:00001e16:vafgs:i9w944:1",
           "description": {
             "en-US": "Humidify function",
             "zh-CN": "加湿功能",
@@ -414,7 +414,7 @@
     },
     {
       "iid": 7,
-      "type": "urn:gb-t-46456:service:fault-alert:00000214:vafgs:i9w944:1",
+      "type": "urn:gb-iish:service:fault-alert:00000214:vafgs:i9w944:1",
       "description": {
         "en-US": "Faults and alerts",
         "zh-CN": "故障与提醒",
@@ -423,7 +423,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00001e1a:vafgs:i9w944:1",
+          "type": "urn:gb-iish:property:err-list:00001e1a:vafgs:i9w944:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

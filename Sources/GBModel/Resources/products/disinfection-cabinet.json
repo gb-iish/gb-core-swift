@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:disinfection-cabinet:00003349:rhsdds:v7jrx:1",
+  "type": "urn:gb-iish:device:disinfection-cabinet:00003349:rhsdds:v7jrx:1",
   "description": {
     "en-US": "Disinfection cabinet",
     "zh-CN": "消毒柜",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:rhsdds:v7jrx:1",
+      "type": "urn:gb-iish:service:device-info:00000000:rhsdds:v7jrx:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:rhsdds:v7jrx:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:rhsdds:v7jrx:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:rhsdds:v7jrx:1",
+      "type": "urn:gb-iish:service:on-off:00000001:rhsdds:v7jrx:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:rhsdds:v7jrx:1",
+          "type": "urn:gb-iish:property:on:00000065:rhsdds:v7jrx:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:disinfecting-cabinet:0000030b:rhsdds:v7jrx:1",
+      "type": "urn:gb-iish:service:disinfecting-cabinet:0000030b:rhsdds:v7jrx:1",
       "description": {
         "en-US": "Disinfection cabinet",
         "zh-CN": "消毒柜",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:00002711:rhsdds:v7jrx:1",
+          "type": "urn:gb-iish:property:operation-mode:00002711:rhsdds:v7jrx:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -138,7 +138,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:work-status:00002712:rhsdds:v7jrx:1",
+          "type": "urn:gb-iish:property:work-status:00002712:rhsdds:v7jrx:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -178,7 +178,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:remaining-time:00002713:rhsdds:v7jrx:1",
+          "type": "urn:gb-iish:property:remaining-time:00002713:rhsdds:v7jrx:1",
           "description": {
             "en-US": "Remaining run time",
             "zh-CN": "剩余运行时间",
@@ -198,7 +198,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:door-status:00001713:rhsdds:v7jrx:1",
+          "type": "urn:gb-iish:property:door-status:00001713:rhsdds:v7jrx:1",
           "description": {
             "en-US": "Door status",
             "zh-CN": "门状态",
@@ -232,7 +232,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:start:00000065:rhsdds:v7jrx:1",
+          "type": "urn:gb-iish:action:start:00000065:rhsdds:v7jrx:1",
           "description": {
             "en-US": "Start",
             "zh-CN": "启动",
@@ -243,7 +243,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:pause:00000066:rhsdds:v7jrx:1",
+          "type": "urn:gb-iish:action:pause:00000066:rhsdds:v7jrx:1",
           "description": {
             "en-US": "Pause",
             "zh-CN": "暂停",
@@ -254,7 +254,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:action:stop:00000067:rhsdds:v7jrx:1",
+          "type": "urn:gb-iish:action:stop:00000067:rhsdds:v7jrx:1",
           "description": {
             "en-US": "Stop",
             "zh-CN": "停止",
@@ -265,7 +265,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:action:start-working:00002711:rhsdds:v7jrx:1",
+          "type": "urn:gb-iish:action:start-working:00002711:rhsdds:v7jrx:1",
           "description": {
             "en-US": "Start working",
             "zh-CN": "开始工作",
@@ -273,7 +273,7 @@
           },
           "in": [
             {
-              "type": "urn:gb-t-46456:property:operation-mode:00002711:rhsdds:v7jrx:1",
+              "type": "urn:gb-iish:property:operation-mode:00002711:rhsdds:v7jrx:1",
               "repeat": [
                 1,
                 1
@@ -286,7 +286,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:work-finished:00002711:rhsdds:v7jrx:1",
+          "type": "urn:gb-iish:event:work-finished:00002711:rhsdds:v7jrx:1",
           "description": {
             "en-US": "Work complete",
             "zh-CN": "工作完成",
@@ -298,7 +298,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:remote-control:00000003:rhsdds:v7jrx:1",
+      "type": "urn:gb-iish:service:remote-control:00000003:rhsdds:v7jrx:1",
       "description": {
         "en-US": "Remote control authorization",
         "zh-CN": "远程控制授权",
@@ -307,7 +307,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:remote-control:00000066:rhsdds:v7jrx:1",
+          "type": "urn:gb-iish:property:remote-control:00000066:rhsdds:v7jrx:1",
           "description": {
             "en-US": "Remote control authorization",
             "zh-CN": "远程控制授权",
@@ -343,7 +343,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:rhsdds:v7jrx:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:rhsdds:v7jrx:1",
       "description": {
         "en-US": "Child lock",
         "zh-CN": "童锁",
@@ -352,7 +352,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:rhsdds:v7jrx:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:rhsdds:v7jrx:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",

@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:door-window-sensor:00005343:yzddmk:kai5:1",
+  "type": "urn:gb-iish:device:door-window-sensor:00005343:yzddmk:kai5:1",
   "description": {
     "en-US": "Door/window magnetic contact switch",
     "zh-CN": "门窗磁开关",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:yzddmk:kai5:1",
+      "type": "urn:gb-iish:service:device-info:00000000:yzddmk:kai5:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:yzddmk:kai5:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:yzddmk:kai5:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:door-window-magnetic-switch:00000e05:yzddmk:kai5:1",
+      "type": "urn:gb-iish:service:door-window-magnetic-switch:00000e05:yzddmk:kai5:1",
       "description": {
         "en-US": "Door/window magnetic contact switch",
         "zh-CN": "门窗磁开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:magnetic-contact-status:0000639d:yzddmk:kai5:1",
+          "type": "urn:gb-iish:property:magnetic-contact-status:0000639d:yzddmk:kai5:1",
           "description": {
             "en-US": "Door/window magnetic switch status",
             "zh-CN": "门窗磁开关状态",
@@ -78,7 +78,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:magnetic-contact-alarm:0000639d:yzddmk:kai5:1",
+          "type": "urn:gb-iish:event:magnetic-contact-alarm:0000639d:yzddmk:kai5:1",
           "description": {
             "en-US": "Door/window magnetic alarm",
             "zh-CN": "门窗磁告警",
@@ -86,7 +86,7 @@
           },
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:magnetic-contact-status:0000639d:yzddmk:kai5:1",
+              "type": "urn:gb-iish:property:magnetic-contact-status:0000639d:yzddmk:kai5:1",
               "repeat": [
                 1,
                 1

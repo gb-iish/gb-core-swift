@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:temperature-humidity-sensor:00005730:gb:temperature-humidity-sensor:1",
+  "type": "urn:gb-iish:device:temperature-humidity-sensor:00005730:gb:temperature-humidity-sensor:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Temperature sensor, humidity sensor, temperature and humidity sensor",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:temperature-humidity-sensor:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:temperature-humidity-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:temperature-humidity-sensor:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:temperature-humidity-sensor:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:environment-data:00000006:gb:temperature-humidity-sensor:1",
+      "type": "urn:gb-iish:service:environment-data:00000006:gb:temperature-humidity-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:current-temperature:00000068:gb:temperature-humidity-sensor:1",
+          "type": "urn:gb-iish:property:current-temperature:00000068:gb:temperature-humidity-sensor:1",
           "description": {
             "en-US": "Current temperature",
             "zh-CN": "当前温度",
@@ -75,7 +75,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:current-humidity:00000069:gb:temperature-humidity-sensor:1",
+          "type": "urn:gb-iish:property:current-humidity:00000069:gb:temperature-humidity-sensor:1",
           "description": {
             "en-US": "Current humidity",
             "zh-CN": "当前湿度",
@@ -102,7 +102,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:display-unit:00001000:gb:temperature-humidity-sensor:1",
+      "type": "urn:gb-iish:service:display-unit:00001000:gb:temperature-humidity-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -114,7 +114,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:temperature-unit:0000714a:gb:temperature-humidity-sensor:1",
+          "type": "urn:gb-iish:property:temperature-unit:0000714a:gb:temperature-humidity-sensor:1",
           "description": {
             "en-US": "Temperature display unit",
             "zh-CN": "温度显示单位",
@@ -153,7 +153,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:battery:00000005:gb:temperature-humidity-sensor:1",
+      "type": "urn:gb-iish:service:battery:00000005:gb:temperature-humidity-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -165,7 +165,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:gb:temperature-humidity-sensor:1",
+          "type": "urn:gb-iish:property:battery:0000006a:gb:temperature-humidity-sensor:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",

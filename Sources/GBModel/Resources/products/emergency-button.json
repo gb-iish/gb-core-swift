@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:emergency-button:00005341:qffle:pcri2:1",
+  "type": "urn:gb-iish:device:emergency-button:00005341:qffle:pcri2:1",
   "description": {
     "en-US": "Emergency button switch",
     "zh-CN": "紧急按钮开关",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:qffle:pcri2:1",
+      "type": "urn:gb-iish:service:device-info:00000000:qffle:pcri2:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:qffle:pcri2:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:qffle:pcri2:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:emergency-button:00000e04:qffle:pcri2:1",
+      "type": "urn:gb-iish:service:emergency-button:00000e04:qffle:pcri2:1",
       "description": {
         "en-US": "Emergency button switch",
         "zh-CN": "紧急按钮开关",
@@ -45,7 +45,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:sos-alarm:00006339:qffle:pcri2:1",
+          "type": "urn:gb-iish:event:sos-alarm:00006339:qffle:pcri2:1",
           "description": {
             "en-US": "Emergency button event",
             "zh-CN": "紧急按钮事件",

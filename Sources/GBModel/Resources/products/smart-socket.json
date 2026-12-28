@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:smart-socket:00006c30:ymzyx:dzjht:1",
+  "type": "urn:gb-iish:device:smart-socket:00006c30:ymzyx:dzjht:1",
   "description": {
     "en-US": "Smart socket",
     "zh-CN": "智能插座",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:ymzyx:dzjht:1",
+      "type": "urn:gb-iish:service:device-info:00000000:ymzyx:dzjht:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:ymzyx:dzjht:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:ymzyx:dzjht:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:ymzyx:dzjht:1",
+      "type": "urn:gb-iish:service:on-off:00000001:ymzyx:dzjht:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:ymzyx:dzjht:1",
+          "type": "urn:gb-iish:property:on:00000065:ymzyx:dzjht:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -78,7 +78,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:toggle:00000068:ymzyx:dzjht:1",
+          "type": "urn:gb-iish:action:toggle:00000068:ymzyx:dzjht:1",
           "description": {
             "en-US": "On-off state toggle",
             "zh-CN": "开关状态切换",
@@ -92,7 +92,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:smart-socket:00001401:ymzyx:dzjht:1",
+      "type": "urn:gb-iish:service:smart-socket:00001401:ymzyx:dzjht:1",
       "description": {
         "en-US": "Smart socket",
         "zh-CN": "智能插座",
@@ -101,7 +101,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:default-power-on-status:00004a42:ymzyx:dzjht:1",
+          "type": "urn:gb-iish:property:default-power-on-status:00004a42:ymzyx:dzjht:1",
           "description": {
             "en-US": "Default power-on state",
             "zh-CN": "默认上电状态",
@@ -142,7 +142,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:alarm-type:00008efa:ymzyx:dzjht:1",
+          "type": "urn:gb-iish:property:alarm-type:00008efa:ymzyx:dzjht:1",
           "description": {
             "en-US": "Alarm type",
             "zh-CN": "告警类型",
@@ -186,7 +186,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:indicator-light:00000009:ymzyx:dzjht:1",
+      "type": "urn:gb-iish:service:indicator-light:00000009:ymzyx:dzjht:1",
       "description": {
         "en-US": "Indicator light",
         "zh-CN": "指示灯",
@@ -195,7 +195,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:indicator-light-on-off:00000071:ymzyx:dzjht:1",
+          "type": "urn:gb-iish:property:indicator-light-on-off:00000071:ymzyx:dzjht:1",
           "description": {
             "en-US": "Indicator light switch",
             "zh-CN": "指示灯开关",
@@ -232,7 +232,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:power-statistics:00001402:ymzyx:dzjht:1",
+      "type": "urn:gb-iish:service:power-statistics:00001402:ymzyx:dzjht:1",
       "description": {
         "en-US": "Energy statistics",
         "zh-CN": "电量统计",
@@ -241,7 +241,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:current-power:00008ef9:ymzyx:dzjht:1",
+          "type": "urn:gb-iish:property:current-power:00008ef9:ymzyx:dzjht:1",
           "description": {
             "en-US": "Current power",
             "zh-CN": "当前功率",
@@ -265,7 +265,7 @@
     },
     {
       "iid": 6,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:ymzyx:dzjht:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:ymzyx:dzjht:1",
       "description": {
         "en-US": "Child lock",
         "zh-CN": "童锁",
@@ -274,7 +274,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:ymzyx:dzjht:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:ymzyx:dzjht:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",

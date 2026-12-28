@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:clothes-drying-rack:00003832:gb:clothes-drying-rack:1",
+  "type": "urn:gb-iish:device:clothes-drying-rack:00003832:gb:clothes-drying-rack:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Smart drying rack",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:clothes-drying-rack:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:clothes-drying-rack:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:clothes-drying-rack:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:clothes-drying-rack:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:drying-rack:00000701:gb:clothes-drying-rack:1",
+      "type": "urn:gb-iish:service:drying-rack:00000701:gb:clothes-drying-rack:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:work-status:00003a35:gb:clothes-drying-rack:1",
+          "type": "urn:gb-iish:property:work-status:00003a35:gb:clothes-drying-rack:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -94,7 +94,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:motor-control:00003a36:gb:clothes-drying-rack:1",
+          "type": "urn:gb-iish:property:motor-control:00003a36:gb:clothes-drying-rack:1",
           "description": {
             "en-US": "Motor control",
             "zh-CN": "电机控制",
@@ -134,7 +134,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:current-position:00003a37:gb:clothes-drying-rack:1",
+          "type": "urn:gb-iish:property:current-position:00003a37:gb:clothes-drying-rack:1",
           "description": {
             "en-US": "Current position",
             "zh-CN": "当前位置",
@@ -175,7 +175,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:current-height:00003a38:gb:clothes-drying-rack:1",
+          "type": "urn:gb-iish:property:current-height:00003a38:gb:clothes-drying-rack:1",
           "description": {
             "en-US": "Current height<br>(Note: 0 means topmost, 100 means bottommost)",
             "zh-CN": "当前高度<br>(注:0对应最上，100对应最下)",
@@ -196,7 +196,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:target-height:00003a39:gb:clothes-drying-rack:1",
+          "type": "urn:gb-iish:property:target-height:00003a39:gb:clothes-drying-rack:1",
           "description": {
             "en-US": "Set height<br>(Note: 0 means highest, 100 means lowest)",
             "zh-CN": "设置高度<br>(注:0对应最上，100对应最下)",
@@ -218,7 +218,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:sterilization-status:00003a3a:gb:clothes-drying-rack:1",
+          "type": "urn:gb-iish:property:sterilization-status:00003a3a:gb:clothes-drying-rack:1",
           "description": {
             "en-US": "Sterilization function",
             "zh-CN": "杀菌功能",
@@ -252,7 +252,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:dry-mode:00003a3b:gb:clothes-drying-rack:1",
+          "type": "urn:gb-iish:property:dry-mode:00003a3b:gb:clothes-drying-rack:1",
           "description": {
             "en-US": "Drying mode",
             "zh-CN": "干衣模式",
@@ -294,7 +294,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:remaining-dry-time:00003a3c:gb:clothes-drying-rack:1",
+          "type": "urn:gb-iish:property:remaining-dry-time:00003a3c:gb:clothes-drying-rack:1",
           "description": {
             "en-US": "Remaining drying time",
             "zh-CN": "剩余烘干时间",
@@ -315,7 +315,7 @@
         },
         {
           "iid": 9,
-          "type": "urn:gb-t-46456:property:remaining-air-dry-time:00003a3d:gb:clothes-drying-rack:1",
+          "type": "urn:gb-iish:property:remaining-air-dry-time:00003a3d:gb:clothes-drying-rack:1",
           "description": {
             "en-US": "Remaining air-dry time",
             "zh-CN": "剩余风干时间",
@@ -338,7 +338,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:rack-control:00003a35:gb:clothes-drying-rack:1",
+          "type": "urn:gb-iish:action:rack-control:00003a35:gb:clothes-drying-rack:1",
           "description": {
             "en-US": "Lift control",
             "zh-CN": "升降控制",
@@ -347,7 +347,7 @@
           "x-required": true,
           "in": [
             {
-              "type": "urn:gb-t-46456:property:motor-control:00003a36:gb:clothes-drying-rack:1",
+              "type": "urn:gb-iish:property:motor-control:00003a36:gb:clothes-drying-rack:1",
               "repeat": [
                 1,
                 1
@@ -360,7 +360,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:obstruction-alarm:00003a35:gb:clothes-drying-rack:1",
+          "type": "urn:gb-iish:event:obstruction-alarm:00003a35:gb:clothes-drying-rack:1",
           "description": {
             "en-US": "Drying rod obstruction",
             "zh-CN": "晾杆遇阻",
@@ -371,7 +371,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:overweight-alarm:00003a36:gb:clothes-drying-rack:1",
+          "type": "urn:gb-iish:event:overweight-alarm:00003a36:gb:clothes-drying-rack:1",
           "description": {
             "en-US": "Overweight reminder",
             "zh-CN": "超重提醒",
@@ -385,7 +385,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:lighting:00000004:gb:clothes-drying-rack:1",
+      "type": "urn:gb-iish:service:lighting:00000004:gb:clothes-drying-rack:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -397,7 +397,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:light-on-off:0000006e:gb:clothes-drying-rack:1",
+          "type": "urn:gb-iish:property:light-on-off:0000006e:gb:clothes-drying-rack:1",
           "description": {
             "en-US": "Lighting switch",
             "zh-CN": "照明开关",
@@ -431,7 +431,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:brightness:0000006f:gb:clothes-drying-rack:1",
+          "type": "urn:gb-iish:property:brightness:0000006f:gb:clothes-drying-rack:1",
           "description": {
             "en-US": "Lighting brightness",
             "zh-CN": "照明亮度",
@@ -453,7 +453,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:color-temperature:00003a3e:gb:clothes-drying-rack:1",
+          "type": "urn:gb-iish:property:color-temperature:00003a3e:gb:clothes-drying-rack:1",
           "description": {
             "en-US": "Color temperature",
             "zh-CN": "色温",

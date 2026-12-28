@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:gas-sensor:00005334:gb:gas-sensor:1",
+  "type": "urn:gb-iish:device:gas-sensor:00005334:gb:gas-sensor:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Gas sensor",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:gas-sensor:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:gas-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:gas-sensor:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:gas-sensor:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:gas-sensor:00000e02:gb:gas-sensor:1",
+      "type": "urn:gb-iish:service:gas-sensor:00000e02:gb:gas-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:gas-alarm-status:00006271:gb:gas-sensor:1",
+          "type": "urn:gb-iish:property:gas-alarm-status:00006271:gb:gas-sensor:1",
           "description": {
             "en-US": "Gas alarm status",
             "zh-CN": "燃气告警状态",
@@ -102,7 +102,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:device-life-remained:00006272:gb:gas-sensor:1",
+          "type": "urn:gb-iish:property:device-life-remained:00006272:gb:gas-sensor:1",
           "description": {
             "en-US": "Remaining device life",
             "zh-CN": "设备剩余寿命",
@@ -125,7 +125,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:cancel-alarm-sound:00006271:gb:gas-sensor:1",
+          "type": "urn:gb-iish:action:cancel-alarm-sound:00006271:gb:gas-sensor:1",
           "description": {
             "en-US": "Alarm mute",
             "zh-CN": "告警消音",
@@ -139,7 +139,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:gas-leakage-alarm:00006271:gb:gas-sensor:1",
+          "type": "urn:gb-iish:event:gas-leakage-alarm:00006271:gb:gas-sensor:1",
           "description": {
             "en-US": "Gas leak alarm",
             "zh-CN": "燃气泄漏告警",
@@ -150,7 +150,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:gas-leakage-alarm-clear:00006272:gb:gas-sensor:1",
+          "type": "urn:gb-iish:event:gas-leakage-alarm-clear:00006272:gb:gas-sensor:1",
           "description": {
             "en-US": "Gas leak alarm cleared",
             "zh-CN": "燃气泄漏告警解除",

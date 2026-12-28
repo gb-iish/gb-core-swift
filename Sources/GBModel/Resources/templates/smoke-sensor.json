@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:smoke-sensor:00005330:gb:smoke-sensor:1",
+  "type": "urn:gb-iish:device:smoke-sensor:00005330:gb:smoke-sensor:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Smoke sensor",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:smoke-sensor:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:smoke-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:smoke-sensor:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:smoke-sensor:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:smoke-sensor:00000e00:gb:smoke-sensor:1",
+      "type": "urn:gb-iish:service:smoke-sensor:00000e00:gb:smoke-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:smoke-alarm-status:000061a9:gb:smoke-sensor:1",
+          "type": "urn:gb-iish:property:smoke-alarm-status:000061a9:gb:smoke-sensor:1",
           "description": {
             "en-US": "Smoke alarm status",
             "zh-CN": "烟雾告警状态",
@@ -105,7 +105,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:smoke-alarm:000061a9:gb:smoke-sensor:1",
+          "type": "urn:gb-iish:event:smoke-alarm:000061a9:gb:smoke-sensor:1",
           "description": {
             "en-US": "Smoke alarm",
             "zh-CN": "烟雾告警",
@@ -116,7 +116,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:smoke-alarm-clear:000061aa:gb:smoke-sensor:1",
+          "type": "urn:gb-iish:event:smoke-alarm-clear:000061aa:gb:smoke-sensor:1",
           "description": {
             "en-US": "Smoke alarm cleared",
             "zh-CN": "烟雾告警解除",
@@ -130,7 +130,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:battery:00000005:gb:smoke-sensor:1",
+      "type": "urn:gb-iish:service:battery:00000005:gb:smoke-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -142,7 +142,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:gb:smoke-sensor:1",
+          "type": "urn:gb-iish:property:battery:0000006a:gb:smoke-sensor:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",
@@ -163,7 +163,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:low-battery:000061aa:gb:smoke-sensor:1",
+          "type": "urn:gb-iish:property:low-battery:000061aa:gb:smoke-sensor:1",
           "description": {
             "en-US": "Low battery status",
             "zh-CN": "低电量状态",

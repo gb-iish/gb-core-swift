@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:water-leak-sensor:00005332:gb:water-leak-sensor:1",
+  "type": "urn:gb-iish:device:water-leak-sensor:00005332:gb:water-leak-sensor:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Water leak sensor",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:water-leak-sensor:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:water-leak-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:water-leak-sensor:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:water-leak-sensor:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:water-leak-sensor:00000e01:gb:water-leak-sensor:1",
+      "type": "urn:gb-iish:service:water-leak-sensor:00000e01:gb:water-leak-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:immersion-alarm-status:0000620d:gb:water-leak-sensor:1",
+          "type": "urn:gb-iish:property:immersion-alarm-status:0000620d:gb:water-leak-sensor:1",
           "description": {
             "en-US": "Water leak alarm status",
             "zh-CN": "水浸告警状态",
@@ -89,7 +89,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:immersion-alarm:0000620d:gb:water-leak-sensor:1",
+          "type": "urn:gb-iish:event:immersion-alarm:0000620d:gb:water-leak-sensor:1",
           "description": {
             "en-US": "Water leak alarm",
             "zh-CN": "水浸告警",
@@ -100,7 +100,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:immersion-alarm-clear:0000620e:gb:water-leak-sensor:1",
+          "type": "urn:gb-iish:event:immersion-alarm-clear:0000620e:gb:water-leak-sensor:1",
           "description": {
             "en-US": "Water leak alarm cleared",
             "zh-CN": "水浸告警解除",
@@ -114,7 +114,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:battery:00000005:gb:water-leak-sensor:1",
+      "type": "urn:gb-iish:service:battery:00000005:gb:water-leak-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -126,7 +126,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:gb:water-leak-sensor:1",
+          "type": "urn:gb-iish:property:battery:0000006a:gb:water-leak-sensor:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",
@@ -147,7 +147,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:low-battery:000061aa:gb:water-leak-sensor:1",
+          "type": "urn:gb-iish:property:low-battery:000061aa:gb:water-leak-sensor:1",
           "description": {
             "en-US": "Low battery status",
             "zh-CN": "低电量状态",

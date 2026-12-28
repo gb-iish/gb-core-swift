@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:smart-screen:00006330:epdzcw:r0dy:1",
+  "type": "urn:gb-iish:device:smart-screen:00006330:epdzcw:r0dy:1",
   "description": {
     "en-US": "Smart screen",
     "zh-CN": "智能屏",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:epdzcw:r0dy:1",
+      "type": "urn:gb-iish:service:device-info:00000000:epdzcw:r0dy:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:epdzcw:r0dy:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:epdzcw:r0dy:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:speaker:0000000a:epdzcw:r0dy:1",
+      "type": "urn:gb-iish:service:speaker:0000000a:epdzcw:r0dy:1",
       "description": {
         "en-US": "Speaker",
         "zh-CN": "扬声器",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:volume:0000006c:epdzcw:r0dy:1",
+          "type": "urn:gb-iish:property:volume:0000006c:epdzcw:r0dy:1",
           "description": {
             "en-US": "Volume",
             "zh-CN": "音量",
@@ -68,7 +68,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:smart-screen-control:00001204:epdzcw:r0dy:1",
+      "type": "urn:gb-iish:service:smart-screen-control:00001204:epdzcw:r0dy:1",
       "description": {
         "en-US": "Smart screen control",
         "zh-CN": "智能屏控制",
@@ -77,7 +77,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:keyboard-operation:00007b0e:epdzcw:r0dy:1",
+          "type": "urn:gb-iish:property:keyboard-operation:00007b0e:epdzcw:r0dy:1",
           "description": {
             "en-US": "Keypad operation",
             "zh-CN": "键盘操作",
@@ -212,7 +212,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:screen-on-off:0000006d:epdzcw:r0dy:1",
+          "type": "urn:gb-iish:property:screen-on-off:0000006d:epdzcw:r0dy:1",
           "description": {
             "en-US": "Screen switch",
             "zh-CN": "屏幕开关",
@@ -245,7 +245,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:hdmi-output-status:00007bd6:epdzcw:r0dy:1",
+          "type": "urn:gb-iish:property:hdmi-output-status:00007bd6:epdzcw:r0dy:1",
           "description": {
             "en-US": "HDMI output on/off",
             "zh-CN": "HDMI输出开关",
@@ -280,7 +280,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:keyboard-control:00007b0d:epdzcw:r0dy:1",
+          "type": "urn:gb-iish:action:keyboard-control:00007b0d:epdzcw:r0dy:1",
           "description": {
             "en-US": "Button control",
             "zh-CN": "按键控制",
@@ -288,7 +288,7 @@
           },
           "in": [
             {
-              "type": "urn:gb-t-46456:property:keyboard-operation:00007b0e:epdzcw:r0dy:1",
+              "type": "urn:gb-iish:property:keyboard-operation:00007b0e:epdzcw:r0dy:1",
               "repeat": [
                 1,
                 1

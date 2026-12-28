@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:fan-light:00004b32:gb:fan-light:1",
+  "type": "urn:gb-iish:device:fan-light:00004b32:gb:fan-light:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Fan light",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:fan-light:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:fan-light:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:fan-light:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:fan-light:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:dimmer-light:000007d1:gb:fan-light:1",
+      "type": "urn:gb-iish:service:dimmer-light:000007d1:gb:fan-light:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:light-on-off:0000006e:gb:fan-light:1",
+          "type": "urn:gb-iish:property:light-on-off:0000006e:gb:fan-light:1",
           "description": {
             "en-US": "Lighting switch",
             "zh-CN": "照明开关",
@@ -87,7 +87,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:brightness:0000006f:gb:fan-light:1",
+          "type": "urn:gb-iish:property:brightness:0000006f:gb:fan-light:1",
           "description": {
             "en-US": "Lighting brightness",
             "zh-CN": "照明亮度",
@@ -109,7 +109,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:light-on-gradient-time:00004a3a:gb:fan-light:1",
+          "type": "urn:gb-iish:property:light-on-gradient-time:00004a3a:gb:fan-light:1",
           "description": {
             "en-US": "Light-on fade-in duration",
             "zh-CN": "开灯渐亮时长",
@@ -132,7 +132,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:light-off-gradient-time:00004a3b:gb:fan-light:1",
+          "type": "urn:gb-iish:property:light-off-gradient-time:00004a3b:gb:fan-light:1",
           "description": {
             "en-US": "Light fade-out duration",
             "zh-CN": "关灯渐灭时长",
@@ -155,7 +155,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:trans-time:00000070:gb:fan-light:1",
+          "type": "urn:gb-iish:property:trans-time:00000070:gb:fan-light:1",
           "description": {
             "en-US": "Fade duration",
             "zh-CN": "渐变时长",
@@ -178,7 +178,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:default-power-on-status:00004a42:gb:fan-light:1",
+          "type": "urn:gb-iish:property:default-power-on-status:00004a42:gb:fan-light:1",
           "description": {
             "en-US": "Default power-on state",
             "zh-CN": "默认上电状态",
@@ -220,7 +220,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:wall-switch-enabled:00004a43:gb:fan-light:1",
+          "type": "urn:gb-iish:property:wall-switch-enabled:00004a43:gb:fan-light:1",
           "description": {
             "en-US": "Wall switch toggle mode enable",
             "zh-CN": "墙壁开关切换模式使能",
@@ -256,7 +256,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:toggle:00000068:gb:fan-light:1",
+          "type": "urn:gb-iish:action:toggle:00000068:gb:fan-light:1",
           "description": {
             "en-US": "On-off state toggle",
             "zh-CN": "开关状态切换",
@@ -272,7 +272,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:fault-alert:000007d7:gb:fan-light:1",
+      "type": "urn:gb-iish:service:fault-alert:000007d7:gb:fan-light:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -284,7 +284,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00004a46:gb:fan-light:1",
+          "type": "urn:gb-iish:property:err-list:00004a46:gb:fan-light:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",
@@ -386,7 +386,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:fan:0000020b:gb:fan-light:1",
+      "type": "urn:gb-iish:service:fan:0000020b:gb:fan-light:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -398,7 +398,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gb:fan-light:1",
+          "type": "urn:gb-iish:property:on:00000065:gb:fan-light:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -432,7 +432,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:fan-mode:00001fa5:gb:fan-light:1",
+          "type": "urn:gb-iish:property:fan-mode:00001fa5:gb:fan-light:1",
           "description": {
             "en-US": "Fan mode",
             "zh-CN": "风扇模式",
@@ -498,7 +498,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:wind-direction-vertical:00001fa7:gb:fan-light:1",
+          "type": "urn:gb-iish:property:wind-direction-vertical:00001fa7:gb:fan-light:1",
           "description": {
             "en-US": "Vertical swing",
             "zh-CN": "上下摆风",
@@ -532,7 +532,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:wind-direction-horizontal:00001fa8:gb:fan-light:1",
+          "type": "urn:gb-iish:property:wind-direction-horizontal:00001fa8:gb:fan-light:1",
           "description": {
             "en-US": "Horizontal swing",
             "zh-CN": "左右摆风",
@@ -566,7 +566,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:swing-angle-vertical:00001faa:gb:fan-light:1",
+          "type": "urn:gb-iish:property:swing-angle-vertical:00001faa:gb:fan-light:1",
           "description": {
             "en-US": "Vertical swing angle",
             "zh-CN": "上下摆风角度",
@@ -588,7 +588,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:swing-angle-horizontal:00001fa9:gb:fan-light:1",
+          "type": "urn:gb-iish:property:swing-angle-horizontal:00001fa9:gb:fan-light:1",
           "description": {
             "en-US": "Horizontal swing angle",
             "zh-CN": "左右摆风角度",
@@ -610,7 +610,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:wind-speed-value:00001d50:gb:fan-light:1",
+          "type": "urn:gb-iish:property:wind-speed-value:00001d50:gb:fan-light:1",
           "description": {
             "en-US": "Stepless airflow control",
             "zh-CN": "无级调风",
@@ -632,7 +632,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:wind-speed-level:00001fa6:gb:fan-light:1",
+          "type": "urn:gb-iish:property:wind-speed-level:00001fa6:gb:fan-light:1",
           "description": {
             "en-US": "Wind speed level",
             "zh-CN": "风速档位",
@@ -682,7 +682,7 @@
         },
         {
           "iid": 9,
-          "type": "urn:gb-t-46456:property:current-temperature:00000068:gb:fan-light:1",
+          "type": "urn:gb-iish:property:current-temperature:00000068:gb:fan-light:1",
           "description": {
             "en-US": "Current temperature",
             "zh-CN": "当前温度",
@@ -704,7 +704,7 @@
         },
         {
           "iid": 10,
-          "type": "urn:gb-t-46456:property:rotate-direction:00001fab:gb:fan-light:1",
+          "type": "urn:gb-iish:property:rotate-direction:00001fab:gb:fan-light:1",
           "description": {
             "en-US": "Rotation direction",
             "zh-CN": "转动方向",
@@ -743,7 +743,7 @@
     {
       "x-required": true,
       "iid": 7,
-      "type": "urn:gb-t-46456:service:fault-alert:00000211:gb:fan-light:1",
+      "type": "urn:gb-iish:service:fault-alert:00000211:gb:fan-light:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -755,7 +755,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00004a46:gb:fan-light:1",
+          "type": "urn:gb-iish:property:err-list:00004a46:gb:fan-light:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

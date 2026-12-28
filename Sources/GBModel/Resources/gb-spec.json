@@ -1,6 +1,6 @@
 {
   "namespace": {
-    "code": "gb-t-46456",
+    "code": "gb-iish",
     "organization": "openxiot",
     "visibility": "public",
     "description": {
@@ -851,7 +851,7 @@
         "zh-TW": "產品資訊"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:firm-version:00000005"
+        "urn:gb-iish:property:firm-version:00000005"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -868,12 +868,12 @@
         "zh-TW": "開關"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:on:00000065"
+        "urn:gb-iish:property:on:00000065"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [
-        "urn:gb-t-46456:action:toggle:00000068"
+        "urn:gb-iish:action:toggle:00000068"
       ],
       "required-events": [],
       "optional-events": []
@@ -887,7 +887,7 @@
         "zh-TW": "揚聲器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:volume:0000006c"
+        "urn:gb-iish:property:volume:0000006c"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -904,9 +904,9 @@
         "zh-TW": "電熱水器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:water-temperature:00002070",
-        "urn:gb-t-46456:property:target-water-temperature:00002bc1",
-        "urn:gb-t-46456:property:work-status:00002bc2"
+        "urn:gb-iish:property:water-temperature:00002070",
+        "urn:gb-iish:property:target-water-temperature:00002bc1",
+        "urn:gb-iish:property:work-status:00002bc2"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -923,11 +923,11 @@
         "zh-TW": "燃氣熱水器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:flame-status:0000200f",
-        "urn:gb-t-46456:property:target-water-temperature:00005aa1",
-        "urn:gb-t-46456:property:zero-cold-water-status:00005aa2",
-        "urn:gb-t-46456:property:work-status:00005aa3",
-        "urn:gb-t-46456:property:pressurize-mode:00005aa4"
+        "urn:gb-iish:property:flame-status:0000200f",
+        "urn:gb-iish:property:target-water-temperature:00005aa1",
+        "urn:gb-iish:property:zero-cold-water-status:00005aa2",
+        "urn:gb-iish:property:work-status:00005aa3",
+        "urn:gb-iish:property:pressurize-mode:00005aa4"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -944,9 +944,9 @@
         "zh-TW": "熱泵熱水器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:water-temperature:00002070",
-        "urn:gb-t-46456:property:target-water-temperature:00002c89",
-        "urn:gb-t-46456:property:work-status:00002c8a"
+        "urn:gb-iish:property:water-temperature:00002070",
+        "urn:gb-iish:property:target-water-temperature:00002c89",
+        "urn:gb-iish:property:work-status:00002c8a"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -963,8 +963,8 @@
         "zh-TW": "淨水產品"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:work-status:00002ced",
-        "urn:gb-t-46456:property:flush-status:00002cf0"
+        "urn:gb-iish:property:work-status:00002ced",
+        "urn:gb-iish:property:flush-status:00002cf0"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -981,8 +981,8 @@
         "zh-TW": "TDS檢測"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:purified-tds:00002cee",
-        "urn:gb-t-46456:property:raw-tds:00002cef"
+        "urn:gb-iish:property:purified-tds:00002cee",
+        "urn:gb-iish:property:raw-tds:00002cef"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -999,10 +999,10 @@
         "zh-TW": "飲水機"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:water-temperature:00002070",
-        "urn:gb-t-46456:property:target-water-temperature:00002d51",
-        "urn:gb-t-46456:property:work-status:00002d52",
-        "urn:gb-t-46456:property:boiling-temperature:00002d53"
+        "urn:gb-iish:property:water-temperature:00002070",
+        "urn:gb-iish:property:target-water-temperature:00002d51",
+        "urn:gb-iish:property:work-status:00002d52",
+        "urn:gb-iish:property:boiling-temperature:00002d53"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1019,17 +1019,17 @@
         "zh-TW": "咖啡機"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:operation-mode:00002db5",
-        "urn:gb-t-46456:property:work-status:00002db6"
+        "urn:gb-iish:property:operation-mode:00002db5",
+        "urn:gb-iish:property:work-status:00002db6"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:stop:00000067",
-        "urn:gb-t-46456:action:start-brewing:00002db5"
+        "urn:gb-iish:action:stop:00000067",
+        "urn:gb-iish:action:start-brewing:00002db5"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:coffee-finished:00002db5"
+        "urn:gb-iish:event:coffee-finished:00002db5"
       ],
       "optional-events": []
     },
@@ -1042,15 +1042,15 @@
         "zh-TW": "電水壺（瓶）"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:water-temperature:00002070",
-        "urn:gb-t-46456:property:heat-keeping-temperature:00002e19",
-        "urn:gb-t-46456:property:heat-keeping-status:00002e1a",
-        "urn:gb-t-46456:property:work-status:00002e1b",
-        "urn:gb-t-46456:property:out-water-flow:00002e1c"
+        "urn:gb-iish:property:water-temperature:00002070",
+        "urn:gb-iish:property:heat-keeping-temperature:00002e19",
+        "urn:gb-iish:property:heat-keeping-status:00002e1a",
+        "urn:gb-iish:property:work-status:00002e1b",
+        "urn:gb-iish:property:out-water-flow:00002e1c"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:stop:00000067"
+        "urn:gb-iish:action:stop:00000067"
       ],
       "optional-actions": [],
       "required-events": [],
@@ -1065,7 +1065,7 @@
         "zh-TW": "故障與提醒"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:err-list:00005aa5"
+        "urn:gb-iish:property:err-list:00005aa5"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1082,9 +1082,9 @@
         "zh-TW": "製冰機"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:ice-size:00001451",
-        "urn:gb-t-46456:property:work-status:00001452",
-        "urn:gb-t-46456:property:ice-maker-status:00001453"
+        "urn:gb-iish:property:ice-size:00001451",
+        "urn:gb-iish:property:work-status:00001452",
+        "urn:gb-iish:property:ice-maker-status:00001453"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1101,16 +1101,16 @@
         "zh-TW": "濾網/濾芯"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:filter-life-remained:0000183e"
+        "urn:gb-iish:property:filter-life-remained:0000183e"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [
-        "urn:gb-t-46456:action:filter-replace-reset:00001e15"
+        "urn:gb-iish:action:filter-replace-reset:00001e15"
       ],
       "required-events": [],
       "optional-events": [
-        "urn:gb-t-46456:event:filter-replace-reminder:00001e15"
+        "urn:gb-iish:event:filter-replace-reminder:00001e15"
       ]
     },
     "electric-heater": {
@@ -1122,9 +1122,9 @@
         "zh-TW": "電暖器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:operation-mode:0000319d",
-        "urn:gb-t-46456:property:heating-level:0000319e",
-        "urn:gb-t-46456:property:target-temperature:0000319f"
+        "urn:gb-iish:property:operation-mode:0000319d",
+        "urn:gb-iish:property:heating-level:0000319e",
+        "urn:gb-iish:property:target-temperature:0000319f"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1141,15 +1141,15 @@
         "zh-TW": "浴霸風暖"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:on:00000065",
-        "urn:gb-t-46456:property:wind-status:00002135",
-        "urn:gb-t-46456:property:swing-status:00002136",
-        "urn:gb-t-46456:property:ventilation-status:00002137",
-        "urn:gb-t-46456:property:warm-wind-status:00003201",
-        "urn:gb-t-46456:property:heating-level:00003202",
-        "urn:gb-t-46456:property:target-temperature:00003203",
-        "urn:gb-t-46456:property:wind-level:00003204",
-        "urn:gb-t-46456:property:ventilation-level:00003205"
+        "urn:gb-iish:property:on:00000065",
+        "urn:gb-iish:property:wind-status:00002135",
+        "urn:gb-iish:property:swing-status:00002136",
+        "urn:gb-iish:property:ventilation-status:00002137",
+        "urn:gb-iish:property:warm-wind-status:00003201",
+        "urn:gb-iish:property:heating-level:00003202",
+        "urn:gb-iish:property:target-temperature:00003203",
+        "urn:gb-iish:property:wind-level:00003204",
+        "urn:gb-iish:property:ventilation-level:00003205"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1166,9 +1166,9 @@
         "zh-TW": "地暖"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:current-temperature:00000068",
-        "urn:gb-t-46456:property:target-temperature:00003265",
-        "urn:gb-t-46456:property:target-water-temperature:00003266"
+        "urn:gb-iish:property:current-temperature:00000068",
+        "urn:gb-iish:property:target-temperature:00003265",
+        "urn:gb-iish:property:target-water-temperature:00003266"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1185,7 +1185,7 @@
         "zh-TW": "電熱毯"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:target-temperature:000032c9"
+        "urn:gb-iish:property:target-temperature:000032c9"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1202,7 +1202,7 @@
         "zh-TW": "故障與提醒"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:err-list:000031a0"
+        "urn:gb-iish:property:err-list:000031a0"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1219,7 +1219,7 @@
         "zh-TW": "故障與提醒"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:err-list:00003206"
+        "urn:gb-iish:property:err-list:00003206"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1236,7 +1236,7 @@
         "zh-TW": "故障與提醒"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:err-list:00001715"
+        "urn:gb-iish:property:err-list:00001715"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1253,7 +1253,7 @@
         "zh-TW": "牙刷"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:brush-duration:000034bd"
+        "urn:gb-iish:property:brush-duration:000034bd"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1270,7 +1270,7 @@
         "zh-TW": "剃鬚刀"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:razor-duration:00003521"
+        "urn:gb-iish:property:razor-duration:00003521"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1287,24 +1287,24 @@
         "zh-TW": "窗簾"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:work-status:0000396d",
-        "urn:gb-t-46456:property:motor-control:0000396e",
-        "urn:gb-t-46456:property:curtain-speed:0000396f",
-        "urn:gb-t-46456:property:curtain-speed-value:00003970",
-        "urn:gb-t-46456:property:motor-reverse:00003971",
-        "urn:gb-t-46456:property:manual-mode:00003972",
-        "urn:gb-t-46456:property:current-position:00003973",
-        "urn:gb-t-46456:property:target-position:00003974",
-        "urn:gb-t-46456:property:travel-time:00003975",
-        "urn:gb-t-46456:property:angle:00003976",
-        "urn:gb-t-46456:property:jog-direction:00003977"
+        "urn:gb-iish:property:work-status:0000396d",
+        "urn:gb-iish:property:motor-control:0000396e",
+        "urn:gb-iish:property:curtain-speed:0000396f",
+        "urn:gb-iish:property:curtain-speed-value:00003970",
+        "urn:gb-iish:property:motor-reverse:00003971",
+        "urn:gb-iish:property:manual-mode:00003972",
+        "urn:gb-iish:property:current-position:00003973",
+        "urn:gb-iish:property:target-position:00003974",
+        "urn:gb-iish:property:travel-time:00003975",
+        "urn:gb-iish:property:angle:00003976",
+        "urn:gb-iish:property:jog-direction:00003977"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:curtain-control:0000396d",
-        "urn:gb-t-46456:action:clear-travel:0000396e",
-        "urn:gb-t-46456:action:adjust-travel:0000396f",
-        "urn:gb-t-46456:action:jog-control:00003970"
+        "urn:gb-iish:action:curtain-control:0000396d",
+        "urn:gb-iish:action:clear-travel:0000396e",
+        "urn:gb-iish:action:adjust-travel:0000396f",
+        "urn:gb-iish:action:jog-control:00003970"
       ],
       "optional-actions": [],
       "required-events": [],
@@ -1319,24 +1319,24 @@
         "zh-TW": "晾衣架"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:work-status:00003a35",
-        "urn:gb-t-46456:property:motor-control:00003a36",
-        "urn:gb-t-46456:property:current-position:00003a37",
-        "urn:gb-t-46456:property:current-height:00003a38",
-        "urn:gb-t-46456:property:target-height:00003a39",
-        "urn:gb-t-46456:property:sterilization-status:00003a3a",
-        "urn:gb-t-46456:property:dry-mode:00003a3b",
-        "urn:gb-t-46456:property:remaining-dry-time:00003a3c",
-        "urn:gb-t-46456:property:remaining-air-dry-time:00003a3d"
+        "urn:gb-iish:property:work-status:00003a35",
+        "urn:gb-iish:property:motor-control:00003a36",
+        "urn:gb-iish:property:current-position:00003a37",
+        "urn:gb-iish:property:current-height:00003a38",
+        "urn:gb-iish:property:target-height:00003a39",
+        "urn:gb-iish:property:sterilization-status:00003a3a",
+        "urn:gb-iish:property:dry-mode:00003a3b",
+        "urn:gb-iish:property:remaining-dry-time:00003a3c",
+        "urn:gb-iish:property:remaining-air-dry-time:00003a3d"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:rack-control:00003a35"
+        "urn:gb-iish:action:rack-control:00003a35"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:obstruction-alarm:00003a35",
-        "urn:gb-t-46456:event:overweight-alarm:00003a36"
+        "urn:gb-iish:event:obstruction-alarm:00003a35",
+        "urn:gb-iish:event:overweight-alarm:00003a36"
       ],
       "optional-events": []
     },
@@ -1349,13 +1349,13 @@
         "zh-TW": "推窗器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:work-status:0000396d",
-        "urn:gb-t-46456:property:current-position:00003973",
-        "urn:gb-t-46456:property:target-position:00003974",
-        "urn:gb-t-46456:property:move-speed:000039d2",
-        "urn:gb-t-46456:property:operation-mode:000039d3",
-        "urn:gb-t-46456:property:travel-time:000039d4",
-        "urn:gb-t-46456:property:open-direction:000039d5"
+        "urn:gb-iish:property:work-status:0000396d",
+        "urn:gb-iish:property:current-position:00003973",
+        "urn:gb-iish:property:target-position:00003974",
+        "urn:gb-iish:property:move-speed:000039d2",
+        "urn:gb-iish:property:operation-mode:000039d3",
+        "urn:gb-iish:property:travel-time:000039d4",
+        "urn:gb-iish:property:open-direction:000039d5"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1372,13 +1372,13 @@
         "zh-TW": "故障與提醒"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:err-list:00003978"
+        "urn:gb-iish:property:err-list:00003978"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:overheat-protection:0000396e"
+        "urn:gb-iish:event:overheat-protection:0000396e"
       ],
       "optional-events": []
     },
@@ -1391,7 +1391,7 @@
         "zh-TW": "童鎖"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:child-lock-status:00000067"
+        "urn:gb-iish:property:child-lock-status:00000067"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1408,13 +1408,13 @@
         "zh-TW": "開關燈具"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:light-on-off:0000006e",
-        "urn:gb-t-46456:property:default-power-on-status:00004a42"
+        "urn:gb-iish:property:light-on-off:0000006e",
+        "urn:gb-iish:property:default-power-on-status:00004a42"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:toggle:00000068",
-        "urn:gb-t-46456:action:dev-identify:00004a39"
+        "urn:gb-iish:action:toggle:00000068",
+        "urn:gb-iish:action:dev-identify:00004a39"
       ],
       "optional-actions": [],
       "required-events": [],
@@ -1429,20 +1429,20 @@
         "zh-TW": "調光燈具"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:light-on-off:0000006e",
-        "urn:gb-t-46456:property:brightness:0000006f",
-        "urn:gb-t-46456:property:trans-time:00000070",
-        "urn:gb-t-46456:property:light-on-gradient-time:00004a3a",
-        "urn:gb-t-46456:property:light-off-gradient-time:00004a3b",
-        "urn:gb-t-46456:property:default-power-on-status:00004a42",
-        "urn:gb-t-46456:property:wall-switch-enabled:00004a43"
+        "urn:gb-iish:property:light-on-off:0000006e",
+        "urn:gb-iish:property:brightness:0000006f",
+        "urn:gb-iish:property:trans-time:00000070",
+        "urn:gb-iish:property:light-on-gradient-time:00004a3a",
+        "urn:gb-iish:property:light-off-gradient-time:00004a3b",
+        "urn:gb-iish:property:default-power-on-status:00004a42",
+        "urn:gb-iish:property:wall-switch-enabled:00004a43"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:toggle:00000068"
+        "urn:gb-iish:action:toggle:00000068"
       ],
       "optional-actions": [
-        "urn:gb-t-46456:action:dev-identify:00004a39"
+        "urn:gb-iish:action:dev-identify:00004a39"
       ],
       "required-events": [],
       "optional-events": []
@@ -1456,19 +1456,19 @@
         "zh-TW": "色溫燈具"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:light-on-off:0000006e",
-        "urn:gb-t-46456:property:brightness:0000006f",
-        "urn:gb-t-46456:property:trans-time:00000070",
-        "urn:gb-t-46456:property:color-temperature:00003a3e",
-        "urn:gb-t-46456:property:light-on-gradient-time:00004a3a",
-        "urn:gb-t-46456:property:light-off-gradient-time:00004a3b",
-        "urn:gb-t-46456:property:default-power-on-status:00004a42",
-        "urn:gb-t-46456:property:wall-switch-enabled:00004a43"
+        "urn:gb-iish:property:light-on-off:0000006e",
+        "urn:gb-iish:property:brightness:0000006f",
+        "urn:gb-iish:property:trans-time:00000070",
+        "urn:gb-iish:property:color-temperature:00003a3e",
+        "urn:gb-iish:property:light-on-gradient-time:00004a3a",
+        "urn:gb-iish:property:light-off-gradient-time:00004a3b",
+        "urn:gb-iish:property:default-power-on-status:00004a42",
+        "urn:gb-iish:property:wall-switch-enabled:00004a43"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:toggle:00000068",
-        "urn:gb-t-46456:action:dev-identify:00004a39"
+        "urn:gb-iish:action:toggle:00000068",
+        "urn:gb-iish:action:dev-identify:00004a39"
       ],
       "optional-actions": [],
       "required-events": [],
@@ -1483,24 +1483,24 @@
         "zh-TW": "彩光燈具 擴充套件色燈"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:light-on-off:0000006e",
-        "urn:gb-t-46456:property:brightness:0000006f",
-        "urn:gb-t-46456:property:trans-time:00000070",
-        "urn:gb-t-46456:property:color-temperature:00003a3e",
-        "urn:gb-t-46456:property:color-mode:00004a39",
-        "urn:gb-t-46456:property:light-on-gradient-time:00004a3a",
-        "urn:gb-t-46456:property:light-off-gradient-time:00004a3b",
-        "urn:gb-t-46456:property:color-xy:00004a3c",
-        "urn:gb-t-46456:property:color-rgb:00004a3e",
-        "urn:gb-t-46456:property:hue:00004a3f",
-        "urn:gb-t-46456:property:saturation:00004a40",
-        "urn:gb-t-46456:property:default-power-on-status:00004a42",
-        "urn:gb-t-46456:property:wall-switch-enabled:00004a43"
+        "urn:gb-iish:property:light-on-off:0000006e",
+        "urn:gb-iish:property:brightness:0000006f",
+        "urn:gb-iish:property:trans-time:00000070",
+        "urn:gb-iish:property:color-temperature:00003a3e",
+        "urn:gb-iish:property:color-mode:00004a39",
+        "urn:gb-iish:property:light-on-gradient-time:00004a3a",
+        "urn:gb-iish:property:light-off-gradient-time:00004a3b",
+        "urn:gb-iish:property:color-xy:00004a3c",
+        "urn:gb-iish:property:color-rgb:00004a3e",
+        "urn:gb-iish:property:hue:00004a3f",
+        "urn:gb-iish:property:saturation:00004a40",
+        "urn:gb-iish:property:default-power-on-status:00004a42",
+        "urn:gb-iish:property:wall-switch-enabled:00004a43"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:toggle:00000068",
-        "urn:gb-t-46456:action:dev-identify:00004a39"
+        "urn:gb-iish:action:toggle:00000068",
+        "urn:gb-iish:action:dev-identify:00004a39"
       ],
       "optional-actions": [],
       "required-events": [],
@@ -1515,9 +1515,9 @@
         "zh-TW": "軌道照明系統"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:load-power:00004b01",
-        "urn:gb-t-46456:property:load-current:00004b02",
-        "urn:gb-t-46456:property:load-num:00004b03"
+        "urn:gb-iish:property:load-power:00004b01",
+        "urn:gb-iish:property:load-current:00004b02",
+        "urn:gb-iish:property:load-num:00004b03"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1534,8 +1534,8 @@
         "zh-TW": "調光控制器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:load-power:00004b01",
-        "urn:gb-t-46456:property:load-current:00004b02"
+        "urn:gb-iish:property:load-power:00004b01",
+        "urn:gb-iish:property:load-current:00004b02"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1552,7 +1552,7 @@
         "zh-TW": "聲光同步器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:sound-sync-status:00004bc9"
+        "urn:gb-iish:property:sound-sync-status:00004bc9"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1569,7 +1569,7 @@
         "zh-TW": "故障與提醒"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:err-list:00004a46"
+        "urn:gb-iish:property:err-list:00004a46"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1586,7 +1586,7 @@
         "zh-TW": "光影同步器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:image-sync-status:00004bca"
+        "urn:gb-iish:property:image-sync-status:00004bca"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1603,8 +1603,8 @@
         "zh-TW": "聲光影同步器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:sound-sync-status:00004bc9",
-        "urn:gb-t-46456:property:image-sync-status:00004bca"
+        "urn:gb-iish:property:sound-sync-status:00004bc9",
+        "urn:gb-iish:property:image-sync-status:00004bca"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1621,17 +1621,17 @@
         "zh-TW": "寵物飲水機"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:out-water-mode:00003b61",
-        "urn:gb-t-46456:property:out-water-switch:00003b62",
-        "urn:gb-t-46456:property:water-lack-status:00003b63",
-        "urn:gb-t-46456:property:out-water-interval:00003b64"
+        "urn:gb-iish:property:out-water-mode:00003b61",
+        "urn:gb-iish:property:out-water-switch:00003b62",
+        "urn:gb-iish:property:water-lack-status:00003b63",
+        "urn:gb-iish:property:out-water-interval:00003b64"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:water-lack-alarm:00001e79",
-        "urn:gb-t-46456:event:pump-dry-alarm:00003b61"
+        "urn:gb-iish:event:water-lack-alarm:00001e79",
+        "urn:gb-iish:event:pump-dry-alarm:00003b61"
       ],
       "optional-events": []
     },
@@ -1644,21 +1644,21 @@
         "zh-TW": "寵物餵食機"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:work-status:00003bc5",
-        "urn:gb-t-46456:property:bucket-remaining:00003bc6",
-        "urn:gb-t-46456:property:food-portion:00003bc7",
-        "urn:gb-t-46456:property:consumed-weight:00003bc8"
+        "urn:gb-iish:property:work-status:00003bc5",
+        "urn:gb-iish:property:bucket-remaining:00003bc6",
+        "urn:gb-iish:property:food-portion:00003bc7",
+        "urn:gb-iish:property:consumed-weight:00003bc8"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:manual-food-supply:00003bc5",
-        "urn:gb-t-46456:action:stop-food-supply:00003bc6"
+        "urn:gb-iish:action:manual-food-supply:00003bc5",
+        "urn:gb-iish:action:stop-food-supply:00003bc6"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:food-lack-alarm:00003bc5",
-        "urn:gb-t-46456:event:food-blocked-alarm:00003bc6",
-        "urn:gb-t-46456:event:food-supply-finished:00003bc7"
+        "urn:gb-iish:event:food-lack-alarm:00003bc5",
+        "urn:gb-iish:event:food-blocked-alarm:00003bc6",
+        "urn:gb-iish:event:food-supply-finished:00003bc7"
       ],
       "optional-events": []
     },
@@ -1671,8 +1671,8 @@
         "zh-TW": "乾燥劑"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:desiccant-status:00003bc9",
-        "urn:gb-t-46456:property:desiccant-life-remained:00003bca"
+        "urn:gb-iish:property:desiccant-status:00003bc9",
+        "urn:gb-iish:property:desiccant-life-remained:00003bca"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1689,34 +1689,34 @@
         "zh-TW": "貓砂盆"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:work-status:00003c29",
-        "urn:gb-t-46456:property:litter-remained:00003c2a",
-        "urn:gb-t-46456:property:auto-clean-status:00003c2b",
-        "urn:gb-t-46456:property:waste-bin-status:00003c2c",
-        "urn:gb-t-46456:property:deodorization-module-status:00003c2d",
-        "urn:gb-t-46456:property:pet-weight:00003c2e",
-        "urn:gb-t-46456:property:radar-trigger-distance:00003c2f",
-        "urn:gb-t-46456:property:delay-clean-time:00003c30",
-        "urn:gb-t-46456:property:auto-deodorize-status:00003c31",
-        "urn:gb-t-46456:property:delay-deodorize-time:00003c32",
-        "urn:gb-t-46456:property:litter-action:00003c33",
-        "urn:gb-t-46456:property:safety-braking-reason:00003c34",
-        "urn:gb-t-46456:property:excretion-duration:00003c35"
+        "urn:gb-iish:property:work-status:00003c29",
+        "urn:gb-iish:property:litter-remained:00003c2a",
+        "urn:gb-iish:property:auto-clean-status:00003c2b",
+        "urn:gb-iish:property:waste-bin-status:00003c2c",
+        "urn:gb-iish:property:deodorization-module-status:00003c2d",
+        "urn:gb-iish:property:pet-weight:00003c2e",
+        "urn:gb-iish:property:radar-trigger-distance:00003c2f",
+        "urn:gb-iish:property:delay-clean-time:00003c30",
+        "urn:gb-iish:property:auto-deodorize-status:00003c31",
+        "urn:gb-iish:property:delay-deodorize-time:00003c32",
+        "urn:gb-iish:property:litter-action:00003c33",
+        "urn:gb-iish:property:safety-braking-reason:00003c34",
+        "urn:gb-iish:property:excretion-duration:00003c35"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:filter-replace-reset:00001e15",
-        "urn:gb-t-46456:action:immediate-clean:00003c29",
-        "urn:gb-t-46456:action:flat-litter:00003c2a",
-        "urn:gb-t-46456:action:empty-litter:00003c2b"
+        "urn:gb-iish:action:filter-replace-reset:00001e15",
+        "urn:gb-iish:action:immediate-clean:00003c29",
+        "urn:gb-iish:action:flat-litter:00003c2a",
+        "urn:gb-iish:action:empty-litter:00003c2b"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:clean-finished:00003c29",
-        "urn:gb-t-46456:event:waste-bin-full-alarm:00003c2a",
-        "urn:gb-t-46456:event:pet-entered:00003c2b",
-        "urn:gb-t-46456:event:safety-braking:00003c2c",
-        "urn:gb-t-46456:event:pet-excretion-record:00003c2d"
+        "urn:gb-iish:event:clean-finished:00003c29",
+        "urn:gb-iish:event:waste-bin-full-alarm:00003c2a",
+        "urn:gb-iish:event:pet-entered:00003c2b",
+        "urn:gb-iish:event:safety-braking:00003c2c",
+        "urn:gb-iish:event:pet-excretion-record:00003c2d"
       ],
       "optional-events": []
     },
@@ -1729,8 +1729,8 @@
         "zh-TW": "寵物小車"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:move-control:00003c8d",
-        "urn:gb-t-46456:property:speed-level:00003c8e"
+        "urn:gb-iish:property:move-control:00003c8d",
+        "urn:gb-iish:property:speed-level:00003c8e"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1747,7 +1747,7 @@
         "zh-TW": "水體"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:water-temperature:00002070"
+        "urn:gb-iish:property:water-temperature:00002070"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1764,8 +1764,8 @@
         "zh-TW": "水泵"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:pump-switch:00003cf2",
-        "urn:gb-t-46456:property:pump-status:00003cf3"
+        "urn:gb-iish:property:pump-switch:00003cf2",
+        "urn:gb-iish:property:pump-status:00003cf3"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1782,22 +1782,22 @@
         "zh-TW": "餵食"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:light-mode:00003cf1",
-        "urn:gb-t-46456:property:feed-source:00003cf5",
-        "urn:gb-t-46456:property:feed-portions:00003cf6",
-        "urn:gb-t-46456:property:feeder-status:00003cf7",
-        "urn:gb-t-46456:property:feed-success-portions:00003cf8",
-        "urn:gb-t-46456:property:total-feed-portions:00003cf9",
-        "urn:gb-t-46456:property:feed-timestamp:00003cfa",
-        "urn:gb-t-46456:property:feed-error-code:00003cfb"
+        "urn:gb-iish:property:light-mode:00003cf1",
+        "urn:gb-iish:property:feed-source:00003cf5",
+        "urn:gb-iish:property:feed-portions:00003cf6",
+        "urn:gb-iish:property:feeder-status:00003cf7",
+        "urn:gb-iish:property:feed-success-portions:00003cf8",
+        "urn:gb-iish:property:total-feed-portions:00003cf9",
+        "urn:gb-iish:property:feed-timestamp:00003cfa",
+        "urn:gb-iish:property:feed-error-code:00003cfb"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:feed-now:00003cf2"
+        "urn:gb-iish:action:feed-now:00003cf2"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:feed-record:00003cf1"
+        "urn:gb-iish:event:feed-record:00003cf1"
       ],
       "optional-events": []
     },
@@ -1810,7 +1810,7 @@
         "zh-TW": "故障與提醒"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:err-list:00004274"
+        "urn:gb-iish:property:err-list:00004274"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1827,7 +1827,7 @@
         "zh-TW": "故障與提醒"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:err-list:0000439c"
+        "urn:gb-iish:property:err-list:0000439c"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1844,20 +1844,20 @@
         "zh-TW": "智慧床"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:operation-mode:00004269",
-        "urn:gb-t-46456:property:back-motor-control:0000426a",
-        "urn:gb-t-46456:property:back-angle:0000426b",
-        "urn:gb-t-46456:property:leg-motor-control:0000426c",
-        "urn:gb-t-46456:property:leg-angle:0000426d",
-        "urn:gb-t-46456:property:waist-height:0000426e",
-        "urn:gb-t-46456:property:massage-strength:0000426f",
-        "urn:gb-t-46456:property:memory-position-id:00004273"
+        "urn:gb-iish:property:operation-mode:00004269",
+        "urn:gb-iish:property:back-motor-control:0000426a",
+        "urn:gb-iish:property:back-angle:0000426b",
+        "urn:gb-iish:property:leg-motor-control:0000426c",
+        "urn:gb-iish:property:leg-angle:0000426d",
+        "urn:gb-iish:property:waist-height:0000426e",
+        "urn:gb-iish:property:massage-strength:0000426f",
+        "urn:gb-iish:property:memory-position-id:00004273"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:stop:00000067",
-        "urn:gb-t-46456:action:set-memory-position:00004269",
-        "urn:gb-t-46456:action:recall-memory-position:0000426a"
+        "urn:gb-iish:action:stop:00000067",
+        "urn:gb-iish:action:set-memory-position:00004269",
+        "urn:gb-iish:action:recall-memory-position:0000426a"
       ],
       "optional-actions": [],
       "required-events": [],
@@ -1872,8 +1872,8 @@
         "zh-TW": "鬧鐘"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:alarm-on-off:00004271",
-        "urn:gb-t-46456:property:alarm-time:00004272"
+        "urn:gb-iish:property:alarm-on-off:00004271",
+        "urn:gb-iish:property:alarm-time:00004272"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1890,21 +1890,21 @@
         "zh-TW": "智慧沙發"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:back-motor-control:0000426a",
-        "urn:gb-t-46456:property:massage-strength:0000426f",
-        "urn:gb-t-46456:property:operation-mode:00004395",
-        "urn:gb-t-46456:property:back-angle:00004396",
-        "urn:gb-t-46456:property:massage-part:00004397",
-        "urn:gb-t-46456:property:heating-level:00004398",
-        "urn:gb-t-46456:property:wind-level:00004399",
-        "urn:gb-t-46456:property:wind-mode:0000439a",
-        "urn:gb-t-46456:property:air-bag-ctrl:0000439b",
-        "urn:gb-t-46456:property:auto-lumbar-status:0000439d"
+        "urn:gb-iish:property:back-motor-control:0000426a",
+        "urn:gb-iish:property:massage-strength:0000426f",
+        "urn:gb-iish:property:operation-mode:00004395",
+        "urn:gb-iish:property:back-angle:00004396",
+        "urn:gb-iish:property:massage-part:00004397",
+        "urn:gb-iish:property:heating-level:00004398",
+        "urn:gb-iish:property:wind-level:00004399",
+        "urn:gb-iish:property:wind-mode:0000439a",
+        "urn:gb-iish:property:air-bag-ctrl:0000439b",
+        "urn:gb-iish:property:auto-lumbar-status:0000439d"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:return-home-position:00004395",
-        "urn:gb-t-46456:action:one-touch-deflate:00004396"
+        "urn:gb-iish:action:return-home-position:00004395",
+        "urn:gb-iish:action:one-touch-deflate:00004396"
       ],
       "optional-actions": [],
       "required-events": [],
@@ -1919,9 +1919,9 @@
         "zh-TW": "冷藏室"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:refrigerator-target-temperature:00001389",
-        "urn:gb-t-46456:property:refrigerator-current-temperature:0000138c",
-        "urn:gb-t-46456:property:quick-refrigerating-mode:0000138f"
+        "urn:gb-iish:property:refrigerator-target-temperature:00001389",
+        "urn:gb-iish:property:refrigerator-current-temperature:0000138c",
+        "urn:gb-iish:property:quick-refrigerating-mode:0000138f"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1938,9 +1938,9 @@
         "zh-TW": "冷凍室"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:freezer-target-temperature:0000138a",
-        "urn:gb-t-46456:property:freezer-current-temperature:0000138d",
-        "urn:gb-t-46456:property:quick-freezing-mode:00001390"
+        "urn:gb-iish:property:freezer-target-temperature:0000138a",
+        "urn:gb-iish:property:freezer-current-temperature:0000138d",
+        "urn:gb-iish:property:quick-freezing-mode:00001390"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1957,8 +1957,8 @@
         "zh-TW": "變溫室"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:flex-zone-target-temperature:0000138b",
-        "urn:gb-t-46456:property:flex-zone-current-temperature:0000138e"
+        "urn:gb-iish:property:flex-zone-target-temperature:0000138b",
+        "urn:gb-iish:property:flex-zone-current-temperature:0000138e"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -1975,14 +1975,14 @@
         "zh-TW": "故障與提醒"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:chamber-type:00001391",
-        "urn:gb-t-46456:property:err-list:00001392"
+        "urn:gb-iish:property:chamber-type:00001391",
+        "urn:gb-iish:property:err-list:00001392"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:door-open-overtime:00001389"
+        "urn:gb-iish:event:door-open-overtime:00001389"
       ],
       "optional-events": []
     },
@@ -1995,8 +1995,8 @@
         "zh-TW": "儲酒間室"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:target-temperature:000013ed",
-        "urn:gb-t-46456:property:current-temperature:000013ee"
+        "urn:gb-iish:property:target-temperature:000013ed",
+        "urn:gb-iish:property:current-temperature:000013ee"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2013,26 +2013,26 @@
         "zh-TW": "洗衣機"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:laundry-cycle:0000170d",
-        "urn:gb-t-46456:property:work-status:0000170e",
-        "urn:gb-t-46456:property:remaining-time:0000170f",
-        "urn:gb-t-46456:property:wash-temperature:00001710",
-        "urn:gb-t-46456:property:rinse-times:00001711",
-        "urn:gb-t-46456:property:spin-speed:00001712",
-        "urn:gb-t-46456:property:door-status:00001713",
-        "urn:gb-t-46456:property:door-lock-status:00001714"
+        "urn:gb-iish:property:laundry-cycle:0000170d",
+        "urn:gb-iish:property:work-status:0000170e",
+        "urn:gb-iish:property:remaining-time:0000170f",
+        "urn:gb-iish:property:wash-temperature:00001710",
+        "urn:gb-iish:property:rinse-times:00001711",
+        "urn:gb-iish:property:spin-speed:00001712",
+        "urn:gb-iish:property:door-status:00001713",
+        "urn:gb-iish:property:door-lock-status:00001714"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:start:00000065",
-        "urn:gb-t-46456:action:pause:00000066",
-        "urn:gb-t-46456:action:stop:00000067"
+        "urn:gb-iish:action:start:00000065",
+        "urn:gb-iish:action:pause:00000066",
+        "urn:gb-iish:action:stop:00000067"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:wash-finished:0000170d",
-        "urn:gb-t-46456:event:detergent-exhausted-alarm:0000170e",
-        "urn:gb-t-46456:event:softener-exhausted-alarm:0000170f"
+        "urn:gb-iish:event:wash-finished:0000170d",
+        "urn:gb-iish:event:detergent-exhausted-alarm:0000170e",
+        "urn:gb-iish:event:softener-exhausted-alarm:0000170f"
       ],
       "optional-events": []
     },
@@ -2045,23 +2045,23 @@
         "zh-TW": "乾衣機"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:door-status:00001713",
-        "urn:gb-t-46456:property:door-lock-status:00001714",
-        "urn:gb-t-46456:property:dry-cycle:00001771",
-        "urn:gb-t-46456:property:work-status:00001772",
-        "urn:gb-t-46456:property:remaining-time:00001773",
-        "urn:gb-t-46456:property:dry-level:00001774",
-        "urn:gb-t-46456:property:dry-time:00001775"
+        "urn:gb-iish:property:door-status:00001713",
+        "urn:gb-iish:property:door-lock-status:00001714",
+        "urn:gb-iish:property:dry-cycle:00001771",
+        "urn:gb-iish:property:work-status:00001772",
+        "urn:gb-iish:property:remaining-time:00001773",
+        "urn:gb-iish:property:dry-level:00001774",
+        "urn:gb-iish:property:dry-time:00001775"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:start:00000065",
-        "urn:gb-t-46456:action:pause:00000066",
-        "urn:gb-t-46456:action:stop:00000067"
+        "urn:gb-iish:action:start:00000065",
+        "urn:gb-iish:action:pause:00000066",
+        "urn:gb-iish:action:stop:00000067"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:dry-finished:00001771"
+        "urn:gb-iish:event:dry-finished:00001771"
       ],
       "optional-events": []
     },
@@ -2074,21 +2074,21 @@
         "zh-TW": "洗碗機"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:door-lock-status:00001714",
-        "urn:gb-t-46456:property:wash-prog:000017d5",
-        "urn:gb-t-46456:property:work-status:000017d6",
-        "urn:gb-t-46456:property:remaining-time:000017d7",
-        "urn:gb-t-46456:property:storage-time:000017db"
+        "urn:gb-iish:property:door-lock-status:00001714",
+        "urn:gb-iish:property:wash-prog:000017d5",
+        "urn:gb-iish:property:work-status:000017d6",
+        "urn:gb-iish:property:remaining-time:000017d7",
+        "urn:gb-iish:property:storage-time:000017db"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:start:00000065",
-        "urn:gb-t-46456:action:pause:00000066",
-        "urn:gb-t-46456:action:stop:00000067"
+        "urn:gb-iish:action:start:00000065",
+        "urn:gb-iish:action:pause:00000066",
+        "urn:gb-iish:action:stop:00000067"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:wash-finished:0000170d"
+        "urn:gb-iish:event:wash-finished:0000170d"
       ],
       "optional-events": []
     },
@@ -2101,9 +2101,9 @@
         "zh-TW": "耗材管理"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:salt-lack-flag:000017d8",
-        "urn:gb-t-46456:property:brightener-lack-flag:000017d9",
-        "urn:gb-t-46456:property:detergent-lack-flag:000017da"
+        "urn:gb-iish:property:salt-lack-flag:000017d8",
+        "urn:gb-iish:property:brightener-lack-flag:000017d9",
+        "urn:gb-iish:property:detergent-lack-flag:000017da"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2120,20 +2120,20 @@
         "zh-TW": "掃地機"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:work-status:00001839",
-        "urn:gb-t-46456:property:task:0000183a",
-        "urn:gb-t-46456:property:work-mode:0000183b",
-        "urn:gb-t-46456:property:power-level:0000183c",
-        "urn:gb-t-46456:property:clean-area:0000183d"
+        "urn:gb-iish:property:work-status:00001839",
+        "urn:gb-iish:property:task:0000183a",
+        "urn:gb-iish:property:work-mode:0000183b",
+        "urn:gb-iish:property:power-level:0000183c",
+        "urn:gb-iish:property:clean-area:0000183d"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:work-command:00001839"
+        "urn:gb-iish:action:work-command:00001839"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:clean-finished:00001839",
-        "urn:gb-t-46456:event:clear-water-tank-uninstalled:0000183a"
+        "urn:gb-iish:event:clean-finished:00001839",
+        "urn:gb-iish:event:clear-water-tank-uninstalled:0000183a"
       ],
       "optional-events": []
     },
@@ -2146,8 +2146,8 @@
         "zh-TW": "吸塵器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:work-status:0000189d",
-        "urn:gb-t-46456:property:base-station-status:0000189e"
+        "urn:gb-iish:property:work-status:0000189d",
+        "urn:gb-iish:property:base-station-status:0000189e"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2164,28 +2164,28 @@
         "zh-TW": "智慧馬桶"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:work-mode:00001901",
-        "urn:gb-t-46456:property:work-status:00001902",
-        "urn:gb-t-46456:property:water-temp-level:00001903",
-        "urn:gb-t-46456:property:seat-temp-level:00001904",
-        "urn:gb-t-46456:property:water-pressure-level:00001905",
-        "urn:gb-t-46456:property:nozzle-position:00001906",
-        "urn:gb-t-46456:property:deodorization:00001907",
-        "urn:gb-t-46456:property:moving-wash-status:00001908",
-        "urn:gb-t-46456:property:seated-status:00001909",
-        "urn:gb-t-46456:property:night-light-on-off:0000190a",
-        "urn:gb-t-46456:property:foot-sensing-status:0000190b",
-        "urn:gb-t-46456:property:lid-off-flush-status:0000190c",
-        "urn:gb-t-46456:property:dry-level:0000190d"
+        "urn:gb-iish:property:work-mode:00001901",
+        "urn:gb-iish:property:work-status:00001902",
+        "urn:gb-iish:property:water-temp-level:00001903",
+        "urn:gb-iish:property:seat-temp-level:00001904",
+        "urn:gb-iish:property:water-pressure-level:00001905",
+        "urn:gb-iish:property:nozzle-position:00001906",
+        "urn:gb-iish:property:deodorization:00001907",
+        "urn:gb-iish:property:moving-wash-status:00001908",
+        "urn:gb-iish:property:seated-status:00001909",
+        "urn:gb-iish:property:night-light-on-off:0000190a",
+        "urn:gb-iish:property:foot-sensing-status:0000190b",
+        "urn:gb-iish:property:lid-off-flush-status:0000190c",
+        "urn:gb-iish:property:dry-level:0000190d"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:seat-overheat-alarm:00001901",
-        "urn:gb-t-46456:event:out-water-overheat-alarm:00001902",
-        "urn:gb-t-46456:event:in-water-overheat-alarm:00001903",
-        "urn:gb-t-46456:event:overheating-alarm:00001904"
+        "urn:gb-iish:event:seat-overheat-alarm:00001901",
+        "urn:gb-iish:event:out-water-overheat-alarm:00001902",
+        "urn:gb-iish:event:in-water-overheat-alarm:00001903",
+        "urn:gb-iish:event:overheating-alarm:00001904"
       ],
       "optional-events": []
     },
@@ -2198,14 +2198,14 @@
         "zh-TW": "故障與提醒"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:chamber-type:000013ef",
-        "urn:gb-t-46456:property:err-list:000013f0"
+        "urn:gb-iish:property:chamber-type:000013ef",
+        "urn:gb-iish:property:err-list:000013f0"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:door-open-overtime:000013ed"
+        "urn:gb-iish:event:door-open-overtime:000013ed"
       ],
       "optional-events": []
     },
@@ -2218,7 +2218,7 @@
         "zh-TW": "故障與提醒"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:err-list:00001778"
+        "urn:gb-iish:property:err-list:00001778"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2235,8 +2235,8 @@
         "zh-TW": "感應感測器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:sensor-enabled:00004a9d",
-        "urn:gb-t-46456:property:delay-off-time:00004a9e"
+        "urn:gb-iish:property:sensor-enabled:00004a9d",
+        "urn:gb-iish:property:delay-off-time:00004a9e"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2253,7 +2253,7 @@
         "zh-TW": "遠端控制授權"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:remote-control:00000066"
+        "urn:gb-iish:property:remote-control:00000066"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2270,7 +2270,7 @@
         "zh-TW": "門"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:entry-lock-status:000059d9"
+        "urn:gb-iish:property:entry-lock-status:000059d9"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2287,17 +2287,17 @@
         "zh-TW": "門鎖"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:open-way:000059da",
-        "urn:gb-t-46456:property:alarm-type:000059db",
-        "urn:gb-t-46456:property:cert-id:000059dc"
+        "urn:gb-iish:property:open-way:000059da",
+        "urn:gb-iish:property:alarm-type:000059db",
+        "urn:gb-iish:property:cert-id:000059dc"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:doorbell-ring:000059d9",
-        "urn:gb-t-46456:event:unlock-notice:000059da",
-        "urn:gb-t-46456:event:door-lock-alarm:000059db"
+        "urn:gb-iish:event:doorbell-ring:000059d9",
+        "urn:gb-iish:event:unlock-notice:000059da",
+        "urn:gb-iish:event:door-lock-alarm:000059db"
       ],
       "optional-events": []
     },
@@ -2310,7 +2310,7 @@
         "zh-TW": "門"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:entry-door-status:00005e89"
+        "urn:gb-iish:property:entry-door-status:00005e89"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2327,14 +2327,14 @@
         "zh-TW": "煙霧感測器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:smoke-alarm-status:000061a9"
+        "urn:gb-iish:property:smoke-alarm-status:000061a9"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:smoke-alarm:000061a9",
-        "urn:gb-t-46456:event:smoke-alarm-clear:000061aa"
+        "urn:gb-iish:event:smoke-alarm:000061a9",
+        "urn:gb-iish:event:smoke-alarm-clear:000061aa"
       ],
       "optional-events": []
     },
@@ -2347,14 +2347,14 @@
         "zh-TW": "水浸感測器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:immersion-alarm-status:0000620d"
+        "urn:gb-iish:property:immersion-alarm-status:0000620d"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:immersion-alarm:0000620d",
-        "urn:gb-t-46456:event:immersion-alarm-clear:0000620e"
+        "urn:gb-iish:event:immersion-alarm:0000620d",
+        "urn:gb-iish:event:immersion-alarm-clear:0000620e"
       ],
       "optional-events": []
     },
@@ -2367,17 +2367,17 @@
         "zh-TW": "燃氣感測器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:gas-alarm-status:00006271",
-        "urn:gb-t-46456:property:device-life-remained:00006272"
+        "urn:gb-iish:property:gas-alarm-status:00006271",
+        "urn:gb-iish:property:device-life-remained:00006272"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:cancel-alarm-sound:00006271"
+        "urn:gb-iish:action:cancel-alarm-sound:00006271"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:gas-leakage-alarm:00006271",
-        "urn:gb-t-46456:event:gas-leakage-alarm-clear:00006272"
+        "urn:gb-iish:event:gas-leakage-alarm:00006271",
+        "urn:gb-iish:event:gas-leakage-alarm-clear:00006272"
       ],
       "optional-events": []
     },
@@ -2390,15 +2390,15 @@
         "zh-TW": "人體存在感測器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:presence-status:000062d5",
-        "urn:gb-t-46456:property:unoccupied-duration:000062d6",
-        "urn:gb-t-46456:property:detect-distance:000062d7"
+        "urn:gb-iish:property:presence-status:000062d5",
+        "urn:gb-iish:property:unoccupied-duration:000062d6",
+        "urn:gb-iish:property:detect-distance:000062d7"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:presence-changed:000062d5"
+        "urn:gb-iish:event:presence-changed:000062d5"
       ],
       "optional-events": []
     },
@@ -2415,7 +2415,7 @@
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:sos-alarm:00006339"
+        "urn:gb-iish:event:sos-alarm:00006339"
       ],
       "optional-events": []
     },
@@ -2428,13 +2428,13 @@
         "zh-TW": "門窗磁開關"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:magnetic-contact-status:0000639d"
+        "urn:gb-iish:property:magnetic-contact-status:0000639d"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:magnetic-contact-alarm:0000639d"
+        "urn:gb-iish:event:magnetic-contact-alarm:0000639d"
       ],
       "optional-events": []
     },
@@ -2447,13 +2447,13 @@
         "zh-TW": "被動紅外入侵探測器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:pir-alarm-status:00006401"
+        "urn:gb-iish:property:pir-alarm-status:00006401"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:pir-move-alarm:00006401"
+        "urn:gb-iish:event:pir-move-alarm:00006401"
       ],
       "optional-events": []
     },
@@ -2466,7 +2466,7 @@
         "zh-TW": "攝像機"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:standby-status:000068b3"
+        "urn:gb-iish:property:standby-status:000068b3"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2483,8 +2483,8 @@
         "zh-TW": "儲存卡"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:storage-card-status:000068b1",
-        "urn:gb-t-46456:property:capacity:000068b2"
+        "urn:gb-iish:property:storage-card-status:000068b1",
+        "urn:gb-iish:property:capacity:000068b2"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2505,10 +2505,10 @@
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:human-detection-alarm:000068b1",
-        "urn:gb-t-46456:event:motion-detection-alarm:000068b2",
-        "urn:gb-t-46456:event:abnormal-sound-detection-alarm:000068b3",
-        "urn:gb-t-46456:event:pet-detection-alarm:000068b4"
+        "urn:gb-iish:event:human-detection-alarm:000068b1",
+        "urn:gb-iish:event:motion-detection-alarm:000068b2",
+        "urn:gb-iish:event:abnormal-sound-detection-alarm:000068b3",
+        "urn:gb-iish:event:pet-detection-alarm:000068b4"
       ],
       "optional-events": []
     },
@@ -2522,16 +2522,16 @@
       },
       "required-properties": [],
       "optional-properties": [
-        "urn:gb-t-46456:property:light-on-off:0000006e",
-        "urn:gb-t-46456:property:brightness:0000006f",
-        "urn:gb-t-46456:property:night-light-on-off:0000190a",
-        "urn:gb-t-46456:property:color-temperature:00003a3e",
-        "urn:gb-t-46456:property:light-mode:00003cf1",
-        "urn:gb-t-46456:property:ambient-light-on-off:00004270"
+        "urn:gb-iish:property:light-on-off:0000006e",
+        "urn:gb-iish:property:brightness:0000006f",
+        "urn:gb-iish:property:night-light-on-off:0000190a",
+        "urn:gb-iish:property:color-temperature:00003a3e",
+        "urn:gb-iish:property:light-mode:00003cf1",
+        "urn:gb-iish:property:ambient-light-on-off:00004270"
       ],
       "required-actions": [],
       "optional-actions": [
-        "urn:gb-t-46456:action:light-mode-switch:00003cf1"
+        "urn:gb-iish:action:light-mode-switch:00003cf1"
       ],
       "required-events": [],
       "optional-events": []
@@ -2545,7 +2545,7 @@
         "zh-TW": "產品顯示單位"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:temperature-unit:0000714a"
+        "urn:gb-iish:property:temperature-unit:0000714a"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2562,10 +2562,10 @@
         "zh-TW": "空氣質量"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:indoor-pm2p5-value:00001e17",
-        "urn:gb-t-46456:property:co2-value:00001e18",
-        "urn:gb-t-46456:property:ch2o-value:00001f44",
-        "urn:gb-t-46456:property:indoor-pm10-value:00001f45"
+        "urn:gb-iish:property:indoor-pm2p5-value:00001e17",
+        "urn:gb-iish:property:co2-value:00001e18",
+        "urn:gb-iish:property:ch2o-value:00001f44",
+        "urn:gb-iish:property:indoor-pm10-value:00001f45"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2582,14 +2582,14 @@
         "zh-TW": "照度感測器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:illuminance-value:000076c1",
-        "urn:gb-t-46456:property:illuminance-threshold:000076c2"
+        "urn:gb-iish:property:illuminance-value:000076c1",
+        "urn:gb-iish:property:illuminance-threshold:000076c2"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:illuminance-alarm:000076c1"
+        "urn:gb-iish:event:illuminance-alarm:000076c1"
       ],
       "optional-events": []
     },
@@ -2602,11 +2602,11 @@
         "zh-TW": "虛擬遙控"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:keyboard-operation:00007b0e"
+        "urn:gb-iish:property:keyboard-operation:00007b0e"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:keyboard-control:00007b0d"
+        "urn:gb-iish:action:keyboard-control:00007b0d"
       ],
       "optional-actions": [],
       "required-events": [],
@@ -2621,12 +2621,12 @@
         "zh-TW": "顯示"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:screen-on-off:0000006d"
+        "urn:gb-iish:property:screen-on-off:0000006d"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:auto-focus:00007b0e",
-        "urn:gb-t-46456:action:keystone-correction:00007b0f"
+        "urn:gb-iish:action:auto-focus:00007b0e",
+        "urn:gb-iish:action:keystone-correction:00007b0f"
       ],
       "optional-actions": [],
       "required-events": [],
@@ -2641,13 +2641,13 @@
         "zh-TW": "播放控制"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:play-status:00007b0d"
+        "urn:gb-iish:property:play-status:00007b0d"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [
-        "urn:gb-t-46456:action:previous:00007c39",
-        "urn:gb-t-46456:action:next:00007c3a"
+        "urn:gb-iish:action:previous:00007c39",
+        "urn:gb-iish:action:next:00007c3a"
       ],
       "required-events": [],
       "optional-events": []
@@ -2661,12 +2661,12 @@
         "zh-TW": "電視控制"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:screen-on-off:0000006d",
-        "urn:gb-t-46456:property:keyboard-operation:00007b0e"
+        "urn:gb-iish:property:screen-on-off:0000006d",
+        "urn:gb-iish:property:keyboard-operation:00007b0e"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:keyboard-control:00007b0d"
+        "urn:gb-iish:action:keyboard-control:00007b0d"
       ],
       "optional-actions": [],
       "required-events": [],
@@ -2681,13 +2681,13 @@
         "zh-TW": "智慧屏控制"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:screen-on-off:0000006d",
-        "urn:gb-t-46456:property:keyboard-operation:00007b0e",
-        "urn:gb-t-46456:property:hdmi-output-status:00007bd6"
+        "urn:gb-iish:property:screen-on-off:0000006d",
+        "urn:gb-iish:property:keyboard-operation:00007b0e",
+        "urn:gb-iish:property:hdmi-output-status:00007bd6"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:keyboard-control:00007b0d"
+        "urn:gb-iish:action:keyboard-control:00007b0d"
       ],
       "optional-actions": [],
       "required-events": [],
@@ -2702,7 +2702,7 @@
         "zh-TW": "麥克風"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:microphone-status:00007c39"
+        "urn:gb-iish:property:microphone-status:00007c39"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2719,12 +2719,12 @@
         "zh-TW": "按摩器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:water-temperature:00002070",
-        "urn:gb-t-46456:property:target-water-temperature:00003779",
-        "urn:gb-t-46456:property:massage-status:0000377b",
-        "urn:gb-t-46456:property:massage-strength:0000377c",
-        "urn:gb-t-46456:property:target-time:0000377d",
-        "urn:gb-t-46456:property:remaining-time:0000377e"
+        "urn:gb-iish:property:water-temperature:00002070",
+        "urn:gb-iish:property:target-water-temperature:00003779",
+        "urn:gb-iish:property:massage-status:0000377b",
+        "urn:gb-iish:property:massage-strength:0000377c",
+        "urn:gb-iish:property:target-time:0000377d",
+        "urn:gb-iish:property:remaining-time:0000377e"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2741,14 +2741,14 @@
         "zh-TW": "體重秤"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:weight:00007f59",
-        "urn:gb-t-46456:property:weight-unit:00007f5a"
+        "urn:gb-iish:property:weight:00007f59",
+        "urn:gb-iish:property:weight-unit:00007f5a"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:low-battery-alarm:00000065"
+        "urn:gb-iish:event:low-battery-alarm:00000065"
       ],
       "optional-events": []
     },
@@ -2761,25 +2761,25 @@
         "zh-TW": "跑步機"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:work-status:0000878d",
-        "urn:gb-t-46456:property:operation-mode:0000878e",
-        "urn:gb-t-46456:property:target-time:0000878f",
-        "urn:gb-t-46456:property:target-distance:00008790",
-        "urn:gb-t-46456:property:target-calories:00008791",
-        "urn:gb-t-46456:property:speed:00008792",
-        "urn:gb-t-46456:property:exercise-distance:00008793",
-        "urn:gb-t-46456:property:exercise-duration:00008794",
-        "urn:gb-t-46456:property:current-calories:00008795",
-        "urn:gb-t-46456:property:current-steps:00008796"
+        "urn:gb-iish:property:work-status:0000878d",
+        "urn:gb-iish:property:operation-mode:0000878e",
+        "urn:gb-iish:property:target-time:0000878f",
+        "urn:gb-iish:property:target-distance:00008790",
+        "urn:gb-iish:property:target-calories:00008791",
+        "urn:gb-iish:property:speed:00008792",
+        "urn:gb-iish:property:exercise-distance:00008793",
+        "urn:gb-iish:property:exercise-duration:00008794",
+        "urn:gb-iish:property:current-calories:00008795",
+        "urn:gb-iish:property:current-steps:00008796"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:start:00000065",
-        "urn:gb-t-46456:action:stop:00000067"
+        "urn:gb-iish:action:start:00000065",
+        "urn:gb-iish:action:stop:00000067"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:obstruction-alarm:0000878d"
+        "urn:gb-iish:event:obstruction-alarm:0000878d"
       ],
       "optional-events": []
     },
@@ -2792,21 +2792,21 @@
         "zh-TW": "健身車"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:work-status:0000878d",
-        "urn:gb-t-46456:property:current-calories:000087f2",
-        "urn:gb-t-46456:property:exercise-duration:000087f3",
-        "urn:gb-t-46456:property:exercise-distance:000087f4",
-        "urn:gb-t-46456:property:pedal-speed:000087f5",
-        "urn:gb-t-46456:property:resistance-level:000087f6"
+        "urn:gb-iish:property:work-status:0000878d",
+        "urn:gb-iish:property:current-calories:000087f2",
+        "urn:gb-iish:property:exercise-duration:000087f3",
+        "urn:gb-iish:property:exercise-distance:000087f4",
+        "urn:gb-iish:property:pedal-speed:000087f5",
+        "urn:gb-iish:property:resistance-level:000087f6"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:start:00000065",
-        "urn:gb-t-46456:action:stop:00000067"
+        "urn:gb-iish:action:start:00000065",
+        "urn:gb-iish:action:stop:00000067"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:exercise-finished:000087f1"
+        "urn:gb-iish:event:exercise-finished:000087f1"
       ],
       "optional-events": []
     },
@@ -2819,17 +2819,17 @@
         "zh-TW": "電池"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:battery:0000006a"
+        "urn:gb-iish:property:battery:0000006a"
       ],
       "optional-properties": [
-        "urn:gb-t-46456:property:charging-status:0000006b",
-        "urn:gb-t-46456:property:low-battery:000061aa"
+        "urn:gb-iish:property:charging-status:0000006b",
+        "urn:gb-iish:property:low-battery:000061aa"
       ],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [],
       "optional-events": [
-        "urn:gb-t-46456:event:low-battery-alarm:00000065"
+        "urn:gb-iish:event:low-battery-alarm:00000065"
       ]
     },
     "household-air-conditioner": {
@@ -2841,11 +2841,11 @@
         "zh-TW": "家用空調"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:operation-mode:00001d4d",
-        "urn:gb-t-46456:property:target-temperature:00001d4e",
-        "urn:gb-t-46456:property:sleep-mode:00001d54",
-        "urn:gb-t-46456:property:eco-mode:00001d56",
-        "urn:gb-t-46456:property:auto-wind-status:00001d58"
+        "urn:gb-iish:property:operation-mode:00001d4d",
+        "urn:gb-iish:property:target-temperature:00001d4e",
+        "urn:gb-iish:property:sleep-mode:00001d54",
+        "urn:gb-iish:property:eco-mode:00001d56",
+        "urn:gb-iish:property:auto-wind-status:00001d58"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2862,16 +2862,16 @@
         "zh-TW": "智慧開關"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:default-power-on-status:00004a42",
-        "urn:gb-t-46456:property:switch-type:00008e95"
+        "urn:gb-iish:property:default-power-on-status:00004a42",
+        "urn:gb-iish:property:switch-type:00008e95"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:click:00008e95",
-        "urn:gb-t-46456:event:double-click:00008e96",
-        "urn:gb-t-46456:event:long-press:00008e97"
+        "urn:gb-iish:event:click:00008e95",
+        "urn:gb-iish:event:double-click:00008e96",
+        "urn:gb-iish:event:long-press:00008e97"
       ],
       "optional-events": []
     },
@@ -2884,8 +2884,8 @@
         "zh-TW": "智慧插座"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:default-power-on-status:00004a42",
-        "urn:gb-t-46456:property:alarm-type:00008efa"
+        "urn:gb-iish:property:default-power-on-status:00004a42",
+        "urn:gb-iish:property:alarm-type:00008efa"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2902,7 +2902,7 @@
         "zh-TW": "電量統計"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:current-power:00008ef9"
+        "urn:gb-iish:property:current-power:00008ef9"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2919,7 +2919,7 @@
         "zh-TW": "新風"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:fresh-air-status:00001d55"
+        "urn:gb-iish:property:fresh-air-status:00001d55"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2936,8 +2936,8 @@
         "zh-TW": "風向"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:wind-direction-vertical:00001d51",
-        "urn:gb-t-46456:property:wind-direction-horizontal:00001d52"
+        "urn:gb-iish:property:wind-direction-vertical:00001d51",
+        "urn:gb-iish:property:wind-direction-horizontal:00001d52"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2954,8 +2954,8 @@
         "zh-TW": "風速"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:wind-speed:00001d4f",
-        "urn:gb-t-46456:property:wind-speed-value:00001d50"
+        "urn:gb-iish:property:wind-speed:00001d4f",
+        "urn:gb-iish:property:wind-speed-value:00001d50"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2972,12 +2972,12 @@
         "zh-TW": "中央空調"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:operation-mode:00001d4d",
-        "urn:gb-t-46456:property:target-temperature:00001d4e",
-        "urn:gb-t-46456:property:sleep-mode:00001d54",
-        "urn:gb-t-46456:property:eco-mode:00001d56",
-        "urn:gb-t-46456:property:auto-wind-status:00001d58",
-        "urn:gb-t-46456:property:rapid-mode:00001db1"
+        "urn:gb-iish:property:operation-mode:00001d4d",
+        "urn:gb-iish:property:target-temperature:00001d4e",
+        "urn:gb-iish:property:sleep-mode:00001d54",
+        "urn:gb-iish:property:eco-mode:00001d56",
+        "urn:gb-iish:property:auto-wind-status:00001d58",
+        "urn:gb-iish:property:rapid-mode:00001db1"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -2994,15 +2994,15 @@
         "zh-TW": "新風"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:operation-mode:00001e15",
-        "urn:gb-t-46456:property:wind-speed:00001e19"
+        "urn:gb-iish:property:operation-mode:00001e15",
+        "urn:gb-iish:property:wind-speed:00001e19"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:filter-replace-reminder:00001e15",
-        "urn:gb-t-46456:event:filter-clean-reminder:00001e16"
+        "urn:gb-iish:event:filter-replace-reminder:00001e15",
+        "urn:gb-iish:event:filter-clean-reminder:00001e16"
       ],
       "optional-events": []
     },
@@ -3015,7 +3015,7 @@
         "zh-TW": "加溼"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:humidification-status:00001e16"
+        "urn:gb-iish:property:humidification-status:00001e16"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -3032,20 +3032,20 @@
         "zh-TW": "加溼器"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:operation-mode:00001e79",
-        "urn:gb-t-46456:property:target-humidity:00001e7a",
-        "urn:gb-t-46456:property:work-level:00001e7b",
-        "urn:gb-t-46456:property:remaining-water:00001e7c",
-        "urn:gb-t-46456:property:remaining-air-dry-time:00001e7d"
+        "urn:gb-iish:property:operation-mode:00001e79",
+        "urn:gb-iish:property:target-humidity:00001e7a",
+        "urn:gb-iish:property:work-level:00001e7b",
+        "urn:gb-iish:property:remaining-water:00001e7c",
+        "urn:gb-iish:property:remaining-air-dry-time:00001e7d"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:filter-replace-reset:00001e15"
+        "urn:gb-iish:action:filter-replace-reset:00001e15"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:water-lack-alarm:00001e79",
-        "urn:gb-t-46456:event:water-full-alarm:00001e7a"
+        "urn:gb-iish:event:water-lack-alarm:00001e79",
+        "urn:gb-iish:event:water-full-alarm:00001e7a"
       ],
       "optional-events": []
     },
@@ -3058,15 +3058,15 @@
         "zh-TW": "除溼"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:operation-mode:00001edd",
-        "urn:gb-t-46456:property:wind-speed:00001ede",
-        "urn:gb-t-46456:property:target-humidity:00001edf"
+        "urn:gb-iish:property:operation-mode:00001edd",
+        "urn:gb-iish:property:wind-speed:00001ede",
+        "urn:gb-iish:property:target-humidity:00001edf"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:water-full-alarm:00001e7a"
+        "urn:gb-iish:event:water-full-alarm:00001e7a"
       ],
       "optional-events": []
     },
@@ -3079,14 +3079,14 @@
         "zh-TW": "空氣淨化"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:operation-mode:00001f41",
-        "urn:gb-t-46456:property:anion-status:00001f43"
+        "urn:gb-iish:property:operation-mode:00001f41",
+        "urn:gb-iish:property:anion-status:00001f43"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:door-open-alarm:00001f41"
+        "urn:gb-iish:event:door-open-alarm:00001f41"
       ],
       "optional-events": []
     },
@@ -3099,7 +3099,7 @@
         "zh-TW": "風機控制"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:wind-speed:00001f46"
+        "urn:gb-iish:property:wind-speed:00001f46"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -3116,16 +3116,16 @@
         "zh-TW": "風扇"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:on:00000065",
-        "urn:gb-t-46456:property:current-temperature:00000068",
-        "urn:gb-t-46456:property:wind-speed-value:00001d50",
-        "urn:gb-t-46456:property:fan-mode:00001fa5",
-        "urn:gb-t-46456:property:wind-speed-level:00001fa6",
-        "urn:gb-t-46456:property:wind-direction-vertical:00001fa7",
-        "urn:gb-t-46456:property:wind-direction-horizontal:00001fa8",
-        "urn:gb-t-46456:property:swing-angle-horizontal:00001fa9",
-        "urn:gb-t-46456:property:swing-angle-vertical:00001faa",
-        "urn:gb-t-46456:property:rotate-direction:00001fab"
+        "urn:gb-iish:property:on:00000065",
+        "urn:gb-iish:property:current-temperature:00000068",
+        "urn:gb-iish:property:wind-speed-value:00001d50",
+        "urn:gb-iish:property:fan-mode:00001fa5",
+        "urn:gb-iish:property:wind-speed-level:00001fa6",
+        "urn:gb-iish:property:wind-direction-vertical:00001fa7",
+        "urn:gb-iish:property:wind-direction-horizontal:00001fa8",
+        "urn:gb-iish:property:swing-angle-horizontal:00001fa9",
+        "urn:gb-iish:property:swing-angle-vertical:00001faa",
+        "urn:gb-iish:property:rotate-direction:00001fab"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -3142,9 +3142,9 @@
         "zh-TW": "鍋爐"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:three-way-valve-status:0000200a",
-        "urn:gb-t-46456:property:flame-status:0000200f",
-        "urn:gb-t-46456:property:water-pressure:00002010"
+        "urn:gb-iish:property:three-way-valve-status:0000200a",
+        "urn:gb-iish:property:flame-status:0000200f",
+        "urn:gb-iish:property:water-pressure:00002010"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -3161,9 +3161,9 @@
         "zh-TW": "採暖"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:ch-status:00002009",
-        "urn:gb-t-46456:property:ch-target-temperature:0000200b",
-        "urn:gb-t-46456:property:ch-temperature:0000200c"
+        "urn:gb-iish:property:ch-status:00002009",
+        "urn:gb-iish:property:ch-target-temperature:0000200b",
+        "urn:gb-iish:property:ch-temperature:0000200c"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -3180,8 +3180,8 @@
         "zh-TW": "熱水"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:tank-target-temperature:0000200d",
-        "urn:gb-t-46456:property:tank-temperature:0000200e"
+        "urn:gb-iish:property:tank-target-temperature:0000200d",
+        "urn:gb-iish:property:tank-temperature:0000200e"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -3198,12 +3198,12 @@
         "zh-TW": "空氣能熱泵"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:current-temperature:00000068",
-        "urn:gb-t-46456:property:work-mode:0000206d",
-        "urn:gb-t-46456:property:function-mode:0000206e",
-        "urn:gb-t-46456:property:target-water-temperature:0000206f",
-        "urn:gb-t-46456:property:water-temperature:00002070",
-        "urn:gb-t-46456:property:target-temperature:00002071"
+        "urn:gb-iish:property:current-temperature:00000068",
+        "urn:gb-iish:property:work-mode:0000206d",
+        "urn:gb-iish:property:function-mode:0000206e",
+        "urn:gb-iish:property:target-water-temperature:0000206f",
+        "urn:gb-iish:property:water-temperature:00002070",
+        "urn:gb-iish:property:target-temperature:00002071"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -3220,7 +3220,7 @@
         "zh-TW": "故障與提醒"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:err-list:00001d57"
+        "urn:gb-iish:property:err-list:00001d57"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -3238,8 +3238,8 @@
       },
       "required-properties": [],
       "optional-properties": [
-        "urn:gb-t-46456:property:err-list:00001fac",
-        "urn:gb-t-46456:property:err-list:00004a46"
+        "urn:gb-iish:property:err-list:00001fac",
+        "urn:gb-iish:property:err-list:00004a46"
       ],
       "required-actions": [],
       "optional-actions": [],
@@ -3255,7 +3255,7 @@
         "zh-TW": "故障與提醒"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:err-list:00002011"
+        "urn:gb-iish:property:err-list:00002011"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -3272,7 +3272,7 @@
         "zh-TW": "故障與提醒"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:err-list:00001db2"
+        "urn:gb-iish:property:err-list:00001db2"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -3289,7 +3289,7 @@
         "zh-TW": "故障與提醒"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:err-list:00001e1a"
+        "urn:gb-iish:property:err-list:00001e1a"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -3307,13 +3307,13 @@
       },
       "required-properties": [],
       "optional-properties": [
-        "urn:gb-t-46456:property:current-temperature:00000068",
-        "urn:gb-t-46456:property:current-humidity:00000069",
-        "urn:gb-t-46456:property:indoor-pm2p5-value:00001e17",
-        "urn:gb-t-46456:property:co2-value:00001e18",
-        "urn:gb-t-46456:property:air-quality:00001f42",
-        "urn:gb-t-46456:property:ch2o-value:00001f44",
-        "urn:gb-t-46456:property:indoor-pm10-value:00001f45"
+        "urn:gb-iish:property:current-temperature:00000068",
+        "urn:gb-iish:property:current-humidity:00000069",
+        "urn:gb-iish:property:indoor-pm2p5-value:00001e17",
+        "urn:gb-iish:property:co2-value:00001e18",
+        "urn:gb-iish:property:air-quality:00001f42",
+        "urn:gb-iish:property:ch2o-value:00001f44",
+        "urn:gb-iish:property:indoor-pm10-value:00001f45"
       ],
       "required-actions": [],
       "optional-actions": [],
@@ -3329,7 +3329,7 @@
         "zh-TW": "顯示屏"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:screen-display-status:00001d53"
+        "urn:gb-iish:property:screen-display-status:00001d53"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -3346,25 +3346,25 @@
         "zh-TW": "蒸烤烹飪"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:door-status:00001713",
-        "urn:gb-t-46456:property:operation-mode:0000238d",
-        "urn:gb-t-46456:property:work-status:0000238e",
-        "urn:gb-t-46456:property:target-cook-temperature:0000238f",
-        "urn:gb-t-46456:property:current-cook-temperature:00002390",
-        "urn:gb-t-46456:property:cook-time:00002391",
-        "urn:gb-t-46456:property:remaining-cook-time:00002392"
+        "urn:gb-iish:property:door-status:00001713",
+        "urn:gb-iish:property:operation-mode:0000238d",
+        "urn:gb-iish:property:work-status:0000238e",
+        "urn:gb-iish:property:target-cook-temperature:0000238f",
+        "urn:gb-iish:property:current-cook-temperature:00002390",
+        "urn:gb-iish:property:cook-time:00002391",
+        "urn:gb-iish:property:remaining-cook-time:00002392"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:start:00000065",
-        "urn:gb-t-46456:action:pause:00000066",
-        "urn:gb-t-46456:action:stop:00000067",
-        "urn:gb-t-46456:action:start-cooking:0000238d"
+        "urn:gb-iish:action:start:00000065",
+        "urn:gb-iish:action:pause:00000066",
+        "urn:gb-iish:action:stop:00000067",
+        "urn:gb-iish:action:start-cooking:0000238d"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:water-lack-alarm:00001e79",
-        "urn:gb-t-46456:event:cook-finished:0000238d"
+        "urn:gb-iish:event:water-lack-alarm:00001e79",
+        "urn:gb-iish:event:cook-finished:0000238d"
       ],
       "optional-events": []
     },
@@ -3377,21 +3377,21 @@
         "zh-TW": "微波爐"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:power-level:000023f1",
-        "urn:gb-t-46456:property:target-cook-temperature:000023f2",
-        "urn:gb-t-46456:property:work-status:000023f3",
-        "urn:gb-t-46456:property:cook-time:000023f4"
+        "urn:gb-iish:property:power-level:000023f1",
+        "urn:gb-iish:property:target-cook-temperature:000023f2",
+        "urn:gb-iish:property:work-status:000023f3",
+        "urn:gb-iish:property:cook-time:000023f4"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:start:00000065",
-        "urn:gb-t-46456:action:pause:00000066",
-        "urn:gb-t-46456:action:stop:00000067",
-        "urn:gb-t-46456:action:start-cooking:000023f1"
+        "urn:gb-iish:action:start:00000065",
+        "urn:gb-iish:action:pause:00000066",
+        "urn:gb-iish:action:stop:00000067",
+        "urn:gb-iish:action:start-cooking:000023f1"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:cook-finished:0000238d"
+        "urn:gb-iish:event:cook-finished:0000238d"
       ],
       "optional-events": []
     },
@@ -3404,22 +3404,22 @@
         "zh-TW": "空氣炸鍋"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:operation-mode:00002455",
-        "urn:gb-t-46456:property:work-status:00002456",
-        "urn:gb-t-46456:property:target-cook-temperature:00002457",
-        "urn:gb-t-46456:property:cook-time:00002458",
-        "urn:gb-t-46456:property:remaining-cook-time:00002459"
+        "urn:gb-iish:property:operation-mode:00002455",
+        "urn:gb-iish:property:work-status:00002456",
+        "urn:gb-iish:property:target-cook-temperature:00002457",
+        "urn:gb-iish:property:cook-time:00002458",
+        "urn:gb-iish:property:remaining-cook-time:00002459"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:start:00000065",
-        "urn:gb-t-46456:action:pause:00000066",
-        "urn:gb-t-46456:action:stop:00000067",
-        "urn:gb-t-46456:action:start-cooking:00002455"
+        "urn:gb-iish:action:start:00000065",
+        "urn:gb-iish:action:pause:00000066",
+        "urn:gb-iish:action:stop:00000067",
+        "urn:gb-iish:action:start-cooking:00002455"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:cook-finished:0000238d"
+        "urn:gb-iish:event:cook-finished:0000238d"
       ],
       "optional-events": []
     },
@@ -3432,23 +3432,23 @@
         "zh-TW": "電飯煲"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:operation-mode:000024b9",
-        "urn:gb-t-46456:property:work-status:000024ba",
-        "urn:gb-t-46456:property:cook-time:000024bb",
-        "urn:gb-t-46456:property:heat-keeping-time:000024bc",
-        "urn:gb-t-46456:property:taste:000024bd",
-        "urn:gb-t-46456:property:rice-type:000024be",
-        "urn:gb-t-46456:property:reservation-time:000024bf"
+        "urn:gb-iish:property:operation-mode:000024b9",
+        "urn:gb-iish:property:work-status:000024ba",
+        "urn:gb-iish:property:cook-time:000024bb",
+        "urn:gb-iish:property:heat-keeping-time:000024bc",
+        "urn:gb-iish:property:taste:000024bd",
+        "urn:gb-iish:property:rice-type:000024be",
+        "urn:gb-iish:property:reservation-time:000024bf"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:stop:00000067",
-        "urn:gb-t-46456:action:start-cooking:000024b9"
+        "urn:gb-iish:action:stop:00000067",
+        "urn:gb-iish:action:start-cooking:000024b9"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:cook-finished:0000238d",
-        "urn:gb-t-46456:event:no-pot-warning:000024ba"
+        "urn:gb-iish:event:cook-finished:0000238d",
+        "urn:gb-iish:event:no-pot-warning:000024ba"
       ],
       "optional-events": []
     },
@@ -3461,25 +3461,25 @@
         "zh-TW": "電壓力鍋"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:operation-mode:0000251d",
-        "urn:gb-t-46456:property:work-status:0000251e",
-        "urn:gb-t-46456:property:cook-time:0000251f",
-        "urn:gb-t-46456:property:remaining-cook-time:00002520",
-        "urn:gb-t-46456:property:reservation-time:00002521",
-        "urn:gb-t-46456:property:heat-keeping-time:00002522",
-        "urn:gb-t-46456:property:cook-pressure:00002523",
-        "urn:gb-t-46456:property:taste:00002524",
-        "urn:gb-t-46456:property:lid-state:00002525"
+        "urn:gb-iish:property:operation-mode:0000251d",
+        "urn:gb-iish:property:work-status:0000251e",
+        "urn:gb-iish:property:cook-time:0000251f",
+        "urn:gb-iish:property:remaining-cook-time:00002520",
+        "urn:gb-iish:property:reservation-time:00002521",
+        "urn:gb-iish:property:heat-keeping-time:00002522",
+        "urn:gb-iish:property:cook-pressure:00002523",
+        "urn:gb-iish:property:taste:00002524",
+        "urn:gb-iish:property:lid-state:00002525"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:pause:00000066",
-        "urn:gb-t-46456:action:stop:00000067",
-        "urn:gb-t-46456:action:start-cooking:0000251d"
+        "urn:gb-iish:action:pause:00000066",
+        "urn:gb-iish:action:stop:00000067",
+        "urn:gb-iish:action:start-cooking:0000251d"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:cook-finished:0000238d"
+        "urn:gb-iish:event:cook-finished:0000238d"
       ],
       "optional-events": []
     },
@@ -3492,10 +3492,10 @@
         "zh-TW": "油煙機"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:work-status:00002581",
-        "urn:gb-t-46456:property:gesture-ctr-status:00002583",
-        "urn:gb-t-46456:property:delay-status:00002584",
-        "urn:gb-t-46456:property:delay-time:00002585"
+        "urn:gb-iish:property:work-status:00002581",
+        "urn:gb-iish:property:gesture-ctr-status:00002583",
+        "urn:gb-iish:property:delay-status:00002584",
+        "urn:gb-iish:property:delay-time:00002585"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -3512,7 +3512,7 @@
         "zh-TW": "風速"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:wind-speed:00002582"
+        "urn:gb-iish:property:wind-speed:00002582"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -3529,8 +3529,8 @@
         "zh-TW": "煙灶聯動"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:rs-linkage-switch:00002586",
-        "urn:gb-t-46456:property:rs-linkage-status:00002587"
+        "urn:gb-iish:property:rs-linkage-switch:00002586",
+        "urn:gb-iish:property:rs-linkage-status:00002587"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -3547,14 +3547,14 @@
         "zh-TW": "燃氣灶"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:ignition-status:00005a3d",
-        "urn:gb-t-46456:property:timing-duration:00005a3e"
+        "urn:gb-iish:property:ignition-status:00005a3d",
+        "urn:gb-iish:property:timing-duration:00005a3e"
       ],
       "optional-properties": [],
       "required-actions": [],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:dry-heating-alarm:00005a3d"
+        "urn:gb-iish:event:dry-heating-alarm:00005a3d"
       ],
       "optional-events": []
     },
@@ -3567,13 +3567,13 @@
         "zh-TW": "電磁灶"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:work-status:00002649",
-        "urn:gb-t-46456:property:remaining-delay-time:0000264a"
+        "urn:gb-iish:property:work-status:00002649",
+        "urn:gb-iish:property:remaining-delay-time:0000264a"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:start:00000065",
-        "urn:gb-t-46456:action:pause:00000066"
+        "urn:gb-iish:action:start:00000065",
+        "urn:gb-iish:action:pause:00000066"
       ],
       "optional-actions": [],
       "required-events": [],
@@ -3588,27 +3588,27 @@
         "zh-TW": "料理機"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:operation-mode:000026ad",
-        "urn:gb-t-46456:property:work-status:000026ae",
-        "urn:gb-t-46456:property:cook-time:000026af",
-        "urn:gb-t-46456:property:remaining-cook-time:000026b0",
-        "urn:gb-t-46456:property:target-cook-temperature:000026b1",
-        "urn:gb-t-46456:property:current-cook-temperature:000026b2",
-        "urn:gb-t-46456:property:target-heat-keeping-time:000026b3",
-        "urn:gb-t-46456:property:rotate-speed:000026b4",
-        "urn:gb-t-46456:property:reservation-time:000026b5",
-        "urn:gb-t-46456:property:remaining-reservation-time:000026b6",
-        "urn:gb-t-46456:property:taste:000026b7"
+        "urn:gb-iish:property:operation-mode:000026ad",
+        "urn:gb-iish:property:work-status:000026ae",
+        "urn:gb-iish:property:cook-time:000026af",
+        "urn:gb-iish:property:remaining-cook-time:000026b0",
+        "urn:gb-iish:property:target-cook-temperature:000026b1",
+        "urn:gb-iish:property:current-cook-temperature:000026b2",
+        "urn:gb-iish:property:target-heat-keeping-time:000026b3",
+        "urn:gb-iish:property:rotate-speed:000026b4",
+        "urn:gb-iish:property:reservation-time:000026b5",
+        "urn:gb-iish:property:remaining-reservation-time:000026b6",
+        "urn:gb-iish:property:taste:000026b7"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:pause:00000066",
-        "urn:gb-t-46456:action:stop:00000067",
-        "urn:gb-t-46456:action:start-cooking:000026ad"
+        "urn:gb-iish:action:pause:00000066",
+        "urn:gb-iish:action:stop:00000067",
+        "urn:gb-iish:action:start-cooking:000026ad"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:cook-finished:0000238d"
+        "urn:gb-iish:event:cook-finished:0000238d"
       ],
       "optional-events": []
     },
@@ -3621,21 +3621,21 @@
         "zh-TW": "消毒櫃"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:door-status:00001713",
-        "urn:gb-t-46456:property:operation-mode:00002711",
-        "urn:gb-t-46456:property:work-status:00002712",
-        "urn:gb-t-46456:property:remaining-time:00002713"
+        "urn:gb-iish:property:door-status:00001713",
+        "urn:gb-iish:property:operation-mode:00002711",
+        "urn:gb-iish:property:work-status:00002712",
+        "urn:gb-iish:property:remaining-time:00002713"
       ],
       "optional-properties": [],
       "required-actions": [
-        "urn:gb-t-46456:action:start:00000065",
-        "urn:gb-t-46456:action:pause:00000066",
-        "urn:gb-t-46456:action:stop:00000067",
-        "urn:gb-t-46456:action:start-working:00002711"
+        "urn:gb-iish:action:start:00000065",
+        "urn:gb-iish:action:pause:00000066",
+        "urn:gb-iish:action:stop:00000067",
+        "urn:gb-iish:action:start-working:00002711"
       ],
       "optional-actions": [],
       "required-events": [
-        "urn:gb-t-46456:event:work-finished:00002711"
+        "urn:gb-iish:event:work-finished:00002711"
       ],
       "optional-events": []
     },
@@ -3649,8 +3649,8 @@
       },
       "required-properties": [],
       "optional-properties": [
-        "urn:gb-t-46456:property:volume:0000006c",
-        "urn:gb-t-46456:property:warn-on-off:00000072"
+        "urn:gb-iish:property:volume:0000006c",
+        "urn:gb-iish:property:warn-on-off:00000072"
       ],
       "required-actions": [],
       "optional-actions": [],
@@ -3666,7 +3666,7 @@
         "zh-TW": "指示燈"
       },
       "required-properties": [
-        "urn:gb-t-46456:property:indicator-light-on-off:00000071"
+        "urn:gb-iish:property:indicator-light-on-off:00000071"
       ],
       "optional-properties": [],
       "required-actions": [],
@@ -18755,7 +18755,7 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:operation-mode:00002711",
+          "type": "urn:gb-iish:property:operation-mode:00002711",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -18816,7 +18816,7 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:operation-mode:00002db5",
+          "type": "urn:gb-iish:property:operation-mode:00002db5",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -18833,7 +18833,7 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:motor-control:0000396e",
+          "type": "urn:gb-iish:property:motor-control:0000396e",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -18872,7 +18872,7 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:jog-direction:00003977",
+          "type": "urn:gb-iish:property:jog-direction:00003977",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -18889,7 +18889,7 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:motor-control:00003a36",
+          "type": "urn:gb-iish:property:motor-control:00003a36",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -18906,7 +18906,7 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:food-portion:00003bc7",
+          "type": "urn:gb-iish:property:food-portion:00003bc7",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -18956,7 +18956,7 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:litter-action:00003c33",
+          "type": "urn:gb-iish:property:litter-action:00003c33",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -18984,12 +18984,12 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:feed-source:00003cf5",
+          "type": "urn:gb-iish:property:feed-source:00003cf5",
           "minRepeat": 1,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:feed-portions:00003cf6",
+          "type": "urn:gb-iish:property:feed-portions:00003cf6",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19006,7 +19006,7 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:memory-position-id:00004273",
+          "type": "urn:gb-iish:property:memory-position-id:00004273",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19023,7 +19023,7 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:memory-position-id:00004273",
+          "type": "urn:gb-iish:property:memory-position-id:00004273",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19084,7 +19084,7 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:keyboard-operation:00007b0e",
+          "type": "urn:gb-iish:property:keyboard-operation:00007b0e",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19145,7 +19145,7 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:task:0000183a",
+          "type": "urn:gb-iish:property:task:0000183a",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19173,17 +19173,17 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:operation-mode:0000238d",
+          "type": "urn:gb-iish:property:operation-mode:0000238d",
           "minRepeat": 1,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:target-cook-temperature:0000238f",
+          "type": "urn:gb-iish:property:target-cook-temperature:0000238f",
           "minRepeat": 1,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:cook-time:00002391",
+          "type": "urn:gb-iish:property:cook-time:00002391",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19200,17 +19200,17 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:power-level:000023f1",
+          "type": "urn:gb-iish:property:power-level:000023f1",
           "minRepeat": 0,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:target-cook-temperature:000023f2",
+          "type": "urn:gb-iish:property:target-cook-temperature:000023f2",
           "minRepeat": 0,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:cook-time:000023f4",
+          "type": "urn:gb-iish:property:cook-time:000023f4",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19227,12 +19227,12 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:cook-time:00002458",
+          "type": "urn:gb-iish:property:cook-time:00002458",
           "minRepeat": 1,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:target-cook-temperature:00002457",
+          "type": "urn:gb-iish:property:target-cook-temperature:00002457",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19249,22 +19249,22 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:operation-mode:000024b9",
+          "type": "urn:gb-iish:property:operation-mode:000024b9",
           "minRepeat": 1,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:cook-time:000024bb",
+          "type": "urn:gb-iish:property:cook-time:000024bb",
           "minRepeat": 1,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:taste:000024bd",
+          "type": "urn:gb-iish:property:taste:000024bd",
           "minRepeat": 1,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:rice-type:000024be",
+          "type": "urn:gb-iish:property:rice-type:000024be",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19281,22 +19281,22 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:operation-mode:0000251d",
+          "type": "urn:gb-iish:property:operation-mode:0000251d",
           "minRepeat": 1,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:cook-time:0000251f",
+          "type": "urn:gb-iish:property:cook-time:0000251f",
           "minRepeat": 1,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:taste:00002524",
+          "type": "urn:gb-iish:property:taste:00002524",
           "minRepeat": 1,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:cook-pressure:00002523",
+          "type": "urn:gb-iish:property:cook-pressure:00002523",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19313,7 +19313,7 @@
       },
       "in": [
         {
-          "type": "urn:gb-t-46456:property:operation-mode:000026ad",
+          "type": "urn:gb-iish:property:operation-mode:000026ad",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19402,7 +19402,7 @@
       },
       "arguments": [
         {
-          "type": "urn:gb-t-46456:property:bucket-remaining:00003bc6",
+          "type": "urn:gb-iish:property:bucket-remaining:00003bc6",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19428,7 +19428,7 @@
       },
       "arguments": [
         {
-          "type": "urn:gb-t-46456:property:food-portion:00003bc7",
+          "type": "urn:gb-iish:property:food-portion:00003bc7",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19464,7 +19464,7 @@
       },
       "arguments": [
         {
-          "type": "urn:gb-t-46456:property:pet-weight:00003c2e",
+          "type": "urn:gb-iish:property:pet-weight:00003c2e",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19480,7 +19480,7 @@
       },
       "arguments": [
         {
-          "type": "urn:gb-t-46456:property:safety-braking-reason:00003c34",
+          "type": "urn:gb-iish:property:safety-braking-reason:00003c34",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19496,12 +19496,12 @@
       },
       "arguments": [
         {
-          "type": "urn:gb-t-46456:property:excretion-duration:00003c35",
+          "type": "urn:gb-iish:property:excretion-duration:00003c35",
           "minRepeat": 1,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:pet-weight:00003c2e",
+          "type": "urn:gb-iish:property:pet-weight:00003c2e",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19517,32 +19517,32 @@
       },
       "arguments": [
         {
-          "type": "urn:gb-t-46456:property:feed-error-code:00003cfb",
+          "type": "urn:gb-iish:property:feed-error-code:00003cfb",
           "minRepeat": 1,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:light-mode:00003cf1",
+          "type": "urn:gb-iish:property:light-mode:00003cf1",
           "minRepeat": 1,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:feed-source:00003cf5",
+          "type": "urn:gb-iish:property:feed-source:00003cf5",
           "minRepeat": 1,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:feed-portions:00003cf6",
+          "type": "urn:gb-iish:property:feed-portions:00003cf6",
           "minRepeat": 1,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:feed-success-portions:00003cf8",
+          "type": "urn:gb-iish:property:feed-success-portions:00003cf8",
           "minRepeat": 1,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:total-feed-portions:00003cf9",
+          "type": "urn:gb-iish:property:total-feed-portions:00003cf9",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19568,12 +19568,12 @@
       },
       "arguments": [
         {
-          "type": "urn:gb-t-46456:property:open-way:000059da",
+          "type": "urn:gb-iish:property:open-way:000059da",
           "minRepeat": 1,
           "maxRepeat": 1
         },
         {
-          "type": "urn:gb-t-46456:property:cert-id:000059dc",
+          "type": "urn:gb-iish:property:cert-id:000059dc",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19589,7 +19589,7 @@
       },
       "arguments": [
         {
-          "type": "urn:gb-t-46456:property:alarm-type:000059db",
+          "type": "urn:gb-iish:property:alarm-type:000059db",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19675,7 +19675,7 @@
       },
       "arguments": [
         {
-          "type": "urn:gb-t-46456:property:presence-status:000062d5",
+          "type": "urn:gb-iish:property:presence-status:000062d5",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19701,7 +19701,7 @@
       },
       "arguments": [
         {
-          "type": "urn:gb-t-46456:property:magnetic-contact-status:0000639d",
+          "type": "urn:gb-iish:property:magnetic-contact-status:0000639d",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19767,7 +19767,7 @@
       },
       "arguments": [
         {
-          "type": "urn:gb-t-46456:property:illuminance-value:000076c1",
+          "type": "urn:gb-iish:property:illuminance-value:000076c1",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19833,7 +19833,7 @@
       },
       "arguments": [
         {
-          "type": "urn:gb-t-46456:property:chamber-type:00001391",
+          "type": "urn:gb-iish:property:chamber-type:00001391",
           "minRepeat": 1,
           "maxRepeat": 1
         }
@@ -19849,7 +19849,7 @@
       },
       "arguments": [
         {
-          "type": "urn:gb-t-46456:property:chamber-type:000013ef",
+          "type": "urn:gb-iish:property:chamber-type:000013ef",
           "minRepeat": 1,
           "maxRepeat": 1
         }

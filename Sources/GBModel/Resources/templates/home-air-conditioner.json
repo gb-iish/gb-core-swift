@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:home-air-conditioner:00003230:gb:home-air-conditioner:1",
+  "type": "urn:gb-iish:device:home-air-conditioner:00003230:gb:home-air-conditioner:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Household air conditioner",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:home-air-conditioner:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:home-air-conditioner:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:home-air-conditioner:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:home-air-conditioner:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:gb:home-air-conditioner:1",
+      "type": "urn:gb-iish:service:on-off:00000001:gb:home-air-conditioner:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gb:home-air-conditioner:1",
+          "type": "urn:gb-iish:property:on:00000065:gb:home-air-conditioner:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -92,7 +92,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:household-air-conditioner:00000200:gb:home-air-conditioner:1",
+      "type": "urn:gb-iish:service:household-air-conditioner:00000200:gb:home-air-conditioner:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -104,7 +104,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:00001d4d:gb:home-air-conditioner:1",
+          "type": "urn:gb-iish:property:operation-mode:00001d4d:gb:home-air-conditioner:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -162,7 +162,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:target-temperature:00001d4e:gb:home-air-conditioner:1",
+          "type": "urn:gb-iish:property:target-temperature:00001d4e:gb:home-air-conditioner:1",
           "description": {
             "en-US": "Set temperature",
             "zh-CN": "设置温度",
@@ -185,7 +185,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:sleep-mode:00001d54:gb:home-air-conditioner:1",
+          "type": "urn:gb-iish:property:sleep-mode:00001d54:gb:home-air-conditioner:1",
           "description": {
             "en-US": "Sleep mode",
             "zh-CN": "睡眠模式",
@@ -219,7 +219,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:eco-mode:00001d56:gb:home-air-conditioner:1",
+          "type": "urn:gb-iish:property:eco-mode:00001d56:gb:home-air-conditioner:1",
           "description": {
             "en-US": "ECO mode",
             "zh-CN": "ECO模式",
@@ -253,7 +253,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:auto-wind-status:00001d58:gb:home-air-conditioner:1",
+          "type": "urn:gb-iish:property:auto-wind-status:00001d58:gb:home-air-conditioner:1",
           "description": {
             "en-US": "Auto airflow switch",
             "zh-CN": "自动风开关",
@@ -292,7 +292,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:fresh-air:00000201:gb:home-air-conditioner:1",
+      "type": "urn:gb-iish:service:fresh-air:00000201:gb:home-air-conditioner:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -304,7 +304,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:fresh-air-status:00001d55:gb:home-air-conditioner:1",
+          "type": "urn:gb-iish:property:fresh-air-status:00001d55:gb:home-air-conditioner:1",
           "description": {
             "en-US": "Fresh air function",
             "zh-CN": "新风功能",
@@ -343,7 +343,7 @@
     {
       "x-required": true,
       "iid": 5,
-      "type": "urn:gb-t-46456:service:wind-direction:00000202:gb:home-air-conditioner:1",
+      "type": "urn:gb-iish:service:wind-direction:00000202:gb:home-air-conditioner:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -355,7 +355,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:wind-direction-vertical:00001d51:gb:home-air-conditioner:1",
+          "type": "urn:gb-iish:property:wind-direction-vertical:00001d51:gb:home-air-conditioner:1",
           "description": {
             "en-US": "Vertical swing",
             "zh-CN": "上下摆风",
@@ -429,7 +429,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:wind-direction-horizontal:00001d52:gb:home-air-conditioner:1",
+          "type": "urn:gb-iish:property:wind-direction-horizontal:00001d52:gb:home-air-conditioner:1",
           "description": {
             "en-US": "Horizontal swing",
             "zh-CN": "左右摆风",
@@ -508,7 +508,7 @@
     {
       "x-required": true,
       "iid": 6,
-      "type": "urn:gb-t-46456:service:wind-speed:00000203:gb:home-air-conditioner:1",
+      "type": "urn:gb-iish:service:wind-speed:00000203:gb:home-air-conditioner:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -520,7 +520,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:wind-speed:00001d4f:gb:home-air-conditioner:1",
+          "type": "urn:gb-iish:property:wind-speed:00001d4f:gb:home-air-conditioner:1",
           "description": {
             "en-US": "Wind speed level",
             "zh-CN": "风速档位",
@@ -570,7 +570,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:wind-speed-value:00001d50:gb:home-air-conditioner:1",
+          "type": "urn:gb-iish:property:wind-speed-value:00001d50:gb:home-air-conditioner:1",
           "description": {
             "en-US": "Stepless airflow control",
             "zh-CN": "无级调风",
@@ -597,7 +597,7 @@
     {
       "x-required": true,
       "iid": 7,
-      "type": "urn:gb-t-46456:service:environment-data:00000006:gb:home-air-conditioner:1",
+      "type": "urn:gb-iish:service:environment-data:00000006:gb:home-air-conditioner:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -609,7 +609,7 @@
       "properties": [
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:current-temperature:00000068:gb:home-air-conditioner:1",
+          "type": "urn:gb-iish:property:current-temperature:00000068:gb:home-air-conditioner:1",
           "description": {
             "en-US": "Current temperature",
             "zh-CN": "当前温度",
@@ -636,7 +636,7 @@
     {
       "x-required": true,
       "iid": 8,
-      "type": "urn:gb-t-46456:service:screen-display:00000007:gb:home-air-conditioner:1",
+      "type": "urn:gb-iish:service:screen-display:00000007:gb:home-air-conditioner:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -648,7 +648,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:screen-display-status:00001d53:gb:home-air-conditioner:1",
+          "type": "urn:gb-iish:property:screen-display-status:00001d53:gb:home-air-conditioner:1",
           "description": {
             "en-US": "Screen display function",
             "zh-CN": "屏显功能",
@@ -687,7 +687,7 @@
     {
       "x-required": true,
       "iid": 9,
-      "type": "urn:gb-t-46456:service:fault-alert:00000210:gb:home-air-conditioner:1",
+      "type": "urn:gb-iish:service:fault-alert:00000210:gb:home-air-conditioner:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -699,7 +699,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00001d57:gb:home-air-conditioner:1",
+          "type": "urn:gb-iish:property:err-list:00001d57:gb:home-air-conditioner:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

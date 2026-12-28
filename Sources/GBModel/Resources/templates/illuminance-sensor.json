@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:illuminance-sensor:00005830:gb:illuminance-sensor:1",
+  "type": "urn:gb-iish:device:illuminance-sensor:00005830:gb:illuminance-sensor:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Illuminance sensor",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:illuminance-sensor:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:illuminance-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:illuminance-sensor:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:illuminance-sensor:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:illuminance-sensor:00001100:gb:illuminance-sensor:1",
+      "type": "urn:gb-iish:service:illuminance-sensor:00001100:gb:illuminance-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:illuminance-value:000076c1:gb:illuminance-sensor:1",
+          "type": "urn:gb-iish:property:illuminance-value:000076c1:gb:illuminance-sensor:1",
           "description": {
             "en-US": "Current illuminance",
             "zh-CN": "当前照度",
@@ -74,7 +74,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:illuminance-threshold:000076c2:gb:illuminance-sensor:1",
+          "type": "urn:gb-iish:property:illuminance-threshold:000076c2:gb:illuminance-sensor:1",
           "description": {
             "en-US": "Illuminance threshold",
             "zh-CN": "照度阈值",
@@ -99,7 +99,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:illuminance-alarm:000076c1:gb:illuminance-sensor:1",
+          "type": "urn:gb-iish:event:illuminance-alarm:000076c1:gb:illuminance-sensor:1",
           "description": {
             "en-US": "Illuminance limit alarm",
             "zh-CN": "照度越限告警",
@@ -108,7 +108,7 @@
           "x-required": true,
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:illuminance-value:000076c1:gb:illuminance-sensor:1",
+              "type": "urn:gb-iish:property:illuminance-value:000076c1:gb:illuminance-sensor:1",
               "repeat": [
                 1,
                 1

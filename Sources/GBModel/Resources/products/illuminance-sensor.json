@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:illuminance-sensor:00005830:zdcmy:f4ej:1",
+  "type": "urn:gb-iish:device:illuminance-sensor:00005830:zdcmy:f4ej:1",
   "description": {
     "en-US": "Illuminance sensor",
     "zh-CN": "照度传感器",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:zdcmy:f4ej:1",
+      "type": "urn:gb-iish:service:device-info:00000000:zdcmy:f4ej:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:zdcmy:f4ej:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:zdcmy:f4ej:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:illuminance-sensor:00001100:zdcmy:f4ej:1",
+      "type": "urn:gb-iish:service:illuminance-sensor:00001100:zdcmy:f4ej:1",
       "description": {
         "en-US": "Illuminance sensor",
         "zh-CN": "照度传感器",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:illuminance-value:000076c1:zdcmy:f4ej:1",
+          "type": "urn:gb-iish:property:illuminance-value:000076c1:zdcmy:f4ej:1",
           "description": {
             "en-US": "Current illuminance",
             "zh-CN": "当前照度",
@@ -63,7 +63,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:illuminance-threshold:000076c2:zdcmy:f4ej:1",
+          "type": "urn:gb-iish:property:illuminance-threshold:000076c2:zdcmy:f4ej:1",
           "description": {
             "en-US": "Illuminance threshold",
             "zh-CN": "照度阈值",
@@ -87,7 +87,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:illuminance-alarm:000076c1:zdcmy:f4ej:1",
+          "type": "urn:gb-iish:event:illuminance-alarm:000076c1:zdcmy:f4ej:1",
           "description": {
             "en-US": "Illuminance limit alarm",
             "zh-CN": "照度越限告警",
@@ -95,7 +95,7 @@
           },
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:illuminance-value:000076c1:zdcmy:f4ej:1",
+              "type": "urn:gb-iish:property:illuminance-value:000076c1:zdcmy:f4ej:1",
               "repeat": [
                 1,
                 1

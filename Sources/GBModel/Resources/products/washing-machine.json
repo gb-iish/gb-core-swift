@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:washing-machine:00003130:abbyt:g5a41:1",
+  "type": "urn:gb-iish:device:washing-machine:00003130:abbyt:g5a41:1",
   "description": {
     "en-US": "Top-load and front-load washing machines",
     "zh-CN": "波轮洗衣机、滚筒洗衣机",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:abbyt:g5a41:1",
+      "type": "urn:gb-iish:service:device-info:00000000:abbyt:g5a41:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:abbyt:g5a41:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:abbyt:g5a41:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:abbyt:g5a41:1",
+      "type": "urn:gb-iish:service:on-off:00000001:abbyt:g5a41:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:abbyt:g5a41:1",
+          "type": "urn:gb-iish:property:on:00000065:abbyt:g5a41:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:washing-machine:00000105:abbyt:g5a41:1",
+      "type": "urn:gb-iish:service:washing-machine:00000105:abbyt:g5a41:1",
       "description": {
         "en-US": "Washing machine",
         "zh-CN": "洗衣机",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:laundry-cycle:0000170d:abbyt:g5a41:1",
+          "type": "urn:gb-iish:property:laundry-cycle:0000170d:abbyt:g5a41:1",
           "description": {
             "en-US": "Laundry program",
             "zh-CN": "洗衣程序",
@@ -218,7 +218,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:work-status:0000170e:abbyt:g5a41:1",
+          "type": "urn:gb-iish:property:work-status:0000170e:abbyt:g5a41:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -282,7 +282,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:remaining-time:0000170f:abbyt:g5a41:1",
+          "type": "urn:gb-iish:property:remaining-time:0000170f:abbyt:g5a41:1",
           "description": {
             "en-US": "Remaining run time",
             "zh-CN": "剩余运行时间",
@@ -302,7 +302,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:wash-temperature:00001710:abbyt:g5a41:1",
+          "type": "urn:gb-iish:property:wash-temperature:00001710:abbyt:g5a41:1",
           "description": {
             "en-US": "Wash water temperature",
             "zh-CN": "洗涤水温",
@@ -391,7 +391,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:rinse-times:00001711:abbyt:g5a41:1",
+          "type": "urn:gb-iish:property:rinse-times:00001711:abbyt:g5a41:1",
           "description": {
             "en-US": "Rinse count",
             "zh-CN": "漂洗次数",
@@ -411,7 +411,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:spin-speed:00001712:abbyt:g5a41:1",
+          "type": "urn:gb-iish:property:spin-speed:00001712:abbyt:g5a41:1",
           "description": {
             "en-US": "Spin speed",
             "zh-CN": "脱水转速",
@@ -516,7 +516,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:door-status:00001713:abbyt:g5a41:1",
+          "type": "urn:gb-iish:property:door-status:00001713:abbyt:g5a41:1",
           "description": {
             "en-US": "Door status",
             "zh-CN": "门状态",
@@ -548,7 +548,7 @@
         },
         {
           "iid": 9,
-          "type": "urn:gb-t-46456:property:door-lock-status:00001714:abbyt:g5a41:1",
+          "type": "urn:gb-iish:property:door-lock-status:00001714:abbyt:g5a41:1",
           "description": {
             "en-US": "Door lock status",
             "zh-CN": "门锁状态",
@@ -582,7 +582,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:start:00000065:abbyt:g5a41:1",
+          "type": "urn:gb-iish:action:start:00000065:abbyt:g5a41:1",
           "description": {
             "en-US": "Start",
             "zh-CN": "启动",
@@ -593,7 +593,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:pause:00000066:abbyt:g5a41:1",
+          "type": "urn:gb-iish:action:pause:00000066:abbyt:g5a41:1",
           "description": {
             "en-US": "Pause",
             "zh-CN": "暂停",
@@ -604,7 +604,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:action:stop:00000067:abbyt:g5a41:1",
+          "type": "urn:gb-iish:action:stop:00000067:abbyt:g5a41:1",
           "description": {
             "en-US": "Stop",
             "zh-CN": "停止",
@@ -617,7 +617,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:wash-finished:0000170d:abbyt:g5a41:1",
+          "type": "urn:gb-iish:event:wash-finished:0000170d:abbyt:g5a41:1",
           "description": {
             "en-US": "Wash complete",
             "zh-CN": "洗涤完成",
@@ -627,7 +627,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:detergent-exhausted-alarm:0000170e:abbyt:g5a41:1",
+          "type": "urn:gb-iish:event:detergent-exhausted-alarm:0000170e:abbyt:g5a41:1",
           "description": {
             "en-US": "Insufficient detergent",
             "zh-CN": "洗涤剂不足",
@@ -637,7 +637,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:event:softener-exhausted-alarm:0000170f:abbyt:g5a41:1",
+          "type": "urn:gb-iish:event:softener-exhausted-alarm:0000170f:abbyt:g5a41:1",
           "description": {
             "en-US": "Insufficient softener",
             "zh-CN": "柔顺剂不足",
@@ -649,7 +649,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:abbyt:g5a41:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:abbyt:g5a41:1",
       "description": {
         "en-US": "Child lock",
         "zh-CN": "童锁",
@@ -658,7 +658,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:abbyt:g5a41:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:abbyt:g5a41:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",
@@ -695,7 +695,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:remote-control:00000003:abbyt:g5a41:1",
+      "type": "urn:gb-iish:service:remote-control:00000003:abbyt:g5a41:1",
       "description": {
         "en-US": "Remote control authorization",
         "zh-CN": "远程控制授权",
@@ -704,7 +704,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:remote-control:00000066:abbyt:g5a41:1",
+          "type": "urn:gb-iish:property:remote-control:00000066:abbyt:g5a41:1",
           "description": {
             "en-US": "Remote control authorization",
             "zh-CN": "远程控制授权",
@@ -740,7 +740,7 @@
     },
     {
       "iid": 6,
-      "type": "urn:gb-t-46456:service:fault-alert:0000000d:abbyt:g5a41:1",
+      "type": "urn:gb-iish:service:fault-alert:0000000d:abbyt:g5a41:1",
       "description": {
         "en-US": "Faults and alerts",
         "zh-CN": "故障与提醒",
@@ -749,7 +749,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00001715:abbyt:g5a41:1",
+          "type": "urn:gb-iish:property:err-list:00001715:abbyt:g5a41:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:robot-vacuum:00003141:nfww:od25:1",
+  "type": "urn:gb-iish:device:robot-vacuum:00003141:nfww:od25:1",
   "description": {
     "en-US": "Robot vacuum, floor washer",
     "zh-CN": "扫地机器人、洗地机",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:nfww:od25:1",
+      "type": "urn:gb-iish:service:device-info:00000000:nfww:od25:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:nfww:od25:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:nfww:od25:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:robot-vacuum:00000109:nfww:od25:1",
+      "type": "urn:gb-iish:service:robot-vacuum:00000109:nfww:od25:1",
       "description": {
         "en-US": "Robot vacuum",
         "zh-CN": "扫地机",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:work-status:00001839:nfww:od25:1",
+          "type": "urn:gb-iish:property:work-status:00001839:nfww:od25:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -147,7 +147,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:task:0000183a:nfww:od25:1",
+          "type": "urn:gb-iish:property:task:0000183a:nfww:od25:1",
           "description": {
             "en-US": "Task",
             "zh-CN": "任务",
@@ -210,7 +210,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:work-mode:0000183b:nfww:od25:1",
+          "type": "urn:gb-iish:property:work-mode:0000183b:nfww:od25:1",
           "description": {
             "en-US": "Work mode",
             "zh-CN": "工作模式",
@@ -267,7 +267,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:power-level:0000183c:nfww:od25:1",
+          "type": "urn:gb-iish:property:power-level:0000183c:nfww:od25:1",
           "description": {
             "en-US": "Suction level",
             "zh-CN": "吸力档位",
@@ -316,7 +316,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:clean-area:0000183d:nfww:od25:1",
+          "type": "urn:gb-iish:property:clean-area:0000183d:nfww:od25:1",
           "description": {
             "en-US": "Cleaning area",
             "zh-CN": "清扫面积",
@@ -339,7 +339,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:work-command:00001839:nfww:od25:1",
+          "type": "urn:gb-iish:action:work-command:00001839:nfww:od25:1",
           "description": {
             "en-US": "Work command",
             "zh-CN": "工作指令",
@@ -347,7 +347,7 @@
           },
           "in": [
             {
-              "type": "urn:gb-t-46456:property:task:0000183a:nfww:od25:1",
+              "type": "urn:gb-iish:property:task:0000183a:nfww:od25:1",
               "repeat": [
                 1,
                 1
@@ -360,7 +360,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:clean-finished:00001839:nfww:od25:1",
+          "type": "urn:gb-iish:event:clean-finished:00001839:nfww:od25:1",
           "description": {
             "en-US": "Cleaning complete",
             "zh-CN": "清扫完成",
@@ -370,7 +370,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:clear-water-tank-uninstalled:0000183a:nfww:od25:1",
+          "type": "urn:gb-iish:event:clear-water-tank-uninstalled:0000183a:nfww:od25:1",
           "description": {
             "en-US": "Clean water tank not installed",
             "zh-CN": "清水箱未安装",
@@ -382,7 +382,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:battery:00000005:nfww:od25:1",
+      "type": "urn:gb-iish:service:battery:00000005:nfww:od25:1",
       "description": {
         "en-US": "Battery",
         "zh-CN": "电池",
@@ -391,7 +391,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:nfww:od25:1",
+          "type": "urn:gb-iish:property:battery:0000006a:nfww:od25:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",
@@ -415,7 +415,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:notification:00000008:nfww:od25:1",
+      "type": "urn:gb-iish:service:notification:00000008:nfww:od25:1",
       "description": {
         "en-US": "Notification sound",
         "zh-CN": "提示音",
@@ -424,7 +424,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:volume:0000006c:nfww:od25:1",
+          "type": "urn:gb-iish:property:volume:0000006c:nfww:od25:1",
           "description": {
             "en-US": "Volume",
             "zh-CN": "音量",
@@ -449,7 +449,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:filter:0000000b:nfww:od25:1",
+      "type": "urn:gb-iish:service:filter:0000000b:nfww:od25:1",
       "description": {
         "en-US": "Filter/filter cartridge",
         "zh-CN": "滤网/滤芯",
@@ -458,7 +458,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:filter-life-remained:0000183e:nfww:od25:1",
+          "type": "urn:gb-iish:property:filter-life-remained:0000183e:nfww:od25:1",
           "description": {
             "en-US": "Filter/filter cartridge remaining life",
             "zh-CN": "滤网/滤芯剩余寿命",
@@ -482,7 +482,7 @@
     },
     {
       "iid": 6,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:nfww:od25:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:nfww:od25:1",
       "description": {
         "en-US": "Child lock",
         "zh-CN": "童锁",
@@ -491,7 +491,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:nfww:od25:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:nfww:od25:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",

@@ -2,7 +2,7 @@
 
 设备模拟器在设备启动后展示配网二维码，iPhone 调试器扫描二维码即可添加设备。二维码内容由核心库 `GBPairing` 模块的 `GBDeviceQRCode` 统一编码与解析，模拟器与调试器必须复用该实现，不要各自拼接或解析字符串。
 
-当前编码输出遵循《智能家居互联互通 第 1 部分：局域网接入要求》附录 E.1 表 E.1 的配网二维码载荷格式；`GBDeviceQRCode.parse(_:)` 同时保留对旧版 `gb://?...` 精简格式与 `gb-t-46456://add?v=1|2` 格式的解析兼容。
+当前编码输出遵循《智能家居互联互通 第 1 部分：局域网接入要求》附录 E.1 表 E.1 的配网二维码载荷格式；`GBDeviceQRCode.parse(_:)` 同时保留对旧版 `gb://?...` 精简格式的解析兼容，不再支持 `gb-t-46456://` 方案。
 
 ## 1. 编码结果（QR 文本）
 
@@ -73,7 +73,7 @@ https://<host>/<path>#gb=<base64url>&m=<可选厂商扩展>
 
 有效示例：`48291736501`、`90785634123`、`31415926539`、`27182818289`。
 
-`GBManualPasscode` 提供 `checkDigit(forFirst10:)`、`isValid(_:)`、`isAllowedFirst10(_:)`、`formatted(_:)`；`GBDeviceConfiguration.makeRandomPasscode()` 生成满足 E.1.7 的口令。旧版 `gb://` / `gb-t-46456://` 二维码解析仍接受任意 11 位数字，但重新按 E.1 编码时要求口令通过 E.1.7 校验。
+`GBManualPasscode` 提供 `checkDigit(forFirst10:)`、`isValid(_:)`、`isAllowedFirst10(_:)`、`formatted(_:)`；`GBDeviceConfiguration.makeRandomPasscode()` 生成满足 E.1.7 的口令。`gb://` 精简格式二维码解析仍接受任意 11 位数字，但重新按 E.1 编码时要求口令通过 E.1.7 校验。
 
 ### 3.2 能力位与口令来源
 
@@ -124,13 +124,11 @@ m = v1.<base64url(binary)>
 
 ### 旧格式兼容
 
-`parse(_:)` 仍接受以下旧版格式；解析结果再次 `encodedString()` 时统一输出附录 E.1 格式：
+`parse(_:)` 仍接受以下旧版精简格式；解析结果再次 `encodedString()` 时统一输出附录 E.1 格式：
 
-- `gb://?did=<22hex>&host=<host>&port=<port>&psrc=<2hex>&ps=<11digits>`（最小配对集，No-OOB 省略 `ps`）；
-- `gb-t-46456://add?v=2&...`（最小配对集）；
-- `gb-t-46456://add?v=1&...`（额外保留 `cap`、`cat`、`catcode`、`model`、`piq`、`type` 到 `GBDeviceQRCode` 可选属性，忽略 `name`）。
+- `gb://?did=<22hex>&host=<host>&port=<port>&psrc=<2hex>&ps=<11digits>`（最小配对集，No-OOB 省略 `ps`）。
 
-旧版载荷中的 11 位口令与能力位如果无法满足 E.1（如口令不满足 E.1.7、缺少能力位 2/5、No-OOB 等），解析仍可成功用于展示，但 `encodedString()` 会报错，提示无法转换为 E.1 二维码。
+`gb-t-46456://` 方案已不再兼容，`parse(_:)` 会以 `unsupportedScheme` 拒绝。精简格式中的 11 位口令与能力位如果无法满足 E.1（如口令不满足 E.1.7、缺少能力位 2/5、No-OOB 等），解析仍可成功用于展示，但 `encodedString()` 会报错，提示无法转换为 E.1 二维码。
 
 ## 6. `GBDeviceQRCode` 字段
 
@@ -138,7 +136,7 @@ m = v1.<base64url(binary)>
 
 - 连接与配对：`did`（11 B）、`host`、`port`、`passcode`、`passcodeSource`（E.1 固定 `.scanProductQR`）。
 - E.1 元数据：`formatVersion`、`capability`、`vendorID`、`brandID`、`descriptionCode`、`productInfoQueryIDData`、`productInfoQueryID`（可打印 ASCII 时提供）、`manufacturerData`、`vendorExtension`。
-- 旧版 v1 兼容元数据：`categoryID`、`categoryCode`、`modelID`、`typeURN`（E.1 二维码不携带，为 `nil`，连接后由明文产品信息补全）。
+- 历史元数据字段：`categoryID`、`categoryCode`、`modelID`、`typeURN`（仅保留在结构中以兼容调用方；E.1 与 `gb://` 解析均不携带，为 `nil`，连接后由明文产品信息补全）。
 - 构造方式：
   - `GBDeviceQRCode(configuration:host:port:passcodeSource:)`：从 `GBDeviceConfiguration` 生成，默认 `.scanProductQR`，要求能力位 2+5、非 No-OOB、静态口令满足 E.1.7；从配置的 `did`、`brandID`、`descriptionCode`、`productInfoQueryID`、`passcode` 填充表 E.1；`m` 由 host/port 与 DID 后 8 字节自动生成。
   - 完整字段 `init(...)`：可显式指定 `formatVersion`、`vendorID`、`brandID`、`descriptionCode`、`productInfoQueryIDData`、`manufacturerData`、`vendorExtension` 等。
@@ -170,7 +168,7 @@ let payload = try qr.encodedString()
 // 可选：HTTPS fragment 封装
 let httpsPayload = try qr.encodedString(httpsBaseURL: URL(string: "https://example.com/add")!)
 
-// 控制器端（iPhone）：解析扫码结果（兼容 E.1 与旧版格式）
+// 控制器端（iPhone）：解析扫码结果（兼容 E.1 与 `gb://` 精简格式）
 let code = try GBDeviceQRCode.parse(scannedPayload)
 // code.did / code.host / code.port / code.passcode / code.passcodeSource
 // code.formatVersion / code.capability / code.vendorID / code.brandID
@@ -193,5 +191,5 @@ assert(GBManualPasscode.isValid(passcode))
 - E.1 `base64url` 严格性、独立参数串与 HTTPS fragment 封装；
 - `m` 的 IPv4 / 主机名 / IPv6 / 端口往返与异常长度；
 - No-OOB 禁止携带 E.1 二维码、能力位与口令来源约束；
-- 旧版 v1/v2/`gb://` 解析兼容与转 E.1 编码；
+- `gb://` 精简格式解析兼容与转 E.1 编码、`gb-t-46456://` 方案拒绝；
 - 配置构造校验、字段长度/格式校验与 envelope 拒绝规则。

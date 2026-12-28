@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:heating-stove:00003247:gb:heating-stove:1",
+  "type": "urn:gb-iish:device:heating-stove:00003247:gb:heating-stove:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Heating boiler",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:heating-stove:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:heating-stove:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:heating-stove:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:heating-stove:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:gb:heating-stove:1",
+      "type": "urn:gb-iish:service:on-off:00000001:gb:heating-stove:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gb:heating-stove:1",
+          "type": "urn:gb-iish:property:on:00000065:gb:heating-stove:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -92,7 +92,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:boiler:0000020c:gb:heating-stove:1",
+      "type": "urn:gb-iish:service:boiler:0000020c:gb:heating-stove:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -104,7 +104,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:three-way-valve-status:0000200a:gb:heating-stove:1",
+          "type": "urn:gb-iish:property:three-way-valve-status:0000200a:gb:heating-stove:1",
           "description": {
             "en-US": "Three-way valve status",
             "zh-CN": "三通阀状态",
@@ -137,7 +137,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:flame-status:0000200f:gb:heating-stove:1",
+          "type": "urn:gb-iish:property:flame-status:0000200f:gb:heating-stove:1",
           "description": {
             "en-US": "Flame presence",
             "zh-CN": "火焰有无",
@@ -170,7 +170,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:water-pressure:00002010:gb:heating-stove:1",
+          "type": "urn:gb-iish:property:water-pressure:00002010:gb:heating-stove:1",
           "description": {
             "en-US": "Water pressure",
             "zh-CN": "水压",
@@ -197,7 +197,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:heating:0000020d:gb:heating-stove:1",
+      "type": "urn:gb-iish:service:heating:0000020d:gb:heating-stove:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -209,7 +209,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:ch-status:00002009:gb:heating-stove:1",
+          "type": "urn:gb-iish:property:ch-status:00002009:gb:heating-stove:1",
           "description": {
             "en-US": "Heating function",
             "zh-CN": "采暖功能",
@@ -243,7 +243,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:ch-target-temperature:0000200b:gb:heating-stove:1",
+          "type": "urn:gb-iish:property:ch-target-temperature:0000200b:gb:heating-stove:1",
           "description": {
             "en-US": "Heating set temperature",
             "zh-CN": "采暖设置温度",
@@ -266,7 +266,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:ch-temperature:0000200c:gb:heating-stove:1",
+          "type": "urn:gb-iish:property:ch-temperature:0000200c:gb:heating-stove:1",
           "description": {
             "en-US": "Current heating temperature",
             "zh-CN": "采暖当前温度",
@@ -293,7 +293,7 @@
     {
       "x-required": true,
       "iid": 5,
-      "type": "urn:gb-t-46456:service:hot-water:0000020e:gb:heating-stove:1",
+      "type": "urn:gb-iish:service:hot-water:0000020e:gb:heating-stove:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -305,7 +305,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:tank-target-temperature:0000200d:gb:heating-stove:1",
+          "type": "urn:gb-iish:property:tank-target-temperature:0000200d:gb:heating-stove:1",
           "description": {
             "en-US": "Hot water set temperature",
             "zh-CN": "热水设置温度",
@@ -328,7 +328,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:tank-temperature:0000200e:gb:heating-stove:1",
+          "type": "urn:gb-iish:property:tank-temperature:0000200e:gb:heating-stove:1",
           "description": {
             "en-US": "Current hot water temperature",
             "zh-CN": "热水当前温度",
@@ -355,7 +355,7 @@
     {
       "x-required": true,
       "iid": 6,
-      "type": "urn:gb-t-46456:service:fault-alert:00000212:gb:heating-stove:1",
+      "type": "urn:gb-iish:service:fault-alert:00000212:gb:heating-stove:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -367,7 +367,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00002011:gb:heating-stove:1",
+          "type": "urn:gb-iish:property:err-list:00002011:gb:heating-stove:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

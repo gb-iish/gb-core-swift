@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:gas-stove:00004f38:kdksbj:iyz62:1",
+  "type": "urn:gb-iish:device:gas-stove:00004f38:kdksbj:iyz62:1",
   "description": {
     "en-US": "Gas stove",
     "zh-CN": "燃气灶",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:kdksbj:iyz62:1",
+      "type": "urn:gb-iish:service:device-info:00000000:kdksbj:iyz62:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:kdksbj:iyz62:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:kdksbj:iyz62:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:gas-stove:00000308:kdksbj:iyz62:1",
+      "type": "urn:gb-iish:service:gas-stove:00000308:kdksbj:iyz62:1",
       "description": {
         "en-US": "Gas stove",
         "zh-CN": "燃气灶",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:ignition-status:00005a3d:kdksbj:iyz62:1",
+          "type": "urn:gb-iish:property:ignition-status:00005a3d:kdksbj:iyz62:1",
           "description": {
             "en-US": "Burner operating status",
             "zh-CN": "灶头工作状态",
@@ -75,7 +75,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:timing-duration:00005a3e:kdksbj:iyz62:1",
+          "type": "urn:gb-iish:property:timing-duration:00005a3e:kdksbj:iyz62:1",
           "description": {
             "en-US": "Burner timer time",
             "zh-CN": "灶头定时时间",
@@ -98,7 +98,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:dry-heating-alarm:00005a3d:kdksbj:iyz62:1",
+          "type": "urn:gb-iish:event:dry-heating-alarm:00005a3d:kdksbj:iyz62:1",
           "description": {
             "en-US": "Dry-boil alarm",
             "zh-CN": "干烧告警",
@@ -110,7 +110,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:kdksbj:iyz62:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:kdksbj:iyz62:1",
       "description": {
         "en-US": "Child lock",
         "zh-CN": "童锁",
@@ -119,7 +119,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:kdksbj:iyz62:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:kdksbj:iyz62:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",

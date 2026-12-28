@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:smart-toilet:00003149:gb:smart-toilet:1",
+  "type": "urn:gb-iish:device:smart-toilet:00003149:gb:smart-toilet:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Smart toilet",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:smart-toilet:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:smart-toilet:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:smart-toilet:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:smart-toilet:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:toilet:0000010b:gb:smart-toilet:1",
+      "type": "urn:gb-iish:service:toilet:0000010b:gb:smart-toilet:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:work-mode:00001901:gb:smart-toilet:1",
+          "type": "urn:gb-iish:property:work-mode:00001901:gb:smart-toilet:1",
           "description": {
             "en-US": "Work mode",
             "zh-CN": "工作模式",
@@ -111,7 +111,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:work-status:00001902:gb:smart-toilet:1",
+          "type": "urn:gb-iish:property:work-status:00001902:gb:smart-toilet:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -240,7 +240,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:water-temp-level:00001903:gb:smart-toilet:1",
+          "type": "urn:gb-iish:property:water-temp-level:00001903:gb:smart-toilet:1",
           "description": {
             "en-US": "Water temperature level",
             "zh-CN": "水温档位",
@@ -306,7 +306,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:seat-temp-level:00001904:gb:smart-toilet:1",
+          "type": "urn:gb-iish:property:seat-temp-level:00001904:gb:smart-toilet:1",
           "description": {
             "en-US": "Seat temperature level",
             "zh-CN": "座温档位",
@@ -372,7 +372,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:water-pressure-level:00001905:gb:smart-toilet:1",
+          "type": "urn:gb-iish:property:water-pressure-level:00001905:gb:smart-toilet:1",
           "description": {
             "en-US": "Nozzle water pressure level",
             "zh-CN": "喷嘴水压档位",
@@ -454,7 +454,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:nozzle-position:00001906:gb:smart-toilet:1",
+          "type": "urn:gb-iish:property:nozzle-position:00001906:gb:smart-toilet:1",
           "description": {
             "en-US": "Nozzle position",
             "zh-CN": "喷嘴位置",
@@ -512,7 +512,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:deodorization:00001907:gb:smart-toilet:1",
+          "type": "urn:gb-iish:property:deodorization:00001907:gb:smart-toilet:1",
           "description": {
             "en-US": "Deodorization function",
             "zh-CN": "除臭功能",
@@ -546,7 +546,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:moving-wash-status:00001908:gb:smart-toilet:1",
+          "type": "urn:gb-iish:property:moving-wash-status:00001908:gb:smart-toilet:1",
           "description": {
             "en-US": "Moving wash function",
             "zh-CN": "移动清洗功能",
@@ -580,7 +580,7 @@
         },
         {
           "iid": 9,
-          "type": "urn:gb-t-46456:property:seated-status:00001909:gb:smart-toilet:1",
+          "type": "urn:gb-iish:property:seated-status:00001909:gb:smart-toilet:1",
           "description": {
             "en-US": "Seated status",
             "zh-CN": "着座状态",
@@ -613,7 +613,7 @@
         },
         {
           "iid": 10,
-          "type": "urn:gb-t-46456:property:night-light-on-off:0000190a:gb:smart-toilet:1",
+          "type": "urn:gb-iish:property:night-light-on-off:0000190a:gb:smart-toilet:1",
           "description": {
             "en-US": "Night light function",
             "zh-CN": "夜灯功能",
@@ -647,7 +647,7 @@
         },
         {
           "iid": 11,
-          "type": "urn:gb-t-46456:property:foot-sensing-status:0000190b:gb:smart-toilet:1",
+          "type": "urn:gb-iish:property:foot-sensing-status:0000190b:gb:smart-toilet:1",
           "description": {
             "en-US": "Auto foot sensing function",
             "zh-CN": "自动脚感功能",
@@ -681,7 +681,7 @@
         },
         {
           "iid": 12,
-          "type": "urn:gb-t-46456:property:lid-off-flush-status:0000190c:gb:smart-toilet:1",
+          "type": "urn:gb-iish:property:lid-off-flush-status:0000190c:gb:smart-toilet:1",
           "description": {
             "en-US": "Closed-lid flush function",
             "zh-CN": "闭盖冲水功能",
@@ -715,7 +715,7 @@
         },
         {
           "iid": 13,
-          "type": "urn:gb-t-46456:property:dry-level:0000190d:gb:smart-toilet:1",
+          "type": "urn:gb-iish:property:dry-level:0000190d:gb:smart-toilet:1",
           "description": {
             "en-US": "Air temperature level",
             "zh-CN": "风温档位",
@@ -784,7 +784,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:seat-overheat-alarm:00001901:gb:smart-toilet:1",
+          "type": "urn:gb-iish:event:seat-overheat-alarm:00001901:gb:smart-toilet:1",
           "description": {
             "en-US": "Seat ring overheating",
             "zh-CN": "座圈超温",
@@ -795,7 +795,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:out-water-overheat-alarm:00001902:gb:smart-toilet:1",
+          "type": "urn:gb-iish:event:out-water-overheat-alarm:00001902:gb:smart-toilet:1",
           "description": {
             "en-US": "Outlet water over-temperature",
             "zh-CN": "出水超温",
@@ -806,7 +806,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:event:in-water-overheat-alarm:00001903:gb:smart-toilet:1",
+          "type": "urn:gb-iish:event:in-water-overheat-alarm:00001903:gb:smart-toilet:1",
           "description": {
             "en-US": "Inlet water overtemperature",
             "zh-CN": "进水超温",
@@ -817,7 +817,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:event:overheating-alarm:00001904:gb:smart-toilet:1",
+          "type": "urn:gb-iish:event:overheating-alarm:00001904:gb:smart-toilet:1",
           "description": {
             "en-US": "Water heating over-temperature",
             "zh-CN": "水加热超温",

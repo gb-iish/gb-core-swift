@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:air-source-heat-pump:00003249:cuoa:wy7hz:1",
+  "type": "urn:gb-iish:device:air-source-heat-pump:00003249:cuoa:wy7hz:1",
   "description": {
     "en-US": "Air-source heat pump",
     "zh-CN": "空气能热泵",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:cuoa:wy7hz:1",
+      "type": "urn:gb-iish:service:device-info:00000000:cuoa:wy7hz:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:cuoa:wy7hz:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:cuoa:wy7hz:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:cuoa:wy7hz:1",
+      "type": "urn:gb-iish:service:on-off:00000001:cuoa:wy7hz:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:cuoa:wy7hz:1",
+          "type": "urn:gb-iish:property:on:00000065:cuoa:wy7hz:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:air-source-heat-pump:0000020f:cuoa:wy7hz:1",
+      "type": "urn:gb-iish:service:air-source-heat-pump:0000020f:cuoa:wy7hz:1",
       "description": {
         "en-US": "Air-source heat pump",
         "zh-CN": "空气能热泵",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:current-temperature:00000068:cuoa:wy7hz:1",
+          "type": "urn:gb-iish:property:current-temperature:00000068:cuoa:wy7hz:1",
           "description": {
             "en-US": "Current temperature",
             "zh-CN": "当前温度",
@@ -110,7 +110,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:work-mode:0000206d:cuoa:wy7hz:1",
+          "type": "urn:gb-iish:property:work-mode:0000206d:cuoa:wy7hz:1",
           "description": {
             "en-US": "Work mode",
             "zh-CN": "工作模式",
@@ -143,7 +143,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:function-mode:0000206e:cuoa:wy7hz:1",
+          "type": "urn:gb-iish:property:function-mode:0000206e:cuoa:wy7hz:1",
           "description": {
             "en-US": "Function",
             "zh-CN": "功能",
@@ -192,7 +192,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:target-water-temperature:0000206f:cuoa:wy7hz:1",
+          "type": "urn:gb-iish:property:target-water-temperature:0000206f:cuoa:wy7hz:1",
           "description": {
             "en-US": "Set water temperature",
             "zh-CN": "设置水温",
@@ -214,7 +214,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:water-temperature:00002070:cuoa:wy7hz:1",
+          "type": "urn:gb-iish:property:water-temperature:00002070:cuoa:wy7hz:1",
           "description": {
             "en-US": "Current water temperature",
             "zh-CN": "当前水温",
@@ -235,7 +235,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:target-temperature:00002071:cuoa:wy7hz:1",
+          "type": "urn:gb-iish:property:target-temperature:00002071:cuoa:wy7hz:1",
           "description": {
             "en-US": "Set temperature",
             "zh-CN": "设置温度",

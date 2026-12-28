@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:electric-fan:00003243:crdjj:dz4ji:1",
+  "type": "urn:gb-iish:device:electric-fan:00003243:crdjj:dz4ji:1",
   "description": {
     "en-US": "Electric fan",
     "zh-CN": "电风扇",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:crdjj:dz4ji:1",
+      "type": "urn:gb-iish:service:device-info:00000000:crdjj:dz4ji:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:crdjj:dz4ji:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:crdjj:dz4ji:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:fan:0000020b:crdjj:dz4ji:1",
+      "type": "urn:gb-iish:service:fan:0000020b:crdjj:dz4ji:1",
       "description": {
         "en-US": "Fan",
         "zh-CN": "风扇",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:crdjj:dz4ji:1",
+          "type": "urn:gb-iish:property:on:00000065:crdjj:dz4ji:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -76,7 +76,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:fan-mode:00001fa5:crdjj:dz4ji:1",
+          "type": "urn:gb-iish:property:fan-mode:00001fa5:crdjj:dz4ji:1",
           "description": {
             "en-US": "Fan mode",
             "zh-CN": "风扇模式",
@@ -141,7 +141,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:wind-direction-vertical:00001fa7:crdjj:dz4ji:1",
+          "type": "urn:gb-iish:property:wind-direction-vertical:00001fa7:crdjj:dz4ji:1",
           "description": {
             "en-US": "Vertical swing",
             "zh-CN": "上下摆风",
@@ -174,7 +174,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:wind-direction-horizontal:00001fa8:crdjj:dz4ji:1",
+          "type": "urn:gb-iish:property:wind-direction-horizontal:00001fa8:crdjj:dz4ji:1",
           "description": {
             "en-US": "Horizontal swing",
             "zh-CN": "左右摆风",
@@ -207,7 +207,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:swing-angle-vertical:00001faa:crdjj:dz4ji:1",
+          "type": "urn:gb-iish:property:swing-angle-vertical:00001faa:crdjj:dz4ji:1",
           "description": {
             "en-US": "Vertical swing angle",
             "zh-CN": "上下摆风角度",
@@ -228,7 +228,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:swing-angle-horizontal:00001fa9:crdjj:dz4ji:1",
+          "type": "urn:gb-iish:property:swing-angle-horizontal:00001fa9:crdjj:dz4ji:1",
           "description": {
             "en-US": "Horizontal swing angle",
             "zh-CN": "左右摆风角度",
@@ -249,7 +249,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:wind-speed-value:00001d50:crdjj:dz4ji:1",
+          "type": "urn:gb-iish:property:wind-speed-value:00001d50:crdjj:dz4ji:1",
           "description": {
             "en-US": "Stepless airflow control",
             "zh-CN": "无级调风",
@@ -270,7 +270,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:wind-speed-level:00001fa6:crdjj:dz4ji:1",
+          "type": "urn:gb-iish:property:wind-speed-level:00001fa6:crdjj:dz4ji:1",
           "description": {
             "en-US": "Wind speed level",
             "zh-CN": "风速档位",
@@ -319,7 +319,7 @@
         },
         {
           "iid": 9,
-          "type": "urn:gb-t-46456:property:current-temperature:00000068:crdjj:dz4ji:1",
+          "type": "urn:gb-iish:property:current-temperature:00000068:crdjj:dz4ji:1",
           "description": {
             "en-US": "Current temperature",
             "zh-CN": "当前温度",
@@ -340,7 +340,7 @@
         },
         {
           "iid": 10,
-          "type": "urn:gb-t-46456:property:rotate-direction:00001fab:crdjj:dz4ji:1",
+          "type": "urn:gb-iish:property:rotate-direction:00001fab:crdjj:dz4ji:1",
           "description": {
             "en-US": "Rotation direction",
             "zh-CN": "转动方向",
@@ -377,7 +377,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:crdjj:dz4ji:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:crdjj:dz4ji:1",
       "description": {
         "en-US": "Child lock",
         "zh-CN": "童锁",
@@ -386,7 +386,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:crdjj:dz4ji:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:crdjj:dz4ji:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",
@@ -423,7 +423,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:notification:00000008:crdjj:dz4ji:1",
+      "type": "urn:gb-iish:service:notification:00000008:crdjj:dz4ji:1",
       "description": {
         "en-US": "Notification sound",
         "zh-CN": "提示音",
@@ -432,7 +432,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:warn-on-off:00000072:crdjj:dz4ji:1",
+          "type": "urn:gb-iish:property:warn-on-off:00000072:crdjj:dz4ji:1",
           "description": {
             "en-US": "Notification sound switch",
             "zh-CN": "提示音开关",
@@ -469,7 +469,7 @@
     },
     {
       "iid": 6,
-      "type": "urn:gb-t-46456:service:indicator-light:00000009:crdjj:dz4ji:1",
+      "type": "urn:gb-iish:service:indicator-light:00000009:crdjj:dz4ji:1",
       "description": {
         "en-US": "Indicator light",
         "zh-CN": "指示灯",
@@ -478,7 +478,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:indicator-light-on-off:00000071:crdjj:dz4ji:1",
+          "type": "urn:gb-iish:property:indicator-light-on-off:00000071:crdjj:dz4ji:1",
           "description": {
             "en-US": "Indicator light switch",
             "zh-CN": "指示灯开关",
@@ -515,7 +515,7 @@
     },
     {
       "iid": 7,
-      "type": "urn:gb-t-46456:service:fault-alert:00000211:crdjj:dz4ji:1",
+      "type": "urn:gb-iish:service:fault-alert:00000211:crdjj:dz4ji:1",
       "description": {
         "en-US": "Faults and alerts",
         "zh-CN": "故障与提醒",
@@ -524,7 +524,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00001fac:crdjj:dz4ji:1",
+          "type": "urn:gb-iish:property:err-list:00001fac:crdjj:dz4ji:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

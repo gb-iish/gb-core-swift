@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:indoor-electric-heater:00003530:gb:indoor-electric-heater:1",
+  "type": "urn:gb-iish:device:indoor-electric-heater:00003530:gb:indoor-electric-heater:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Household indoor electric heater",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:indoor-electric-heater:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:indoor-electric-heater:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:indoor-electric-heater:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:indoor-electric-heater:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:gb:indoor-electric-heater:1",
+      "type": "urn:gb-iish:service:on-off:00000001:gb:indoor-electric-heater:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gb:indoor-electric-heater:1",
+          "type": "urn:gb-iish:property:on:00000065:gb:indoor-electric-heater:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -92,7 +92,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:electric-heater:00000500:gb:indoor-electric-heater:1",
+      "type": "urn:gb-iish:service:electric-heater:00000500:gb:indoor-electric-heater:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -104,7 +104,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:0000319d:gb:indoor-electric-heater:1",
+          "type": "urn:gb-iish:property:operation-mode:0000319d:gb:indoor-electric-heater:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -170,7 +170,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:heating-level:0000319e:gb:indoor-electric-heater:1",
+          "type": "urn:gb-iish:property:heating-level:0000319e:gb:indoor-electric-heater:1",
           "description": {
             "en-US": "Heating level",
             "zh-CN": "取暖档位",
@@ -212,7 +212,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:target-temperature:0000319f:gb:indoor-electric-heater:1",
+          "type": "urn:gb-iish:property:target-temperature:0000319f:gb:indoor-electric-heater:1",
           "description": {
             "en-US": "Set temperature",
             "zh-CN": "设置温度",
@@ -240,7 +240,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:environment-data:00000006:gb:indoor-electric-heater:1",
+      "type": "urn:gb-iish:service:environment-data:00000006:gb:indoor-electric-heater:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -252,7 +252,7 @@
       "properties": [
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:current-temperature:00000068:gb:indoor-electric-heater:1",
+          "type": "urn:gb-iish:property:current-temperature:00000068:gb:indoor-electric-heater:1",
           "description": {
             "en-US": "Current temperature",
             "zh-CN": "当前温度",
@@ -279,7 +279,7 @@
     {
       "x-required": true,
       "iid": 5,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:gb:indoor-electric-heater:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:gb:indoor-electric-heater:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -291,7 +291,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:gb:indoor-electric-heater:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:gb:indoor-electric-heater:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",
@@ -330,7 +330,7 @@
     {
       "x-required": true,
       "iid": 6,
-      "type": "urn:gb-t-46456:service:screen-display:00000007:gb:indoor-electric-heater:1",
+      "type": "urn:gb-iish:service:screen-display:00000007:gb:indoor-electric-heater:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -342,7 +342,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:screen-display-status:00001d53:gb:indoor-electric-heater:1",
+          "type": "urn:gb-iish:property:screen-display-status:00001d53:gb:indoor-electric-heater:1",
           "description": {
             "en-US": "Screen display function",
             "zh-CN": "屏显功能",
@@ -381,7 +381,7 @@
     {
       "x-required": true,
       "iid": 7,
-      "type": "urn:gb-t-46456:service:remote-control:00000003:gb:indoor-electric-heater:1",
+      "type": "urn:gb-iish:service:remote-control:00000003:gb:indoor-electric-heater:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -393,7 +393,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:remote-control:00000066:gb:indoor-electric-heater:1",
+          "type": "urn:gb-iish:property:remote-control:00000066:gb:indoor-electric-heater:1",
           "description": {
             "en-US": "Remote control authorization",
             "zh-CN": "远程控制授权",
@@ -431,7 +431,7 @@
     {
       "x-required": true,
       "iid": 8,
-      "type": "urn:gb-t-46456:service:fault-alert:00000504:gb:indoor-electric-heater:1",
+      "type": "urn:gb-iish:service:fault-alert:00000504:gb:indoor-electric-heater:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -443,7 +443,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:000031a0:gb:indoor-electric-heater:1",
+          "type": "urn:gb-iish:property:err-list:000031a0:gb:indoor-electric-heater:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

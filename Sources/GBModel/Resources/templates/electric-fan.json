@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:electric-fan:00003243:gb:electric-fan:1",
+  "type": "urn:gb-iish:device:electric-fan:00003243:gb:electric-fan:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Electric fan",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:electric-fan:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:electric-fan:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:electric-fan:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:electric-fan:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:fan:0000020b:gb:electric-fan:1",
+      "type": "urn:gb-iish:service:fan:0000020b:gb:electric-fan:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gb:electric-fan:1",
+          "type": "urn:gb-iish:property:on:00000065:gb:electric-fan:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -87,7 +87,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:fan-mode:00001fa5:gb:electric-fan:1",
+          "type": "urn:gb-iish:property:fan-mode:00001fa5:gb:electric-fan:1",
           "description": {
             "en-US": "Fan mode",
             "zh-CN": "风扇模式",
@@ -153,7 +153,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:wind-direction-vertical:00001fa7:gb:electric-fan:1",
+          "type": "urn:gb-iish:property:wind-direction-vertical:00001fa7:gb:electric-fan:1",
           "description": {
             "en-US": "Vertical swing",
             "zh-CN": "上下摆风",
@@ -187,7 +187,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:wind-direction-horizontal:00001fa8:gb:electric-fan:1",
+          "type": "urn:gb-iish:property:wind-direction-horizontal:00001fa8:gb:electric-fan:1",
           "description": {
             "en-US": "Horizontal swing",
             "zh-CN": "左右摆风",
@@ -221,7 +221,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:swing-angle-vertical:00001faa:gb:electric-fan:1",
+          "type": "urn:gb-iish:property:swing-angle-vertical:00001faa:gb:electric-fan:1",
           "description": {
             "en-US": "Vertical swing angle",
             "zh-CN": "上下摆风角度",
@@ -243,7 +243,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:swing-angle-horizontal:00001fa9:gb:electric-fan:1",
+          "type": "urn:gb-iish:property:swing-angle-horizontal:00001fa9:gb:electric-fan:1",
           "description": {
             "en-US": "Horizontal swing angle",
             "zh-CN": "左右摆风角度",
@@ -265,7 +265,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:wind-speed-value:00001d50:gb:electric-fan:1",
+          "type": "urn:gb-iish:property:wind-speed-value:00001d50:gb:electric-fan:1",
           "description": {
             "en-US": "Stepless airflow control",
             "zh-CN": "无级调风",
@@ -287,7 +287,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:wind-speed-level:00001fa6:gb:electric-fan:1",
+          "type": "urn:gb-iish:property:wind-speed-level:00001fa6:gb:electric-fan:1",
           "description": {
             "en-US": "Wind speed level",
             "zh-CN": "风速档位",
@@ -337,7 +337,7 @@
         },
         {
           "iid": 9,
-          "type": "urn:gb-t-46456:property:current-temperature:00000068:gb:electric-fan:1",
+          "type": "urn:gb-iish:property:current-temperature:00000068:gb:electric-fan:1",
           "description": {
             "en-US": "Current temperature",
             "zh-CN": "当前温度",
@@ -359,7 +359,7 @@
         },
         {
           "iid": 10,
-          "type": "urn:gb-t-46456:property:rotate-direction:00001fab:gb:electric-fan:1",
+          "type": "urn:gb-iish:property:rotate-direction:00001fab:gb:electric-fan:1",
           "description": {
             "en-US": "Rotation direction",
             "zh-CN": "转动方向",
@@ -398,7 +398,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:gb:electric-fan:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:gb:electric-fan:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -410,7 +410,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:gb:electric-fan:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:gb:electric-fan:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",
@@ -449,7 +449,7 @@
     {
       "x-required": true,
       "iid": 5,
-      "type": "urn:gb-t-46456:service:notification:00000008:gb:electric-fan:1",
+      "type": "urn:gb-iish:service:notification:00000008:gb:electric-fan:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -461,7 +461,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:warn-on-off:00000072:gb:electric-fan:1",
+          "type": "urn:gb-iish:property:warn-on-off:00000072:gb:electric-fan:1",
           "description": {
             "en-US": "Notification sound switch",
             "zh-CN": "提示音开关",
@@ -500,7 +500,7 @@
     {
       "x-required": true,
       "iid": 6,
-      "type": "urn:gb-t-46456:service:indicator-light:00000009:gb:electric-fan:1",
+      "type": "urn:gb-iish:service:indicator-light:00000009:gb:electric-fan:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -512,7 +512,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:indicator-light-on-off:00000071:gb:electric-fan:1",
+          "type": "urn:gb-iish:property:indicator-light-on-off:00000071:gb:electric-fan:1",
           "description": {
             "en-US": "Indicator light switch",
             "zh-CN": "指示灯开关",
@@ -551,7 +551,7 @@
     {
       "x-required": true,
       "iid": 7,
-      "type": "urn:gb-t-46456:service:fault-alert:00000211:gb:electric-fan:1",
+      "type": "urn:gb-iish:service:fault-alert:00000211:gb:electric-fan:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -563,7 +563,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00001fac:gb:electric-fan:1",
+          "type": "urn:gb-iish:property:err-list:00001fac:gb:electric-fan:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

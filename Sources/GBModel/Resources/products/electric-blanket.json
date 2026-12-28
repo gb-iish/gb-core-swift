@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:electric-blanket:00003536:ygpj:yrlgr:1",
+  "type": "urn:gb-iish:device:electric-blanket:00003536:ygpj:yrlgr:1",
   "description": {
     "en-US": "Electric blanket (pad)",
     "zh-CN": "电热毯（垫）",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:ygpj:yrlgr:1",
+      "type": "urn:gb-iish:service:device-info:00000000:ygpj:yrlgr:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:ygpj:yrlgr:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:ygpj:yrlgr:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:ygpj:yrlgr:1",
+      "type": "urn:gb-iish:service:on-off:00000001:ygpj:yrlgr:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:ygpj:yrlgr:1",
+          "type": "urn:gb-iish:property:on:00000065:ygpj:yrlgr:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:electric-blanket:00000503:ygpj:yrlgr:1",
+      "type": "urn:gb-iish:service:electric-blanket:00000503:ygpj:yrlgr:1",
       "description": {
         "en-US": "Electric blanket",
         "zh-CN": "电热毯",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:target-temperature:000032c9:ygpj:yrlgr:1",
+          "type": "urn:gb-iish:property:target-temperature:000032c9:ygpj:yrlgr:1",
           "description": {
             "en-US": "Set temperature",
             "zh-CN": "设置温度",
@@ -115,7 +115,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:ygpj:yrlgr:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:ygpj:yrlgr:1",
       "description": {
         "en-US": "Child lock",
         "zh-CN": "童锁",
@@ -124,7 +124,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:ygpj:yrlgr:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:ygpj:yrlgr:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",

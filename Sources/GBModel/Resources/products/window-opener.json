@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:window-opener:00003834:kcwe:tzbz4:1",
+  "type": "urn:gb-iish:device:window-opener:00003834:kcwe:tzbz4:1",
   "description": {
     "en-US": "Gate, rolling shutter, and window drive device",
     "zh-CN": "闸门、卷帘门、窗驱动装置",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:kcwe:tzbz4:1",
+      "type": "urn:gb-iish:service:device-info:00000000:kcwe:tzbz4:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:kcwe:tzbz4:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:kcwe:tzbz4:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:kcwe:tzbz4:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:kcwe:tzbz4:1",
       "description": {
         "en-US": "Child lock",
         "zh-CN": "童锁",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:kcwe:tzbz4:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:kcwe:tzbz4:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:window-opener:00000702:kcwe:tzbz4:1",
+      "type": "urn:gb-iish:service:window-opener:00000702:kcwe:tzbz4:1",
       "description": {
         "en-US": "Window opener",
         "zh-CN": "推窗器",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:current-position:00003973:kcwe:tzbz4:1",
+          "type": "urn:gb-iish:property:current-position:00003973:kcwe:tzbz4:1",
           "description": {
             "en-US": "Current position<br>(Note: 0 means fully closed,<br>100 means fully open)",
             "zh-CN": "当前位置<br>(注:0对应全关闭，<br>100对应全打开)",
@@ -109,7 +109,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:target-position:00003974:kcwe:tzbz4:1",
+          "type": "urn:gb-iish:property:target-position:00003974:kcwe:tzbz4:1",
           "description": {
             "en-US": "Set position<br>(Note: 0 means fully closed, <br>100 means fully open)",
             "zh-CN": "设置位置<br>(注:0对应全关闭，<br>100对应全打开)",
@@ -130,7 +130,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:work-status:0000396d:kcwe:tzbz4:1",
+          "type": "urn:gb-iish:property:work-status:0000396d:kcwe:tzbz4:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -170,7 +170,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:move-speed:000039d2:kcwe:tzbz4:1",
+          "type": "urn:gb-iish:property:move-speed:000039d2:kcwe:tzbz4:1",
           "description": {
             "en-US": "Speed level",
             "zh-CN": "速度档位",
@@ -211,7 +211,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:travel-time:000039d4:kcwe:tzbz4:1",
+          "type": "urn:gb-iish:property:travel-time:000039d4:kcwe:tzbz4:1",
           "description": {
             "en-US": "Total run time",
             "zh-CN": "全程运行时间",
@@ -231,7 +231,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:open-direction:000039d5:kcwe:tzbz4:1",
+          "type": "urn:gb-iish:property:open-direction:000039d5:kcwe:tzbz4:1",
           "description": {
             "en-US": "Open-window mode",
             "zh-CN": "开窗模式",
@@ -264,7 +264,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:operation-mode:000039d3:kcwe:tzbz4:1",
+          "type": "urn:gb-iish:property:operation-mode:000039d3:kcwe:tzbz4:1",
           "description": {
             "en-US": "Operating mode",
             "zh-CN": "操作模式",
@@ -301,7 +301,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:battery:00000005:kcwe:tzbz4:1",
+      "type": "urn:gb-iish:service:battery:00000005:kcwe:tzbz4:1",
       "description": {
         "en-US": "Battery",
         "zh-CN": "电池",
@@ -310,7 +310,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:kcwe:tzbz4:1",
+          "type": "urn:gb-iish:property:battery:0000006a:kcwe:tzbz4:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",
@@ -330,7 +330,7 @@
         },
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:charging-status:0000006b:kcwe:tzbz4:1",
+          "type": "urn:gb-iish:property:charging-status:0000006b:kcwe:tzbz4:1",
           "description": {
             "en-US": "Battery charging status",
             "zh-CN": "电池充电状态",

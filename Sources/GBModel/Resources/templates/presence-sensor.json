@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:presence-sensor:00005336:gb:presence-sensor:1",
+  "type": "urn:gb-iish:device:presence-sensor:00005336:gb:presence-sensor:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Human presence sensor, microwave intrusion detector",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:presence-sensor:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:presence-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:presence-sensor:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:presence-sensor:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:presence-sensor:00000e03:gb:presence-sensor:1",
+      "type": "urn:gb-iish:service:presence-sensor:00000e03:gb:presence-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:presence-status:000062d5:gb:presence-sensor:1",
+          "type": "urn:gb-iish:property:presence-status:000062d5:gb:presence-sensor:1",
           "description": {
             "en-US": "Human presence status",
             "zh-CN": "人体存在状态",
@@ -86,7 +86,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:unoccupied-duration:000062d6:gb:presence-sensor:1",
+          "type": "urn:gb-iish:property:unoccupied-duration:000062d6:gb:presence-sensor:1",
           "description": {
             "en-US": "No-occupancy detection duration",
             "zh-CN": "无人判定时长",
@@ -108,7 +108,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:detect-distance:000062d7:gb:presence-sensor:1",
+          "type": "urn:gb-iish:property:detect-distance:000062d7:gb:presence-sensor:1",
           "description": {
             "en-US": "Detection distance",
             "zh-CN": "检测距离",
@@ -134,7 +134,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:presence-changed:000062d5:gb:presence-sensor:1",
+          "type": "urn:gb-iish:event:presence-changed:000062d5:gb:presence-sensor:1",
           "description": {
             "en-US": "Personnel status change",
             "zh-CN": "人员状态变化",
@@ -143,7 +143,7 @@
           "x-required": true,
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:presence-status:000062d5:gb:presence-sensor:1",
+              "type": "urn:gb-iish:property:presence-status:000062d5:gb:presence-sensor:1",
               "repeat": [
                 1,
                 1
@@ -156,7 +156,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:battery:00000005:gb:presence-sensor:1",
+      "type": "urn:gb-iish:service:battery:00000005:gb:presence-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -168,7 +168,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:gb:presence-sensor:1",
+          "type": "urn:gb-iish:property:battery:0000006a:gb:presence-sensor:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",
@@ -194,7 +194,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:indicator-light:00000009:gb:presence-sensor:1",
+      "type": "urn:gb-iish:service:indicator-light:00000009:gb:presence-sensor:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -206,7 +206,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:indicator-light-on-off:00000071:gb:presence-sensor:1",
+          "type": "urn:gb-iish:property:indicator-light-on-off:00000071:gb:presence-sensor:1",
           "description": {
             "en-US": "Indicator light switch",
             "zh-CN": "指示灯开关",

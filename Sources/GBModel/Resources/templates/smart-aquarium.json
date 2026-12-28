@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:smart-aquarium:00003938:gb:smart-aquarium:1",
+  "type": "urn:gb-iish:device:smart-aquarium:00003938:gb:smart-aquarium:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Smart fish tank",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:smart-aquarium:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:smart-aquarium:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:smart-aquarium:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:gb:smart-aquarium:1",
+      "type": "urn:gb-iish:service:on-off:00000001:gb:smart-aquarium:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:property:on:00000065:gb:smart-aquarium:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -92,7 +92,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:aquarium-water:00000805:gb:smart-aquarium:1",
+      "type": "urn:gb-iish:service:aquarium-water:00000805:gb:smart-aquarium:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -104,7 +104,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:water-temperature:00002070:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:property:water-temperature:00002070:gb:smart-aquarium:1",
           "description": {
             "en-US": "Current water temperature",
             "zh-CN": "当前水温",
@@ -131,7 +131,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:water-pump:00000806:gb:smart-aquarium:1",
+      "type": "urn:gb-iish:service:water-pump:00000806:gb:smart-aquarium:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -143,7 +143,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:pump-switch:00003cf2:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:property:pump-switch:00003cf2:gb:smart-aquarium:1",
           "description": {
             "en-US": "Water pump switch",
             "zh-CN": "水泵开关",
@@ -177,7 +177,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:pump-status:00003cf3:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:property:pump-status:00003cf3:gb:smart-aquarium:1",
           "description": {
             "en-US": "Water pump running status",
             "zh-CN": "水泵运行状态",
@@ -247,7 +247,7 @@
     {
       "x-required": true,
       "iid": 5,
-      "type": "urn:gb-t-46456:service:lighting:00000004:gb:smart-aquarium:1",
+      "type": "urn:gb-iish:service:lighting:00000004:gb:smart-aquarium:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -259,7 +259,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:light-on-off:0000006e:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:property:light-on-off:0000006e:gb:smart-aquarium:1",
           "description": {
             "en-US": "Lighting switch",
             "zh-CN": "照明开关",
@@ -293,7 +293,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:brightness:0000006f:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:property:brightness:0000006f:gb:smart-aquarium:1",
           "description": {
             "en-US": "Lighting brightness",
             "zh-CN": "照明亮度",
@@ -315,7 +315,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:light-mode:00003cf1:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:property:light-mode:00003cf1:gb:smart-aquarium:1",
           "description": {
             "en-US": "Light mode",
             "zh-CN": "灯光模式",
@@ -391,7 +391,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:light-mode-switch:00003cf1:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:action:light-mode-switch:00003cf1:gb:smart-aquarium:1",
           "description": {
             "en-US": "Switch light mode",
             "zh-CN": "切换灯光模式",
@@ -407,7 +407,7 @@
     {
       "x-required": true,
       "iid": 6,
-      "type": "urn:gb-t-46456:service:feeding:00000807:gb:smart-aquarium:1",
+      "type": "urn:gb-iish:service:feeding:00000807:gb:smart-aquarium:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -419,7 +419,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:feed-source:00003cf5:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:property:feed-source:00003cf5:gb:smart-aquarium:1",
           "description": {
             "en-US": "Feeding command source",
             "zh-CN": "喂食指令来源",
@@ -469,7 +469,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:feed-portions:00003cf6:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:property:feed-portions:00003cf6:gb:smart-aquarium:1",
           "description": {
             "en-US": "Feeding portions",
             "zh-CN": "喂食份数",
@@ -490,7 +490,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:feeder-status:00003cf7:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:property:feeder-status:00003cf7:gb:smart-aquarium:1",
           "description": {
             "en-US": "Feeder status",
             "zh-CN": "喂食器状态",
@@ -539,7 +539,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:feed-success-portions:00003cf8:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:property:feed-success-portions:00003cf8:gb:smart-aquarium:1",
           "description": {
             "en-US": "Successful feeding portions",
             "zh-CN": "成功喂食份数",
@@ -559,7 +559,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:total-feed-portions:00003cf9:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:property:total-feed-portions:00003cf9:gb:smart-aquarium:1",
           "description": {
             "en-US": "Cumulative feeding portions",
             "zh-CN": "累计喂食份数",
@@ -579,7 +579,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:feed-timestamp:00003cfa:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:property:feed-timestamp:00003cfa:gb:smart-aquarium:1",
           "description": {
             "en-US": "Feeding timestamp",
             "zh-CN": "喂食时间戳",
@@ -599,7 +599,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:feed-error-code:00003cfb:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:property:feed-error-code:00003cfb:gb:smart-aquarium:1",
           "description": {
             "en-US": "Feeding error code",
             "zh-CN": "喂食错误码",
@@ -656,7 +656,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:light-mode:00003cf1:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:property:light-mode:00003cf1:gb:smart-aquarium:1",
           "description": {
             "en-US": "Light mode",
             "zh-CN": "灯光模式",
@@ -732,7 +732,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:feed-now:00003cf2:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:action:feed-now:00003cf2:gb:smart-aquarium:1",
           "description": {
             "en-US": "Feed now",
             "zh-CN": "立即喂食",
@@ -741,14 +741,14 @@
           "x-required": true,
           "in": [
             {
-              "type": "urn:gb-t-46456:property:feed-source:00003cf5:gb:smart-aquarium:1",
+              "type": "urn:gb-iish:property:feed-source:00003cf5:gb:smart-aquarium:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:feed-portions:00003cf6:gb:smart-aquarium:1",
+              "type": "urn:gb-iish:property:feed-portions:00003cf6:gb:smart-aquarium:1",
               "repeat": [
                 1,
                 1
@@ -761,7 +761,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:feed-record:00003cf1:gb:smart-aquarium:1",
+          "type": "urn:gb-iish:event:feed-record:00003cf1:gb:smart-aquarium:1",
           "description": {
             "en-US": "Feeding record",
             "zh-CN": "喂食记录",
@@ -770,42 +770,42 @@
           "x-required": true,
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:feed-error-code:00003cfb:gb:smart-aquarium:1",
+              "type": "urn:gb-iish:property:feed-error-code:00003cfb:gb:smart-aquarium:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:light-mode:00003cf1:gb:smart-aquarium:1",
+              "type": "urn:gb-iish:property:light-mode:00003cf1:gb:smart-aquarium:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:feed-source:00003cf5:gb:smart-aquarium:1",
+              "type": "urn:gb-iish:property:feed-source:00003cf5:gb:smart-aquarium:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:feed-portions:00003cf6:gb:smart-aquarium:1",
+              "type": "urn:gb-iish:property:feed-portions:00003cf6:gb:smart-aquarium:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:feed-success-portions:00003cf8:gb:smart-aquarium:1",
+              "type": "urn:gb-iish:property:feed-success-portions:00003cf8:gb:smart-aquarium:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:total-feed-portions:00003cf9:gb:smart-aquarium:1",
+              "type": "urn:gb-iish:property:total-feed-portions:00003cf9:gb:smart-aquarium:1",
               "repeat": [
                 1,
                 1

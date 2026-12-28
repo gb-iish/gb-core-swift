@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:ice-maker:00003041:gb:ice-maker:1",
+  "type": "urn:gb-iish:device:ice-maker:00003041:gb:ice-maker:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Ice maker",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:ice-maker:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:ice-maker:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:ice-maker:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:ice-maker:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:ice-maker:0000040c:gb:ice-maker:1",
+      "type": "urn:gb-iish:service:ice-maker:0000040c:gb:ice-maker:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:ice-size:00001451:gb:ice-maker:1",
+          "type": "urn:gb-iish:property:ice-size:00001451:gb:ice-maker:1",
           "description": {
             "en-US": "Ice cube size",
             "zh-CN": "制冰尺寸",
@@ -87,7 +87,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:work-status:00001452:gb:ice-maker:1",
+          "type": "urn:gb-iish:property:work-status:00001452:gb:ice-maker:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -120,7 +120,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:ice-maker-status:00001453:gb:ice-maker:1",
+          "type": "urn:gb-iish:property:ice-maker-status:00001453:gb:ice-maker:1",
           "description": {
             "en-US": "Ice maker status",
             "zh-CN": "制冰机状态",

@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:dimming-lighting:00000000:htmojz:pi2g:1",
+  "type": "urn:gb-iish:device:dimming-lighting:00000000:htmojz:pi2g:1",
   "description": {
     "en-US": "Dimmable lighting product",
     "zh-CN": "调光照明产品",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:htmojz:pi2g:1",
+      "type": "urn:gb-iish:service:device-info:00000000:htmojz:pi2g:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:htmojz:pi2g:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:htmojz:pi2g:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:dimmer-light:000007d1:htmojz:pi2g:1",
+      "type": "urn:gb-iish:service:dimmer-light:000007d1:htmojz:pi2g:1",
       "description": {
         "en-US": "Dimmable light",
         "zh-CN": "调光灯具",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:light-on-off:0000006e:htmojz:pi2g:1",
+          "type": "urn:gb-iish:property:light-on-off:0000006e:htmojz:pi2g:1",
           "description": {
             "en-US": "Lighting switch",
             "zh-CN": "照明开关",
@@ -76,7 +76,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:brightness:0000006f:htmojz:pi2g:1",
+          "type": "urn:gb-iish:property:brightness:0000006f:htmojz:pi2g:1",
           "description": {
             "en-US": "Lighting brightness",
             "zh-CN": "照明亮度",
@@ -97,7 +97,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:light-on-gradient-time:00004a3a:htmojz:pi2g:1",
+          "type": "urn:gb-iish:property:light-on-gradient-time:00004a3a:htmojz:pi2g:1",
           "description": {
             "en-US": "Light-on fade-in duration",
             "zh-CN": "开灯渐亮时长",
@@ -119,7 +119,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:light-off-gradient-time:00004a3b:htmojz:pi2g:1",
+          "type": "urn:gb-iish:property:light-off-gradient-time:00004a3b:htmojz:pi2g:1",
           "description": {
             "en-US": "Light fade-out duration",
             "zh-CN": "关灯渐灭时长",
@@ -141,7 +141,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:trans-time:00000070:htmojz:pi2g:1",
+          "type": "urn:gb-iish:property:trans-time:00000070:htmojz:pi2g:1",
           "description": {
             "en-US": "Fade duration",
             "zh-CN": "渐变时长",
@@ -163,7 +163,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:default-power-on-status:00004a42:htmojz:pi2g:1",
+          "type": "urn:gb-iish:property:default-power-on-status:00004a42:htmojz:pi2g:1",
           "description": {
             "en-US": "Default power-on state",
             "zh-CN": "默认上电状态",
@@ -204,7 +204,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:wall-switch-enabled:00004a43:htmojz:pi2g:1",
+          "type": "urn:gb-iish:property:wall-switch-enabled:00004a43:htmojz:pi2g:1",
           "description": {
             "en-US": "Wall switch toggle mode enable",
             "zh-CN": "墙壁开关切换模式使能",
@@ -239,7 +239,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:toggle:00000068:htmojz:pi2g:1",
+          "type": "urn:gb-iish:action:toggle:00000068:htmojz:pi2g:1",
           "description": {
             "en-US": "On-off state toggle",
             "zh-CN": "开关状态切换",
@@ -250,7 +250,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:dev-identify:00004a39:htmojz:pi2g:1",
+          "type": "urn:gb-iish:action:dev-identify:00004a39:htmojz:pi2g:1",
           "description": {
             "en-US": "Device identification",
             "zh-CN": "设备识别",
@@ -264,7 +264,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:fault-alert:000007d7:htmojz:pi2g:1",
+      "type": "urn:gb-iish:service:fault-alert:000007d7:htmojz:pi2g:1",
       "description": {
         "en-US": "Faults and alerts",
         "zh-CN": "故障与提醒",
@@ -273,7 +273,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00004a46:htmojz:pi2g:1",
+          "type": "urn:gb-iish:property:err-list:00004a46:htmojz:pi2g:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:range-hood:00003343:gb:range-hood:1",
+  "type": "urn:gb-iish:device:range-hood:00003343:gb:range-hood:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Range hood",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:range-hood:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:range-hood:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:range-hood:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:range-hood:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:gb:range-hood:1",
+      "type": "urn:gb-iish:service:on-off:00000001:gb:range-hood:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gb:range-hood:1",
+          "type": "urn:gb-iish:property:on:00000065:gb:range-hood:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -92,7 +92,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:range-hood:00000305:gb:range-hood:1",
+      "type": "urn:gb-iish:service:range-hood:00000305:gb:range-hood:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -104,7 +104,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:work-status:00002581:gb:range-hood:1",
+          "type": "urn:gb-iish:property:work-status:00002581:gb:range-hood:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -153,7 +153,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:gesture-ctr-status:00002583:gb:range-hood:1",
+          "type": "urn:gb-iish:property:gesture-ctr-status:00002583:gb:range-hood:1",
           "description": {
             "en-US": "Gesture control function",
             "zh-CN": "手势控制功能",
@@ -187,7 +187,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:delay-status:00002584:gb:range-hood:1",
+          "type": "urn:gb-iish:property:delay-status:00002584:gb:range-hood:1",
           "description": {
             "en-US": "Delayed power-off function",
             "zh-CN": "延时关机功能",
@@ -221,7 +221,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:delay-time:00002585:gb:range-hood:1",
+          "type": "urn:gb-iish:property:delay-time:00002585:gb:range-hood:1",
           "description": {
             "en-US": "Delayed power-off time",
             "zh-CN": "延时关机时间",
@@ -248,7 +248,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:wind-speed:00000306:gb:range-hood:1",
+      "type": "urn:gb-iish:service:wind-speed:00000306:gb:range-hood:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -260,7 +260,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:wind-speed:00002582:gb:range-hood:1",
+          "type": "urn:gb-iish:property:wind-speed:00002582:gb:range-hood:1",
           "description": {
             "en-US": "Wind speed level",
             "zh-CN": "风速档位",
@@ -315,7 +315,7 @@
     {
       "x-required": true,
       "iid": 5,
-      "type": "urn:gb-t-46456:service:lighting:00000004:gb:range-hood:1",
+      "type": "urn:gb-iish:service:lighting:00000004:gb:range-hood:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -327,7 +327,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:light-on-off:0000006e:gb:range-hood:1",
+          "type": "urn:gb-iish:property:light-on-off:0000006e:gb:range-hood:1",
           "description": {
             "en-US": "Lighting switch",
             "zh-CN": "照明开关",
@@ -366,7 +366,7 @@
     {
       "x-required": true,
       "iid": 6,
-      "type": "urn:gb-t-46456:service:range-hood-stove-linkage:00000307:gb:range-hood:1",
+      "type": "urn:gb-iish:service:range-hood-stove-linkage:00000307:gb:range-hood:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -378,7 +378,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:rs-linkage-switch:00002586:gb:range-hood:1",
+          "type": "urn:gb-iish:property:rs-linkage-switch:00002586:gb:range-hood:1",
           "description": {
             "en-US": "Cooker hood-stove linkage function switch",
             "zh-CN": "烟灶联动功能开关",
@@ -412,7 +412,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:rs-linkage-status:00002587:gb:range-hood:1",
+          "type": "urn:gb-iish:property:rs-linkage-status:00002587:gb:range-hood:1",
           "description": {
             "en-US": "Cooker hood-stove linkage binding status",
             "zh-CN": "烟灶联动绑定状态",

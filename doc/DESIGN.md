@@ -27,7 +27,7 @@ GBInspectorKit
 
 ## 配网二维码（`GBPairing`）
 
-- `GBDeviceQRCode` 按附录 E.1 表 E.1 编码：`gb=<base64url(表 E.1 载荷)>&m=<可选 v1. 厂商扩展>`（也支持 HTTPS fragment 封装）。表 E.1 携带 Version/Capability/RFU 头部、VendorID、BrandID、ProductInfoQueryID、DescriptionCode、11 位 E.1.7 静态口令、可选 Manu 与小端 CRC16/IH。能力位 2（scan product QR）与 5（static passcode）必须置位，口令来源固定 `0x03 scanProductQR`，No-OOB 禁止携带。`parse(_:)` 仍兼容旧版 `gb://?...` 与 `gb-t-46456://add?v=1|2`，`encodedString()` 始终输出 E.1。实现约定、厂商扩展 `m` 布局与校验规则详见 `doc/PAIRING_QR.md`。
+- `GBDeviceQRCode` 按附录 E.1 表 E.1 编码：`gb=<base64url(表 E.1 载荷)>&m=<可选 v1. 厂商扩展>`（也支持 HTTPS fragment 封装）。表 E.1 携带 Version/Capability/RFU 头部、VendorID、BrandID、ProductInfoQueryID、DescriptionCode、11 位 E.1.7 静态口令、可选 Manu 与小端 CRC16/IH。能力位 2（scan product QR）与 5（static passcode）必须置位，口令来源固定 `0x03 scanProductQR`，No-OOB 禁止携带。`parse(_:)` 仍兼容旧版 `gb://?...` 精简格式，不再支持 `gb-t-46456://` 方案；`encodedString()` 始终输出 E.1。实现约定、厂商扩展 `m` 布局与校验规则详见 `doc/PAIRING_QR.md`。
 - 模拟器在设备启动后以实际监听端口、LAN 地址与当前配置生成并展示二维码（纠错等级 Q、4 模块静区），持久化加载时迁移旧记录的能力位与 E.1.7 静态口令；iPhone 调试器用 `AVCaptureMetadataOutput` 扫描二维码后调用 `GBDeviceQRCode.parse(_:)` 得到连接目标、E.1 元数据与关联口令/来源。
 - 口令来源选择（`preferredPasscodeSource(for:)`）与设备端 `GBDeviceServer` 口令解析规则保持一致；No-OOB 不携带二维码。
 - E.1.7 口令校验在 `GBCodec/GBManualPasscode`；表 E.1 二进制、base64url 与 `m` 厂商扩展在 `GBPairing/GBAppendixE1QRCode`；编解码只依赖 Foundation，不依赖 UI/系统扫码框架，可跨 macOS / iOS 复用。
@@ -46,7 +46,7 @@ GBInspectorKit
 关键设计点：
 
 - **多语言描述**：`LocalizedText` 仅支持 `en-US` / `zh-CN` / `zh-TW`，解码兼容旧版纯字符串；界面语言与物模型描述分离，切换界面语言不影响协议。
-- **URN 命名空间**：所有规范、模板、产品定义使用 `gb-t-46456` 命名空间。
+- **URN 命名空间**：所有规范、模板、产品定义使用 `gb-iish` 命名空间。
 - **设备类型码**：`GBDeviceTypeInfo` 从 URN 的 8 位十六进制类型码低 4 位解析 CategoryID（两个 ASCII 字符，如 `5730` → `W0`），并据此推导 CategoryCode、modelID、默认类别。
 - **属性值格式**：`GBFormat` 覆盖 bool、uint8/16/32、int8/16/32、bitmask8/16、string、uint8[]、scaled16/32；`GBValueCodec` 负责线上编码。`scaled16/32` 线上格式为 `scale 字节 MSB + int16/int32 LE`，模板 `scale` 是系数（0.1 表示 1 位小数），运行时 `displayValue = raw × scaleCoefficient`，约束范围与 value-list 针对原始整数。
 - **属性校验**：写入先按格式校验（整数范围、字符串 max-length），再按声明约束校验（value-list 或 value-range + step，bitmask 按已定义位集合校验）；失败映射为业务反馈码 2/10。

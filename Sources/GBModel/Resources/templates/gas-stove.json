@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:gas-stove:00004f38:gb:gas-stove:1",
+  "type": "urn:gb-iish:device:gas-stove:00004f38:gb:gas-stove:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Gas stove",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:gas-stove:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:gas-stove:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:gas-stove:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:gas-stove:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:gas-stove:00000308:gb:gas-stove:1",
+      "type": "urn:gb-iish:service:gas-stove:00000308:gb:gas-stove:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:ignition-status:00005a3d:gb:gas-stove:1",
+          "type": "urn:gb-iish:property:ignition-status:00005a3d:gb:gas-stove:1",
           "description": {
             "en-US": "Burner operating status",
             "zh-CN": "灶头工作状态",
@@ -86,7 +86,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:timing-duration:00005a3e:gb:gas-stove:1",
+          "type": "urn:gb-iish:property:timing-duration:00005a3e:gb:gas-stove:1",
           "description": {
             "en-US": "Burner timer time",
             "zh-CN": "灶头定时时间",
@@ -110,7 +110,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:dry-heating-alarm:00005a3d:gb:gas-stove:1",
+          "type": "urn:gb-iish:event:dry-heating-alarm:00005a3d:gb:gas-stove:1",
           "description": {
             "en-US": "Dry-boil alarm",
             "zh-CN": "干烧告警",
@@ -124,7 +124,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:gb:gas-stove:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:gb:gas-stove:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -136,7 +136,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:gb:gas-stove:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:gb:gas-stove:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",

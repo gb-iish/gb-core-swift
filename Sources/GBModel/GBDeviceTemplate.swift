@@ -4,7 +4,7 @@ import GBCodec
 // MARK: - Device type / category
 
 /// Parsed device type URN, e.g.
-/// `urn:gb-t-46456:device:color-lighting:00000000:gb:color-lighting:1`.
+/// `urn:gb-iish:device:color-lighting:00000000:gb:color-lighting:1`.
 public struct GBDeviceTypeInfo: Equatable, Sendable {
     public let urn: String
     public let slug: String
@@ -58,7 +58,7 @@ public struct GBCategoryIndex: Sendable {
     public init(specification: GBSpecification) {
         var map: [String: GBDeviceDefinition] = [:]
         for device in specification.devices.values {
-            let info = GBDeviceTypeInfo(urn: "urn:gb-t-46456:device:\(device.code):00000000")
+            let info = GBDeviceTypeInfo(urn: "urn:gb-iish:device:\(device.code):00000000")
             map[info?.categoryID ?? "00"] = device
         }
         categories = map

@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:heating-stove:00003247:jpsb:gx1tj5:1",
+  "type": "urn:gb-iish:device:heating-stove:00003247:jpsb:gx1tj5:1",
   "description": {
     "en-US": "Heating boiler",
     "zh-CN": "采暖炉",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:jpsb:gx1tj5:1",
+      "type": "urn:gb-iish:service:device-info:00000000:jpsb:gx1tj5:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:jpsb:gx1tj5:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:jpsb:gx1tj5:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:jpsb:gx1tj5:1",
+      "type": "urn:gb-iish:service:on-off:00000001:jpsb:gx1tj5:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:jpsb:gx1tj5:1",
+          "type": "urn:gb-iish:property:on:00000065:jpsb:gx1tj5:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:boiler:0000020c:jpsb:gx1tj5:1",
+      "type": "urn:gb-iish:service:boiler:0000020c:jpsb:gx1tj5:1",
       "description": {
         "en-US": "Boiler",
         "zh-CN": "锅炉",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:three-way-valve-status:0000200a:jpsb:gx1tj5:1",
+          "type": "urn:gb-iish:property:three-way-valve-status:0000200a:jpsb:gx1tj5:1",
           "description": {
             "en-US": "Three-way valve status",
             "zh-CN": "三通阀状态",
@@ -121,7 +121,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:flame-status:0000200f:jpsb:gx1tj5:1",
+          "type": "urn:gb-iish:property:flame-status:0000200f:jpsb:gx1tj5:1",
           "description": {
             "en-US": "Flame presence",
             "zh-CN": "火焰有无",
@@ -153,7 +153,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:water-pressure:00002010:jpsb:gx1tj5:1",
+          "type": "urn:gb-iish:property:water-pressure:00002010:jpsb:gx1tj5:1",
           "description": {
             "en-US": "Water pressure",
             "zh-CN": "水压",
@@ -178,7 +178,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:heating:0000020d:jpsb:gx1tj5:1",
+      "type": "urn:gb-iish:service:heating:0000020d:jpsb:gx1tj5:1",
       "description": {
         "en-US": "Heating",
         "zh-CN": "采暖",
@@ -187,7 +187,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:ch-status:00002009:jpsb:gx1tj5:1",
+          "type": "urn:gb-iish:property:ch-status:00002009:jpsb:gx1tj5:1",
           "description": {
             "en-US": "Heating function",
             "zh-CN": "采暖功能",
@@ -220,7 +220,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:ch-target-temperature:0000200b:jpsb:gx1tj5:1",
+          "type": "urn:gb-iish:property:ch-target-temperature:0000200b:jpsb:gx1tj5:1",
           "description": {
             "en-US": "Heating set temperature",
             "zh-CN": "采暖设置温度",
@@ -242,7 +242,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:ch-temperature:0000200c:jpsb:gx1tj5:1",
+          "type": "urn:gb-iish:property:ch-temperature:0000200c:jpsb:gx1tj5:1",
           "description": {
             "en-US": "Current heating temperature",
             "zh-CN": "采暖当前温度",
@@ -267,7 +267,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:hot-water:0000020e:jpsb:gx1tj5:1",
+      "type": "urn:gb-iish:service:hot-water:0000020e:jpsb:gx1tj5:1",
       "description": {
         "en-US": "Hot water",
         "zh-CN": "热水",
@@ -276,7 +276,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:tank-target-temperature:0000200d:jpsb:gx1tj5:1",
+          "type": "urn:gb-iish:property:tank-target-temperature:0000200d:jpsb:gx1tj5:1",
           "description": {
             "en-US": "Hot water set temperature",
             "zh-CN": "热水设置温度",
@@ -298,7 +298,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:tank-temperature:0000200e:jpsb:gx1tj5:1",
+          "type": "urn:gb-iish:property:tank-temperature:0000200e:jpsb:gx1tj5:1",
           "description": {
             "en-US": "Current hot water temperature",
             "zh-CN": "热水当前温度",
@@ -323,7 +323,7 @@
     },
     {
       "iid": 6,
-      "type": "urn:gb-t-46456:service:fault-alert:00000212:jpsb:gx1tj5:1",
+      "type": "urn:gb-iish:service:fault-alert:00000212:jpsb:gx1tj5:1",
       "description": {
         "en-US": "Faults and alerts",
         "zh-CN": "故障与提醒",
@@ -332,7 +332,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00002011:jpsb:gx1tj5:1",
+          "type": "urn:gb-iish:property:err-list:00002011:jpsb:gx1tj5:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

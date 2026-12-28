@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:dehumidifier:00003238:bfti:crezdu:1",
+  "type": "urn:gb-iish:device:dehumidifier:00003238:bfti:crezdu:1",
   "description": {
     "en-US": "Dehumidifier",
     "zh-CN": "除湿机",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:bfti:crezdu:1",
+      "type": "urn:gb-iish:service:device-info:00000000:bfti:crezdu:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:bfti:crezdu:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:bfti:crezdu:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:bfti:crezdu:1",
+      "type": "urn:gb-iish:service:on-off:00000001:bfti:crezdu:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:bfti:crezdu:1",
+          "type": "urn:gb-iish:property:on:00000065:bfti:crezdu:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:dehumidifier:00000208:bfti:crezdu:1",
+      "type": "urn:gb-iish:service:dehumidifier:00000208:bfti:crezdu:1",
       "description": {
         "en-US": "Dehumidification",
         "zh-CN": "除湿",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:00001edd:bfti:crezdu:1",
+          "type": "urn:gb-iish:property:operation-mode:00001edd:bfti:crezdu:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -154,7 +154,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:target-humidity:00001edf:bfti:crezdu:1",
+          "type": "urn:gb-iish:property:target-humidity:00001edf:bfti:crezdu:1",
           "description": {
             "en-US": "Set humidity",
             "zh-CN": "设置湿度",
@@ -176,7 +176,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:wind-speed:00001ede:bfti:crezdu:1",
+          "type": "urn:gb-iish:property:wind-speed:00001ede:bfti:crezdu:1",
           "description": {
             "en-US": "Wind speed level",
             "zh-CN": "风速档位",
@@ -220,7 +220,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:water-full-alarm:00001e7a:bfti:crezdu:1",
+          "type": "urn:gb-iish:event:water-full-alarm:00001e7a:bfti:crezdu:1",
           "description": {
             "en-US": "Water full alarm",
             "zh-CN": "水满告警",
@@ -232,7 +232,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:environment-data:00000006:bfti:crezdu:1",
+      "type": "urn:gb-iish:service:environment-data:00000006:bfti:crezdu:1",
       "description": {
         "en-US": "Environmental parameters",
         "zh-CN": "环境参数",
@@ -241,7 +241,7 @@
       "properties": [
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:current-humidity:00000069:bfti:crezdu:1",
+          "type": "urn:gb-iish:property:current-humidity:00000069:bfti:crezdu:1",
           "description": {
             "en-US": "Current humidity",
             "zh-CN": "当前湿度",
@@ -266,7 +266,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:bfti:crezdu:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:bfti:crezdu:1",
       "description": {
         "en-US": "Child lock",
         "zh-CN": "童锁",
@@ -275,7 +275,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:bfti:crezdu:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:bfti:crezdu:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",

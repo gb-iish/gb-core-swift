@@ -331,7 +331,7 @@ public final class GBDeviceServer {
         callbackQueue: DispatchQueue? = nil
     ) {
         let runtime = GBDeviceInstance(
-            type: configuration.typeURN ?? "urn:gb-t-46456:device:simulator:00000000",
+            type: configuration.typeURN ?? "urn:gb-iish:device:simulator:00000000",
             description: LocalizedText(enUS: configuration.name),
             services: []
         )

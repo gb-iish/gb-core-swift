@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:dimmer:00004c32:gb:dimmer:1",
+  "type": "urn:gb-iish:device:dimmer:00004c32:gb:dimmer:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Dimmer product",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:dimmer:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:dimmer:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:dimmer:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:dimmer:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:dimmer-light:000007d1:gb:dimmer:1",
+      "type": "urn:gb-iish:service:dimmer-light:000007d1:gb:dimmer:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:light-on-off:0000006e:gb:dimmer:1",
+          "type": "urn:gb-iish:property:light-on-off:0000006e:gb:dimmer:1",
           "description": {
             "en-US": "Lighting switch",
             "zh-CN": "照明开关",
@@ -87,7 +87,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:brightness:0000006f:gb:dimmer:1",
+          "type": "urn:gb-iish:property:brightness:0000006f:gb:dimmer:1",
           "description": {
             "en-US": "Lighting brightness",
             "zh-CN": "照明亮度",
@@ -109,7 +109,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:light-on-gradient-time:00004a3a:gb:dimmer:1",
+          "type": "urn:gb-iish:property:light-on-gradient-time:00004a3a:gb:dimmer:1",
           "description": {
             "en-US": "Light-on fade-in duration",
             "zh-CN": "开灯渐亮时长",
@@ -132,7 +132,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:light-off-gradient-time:00004a3b:gb:dimmer:1",
+          "type": "urn:gb-iish:property:light-off-gradient-time:00004a3b:gb:dimmer:1",
           "description": {
             "en-US": "Light fade-out duration",
             "zh-CN": "关灯渐灭时长",
@@ -155,7 +155,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:trans-time:00000070:gb:dimmer:1",
+          "type": "urn:gb-iish:property:trans-time:00000070:gb:dimmer:1",
           "description": {
             "en-US": "Fade duration",
             "zh-CN": "渐变时长",
@@ -178,7 +178,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:default-power-on-status:00004a42:gb:dimmer:1",
+          "type": "urn:gb-iish:property:default-power-on-status:00004a42:gb:dimmer:1",
           "description": {
             "en-US": "Default power-on state",
             "zh-CN": "默认上电状态",
@@ -220,7 +220,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:wall-switch-enabled:00004a43:gb:dimmer:1",
+          "type": "urn:gb-iish:property:wall-switch-enabled:00004a43:gb:dimmer:1",
           "description": {
             "en-US": "Wall switch toggle mode enable",
             "zh-CN": "墙壁开关切换模式使能",
@@ -256,7 +256,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:toggle:00000068:gb:dimmer:1",
+          "type": "urn:gb-iish:action:toggle:00000068:gb:dimmer:1",
           "description": {
             "en-US": "On-off state toggle",
             "zh-CN": "开关状态切换",
@@ -268,7 +268,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:dev-identify:00004a39:gb:dimmer:1",
+          "type": "urn:gb-iish:action:dev-identify:00004a39:gb:dimmer:1",
           "description": {
             "en-US": "Device identification",
             "zh-CN": "设备识别",
@@ -284,7 +284,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:dimmer-controller:000007d5:gb:dimmer:1",
+      "type": "urn:gb-iish:service:dimmer-controller:000007d5:gb:dimmer:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -296,7 +296,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:load-power:00004b01:gb:dimmer:1",
+          "type": "urn:gb-iish:property:load-power:00004b01:gb:dimmer:1",
           "description": {
             "en-US": "Load power",
             "zh-CN": "负载功率",
@@ -317,7 +317,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:load-current:00004b02:gb:dimmer:1",
+          "type": "urn:gb-iish:property:load-current:00004b02:gb:dimmer:1",
           "description": {
             "en-US": "Load current",
             "zh-CN": "负载电流",
@@ -343,7 +343,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:fault-alert:000007d7:gb:dimmer:1",
+      "type": "urn:gb-iish:service:fault-alert:000007d7:gb:dimmer:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -355,7 +355,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00004a46:gb:dimmer:1",
+          "type": "urn:gb-iish:property:err-list:00004a46:gb:dimmer:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

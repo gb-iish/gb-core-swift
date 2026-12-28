@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:electric-toothbrush:00003630:gb:electric-toothbrush:1",
+  "type": "urn:gb-iish:device:electric-toothbrush:00003630:gb:electric-toothbrush:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Electric toothbrush",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:electric-toothbrush:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:electric-toothbrush:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:electric-toothbrush:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:electric-toothbrush:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:battery:00000005:gb:electric-toothbrush:1",
+      "type": "urn:gb-iish:service:battery:00000005:gb:electric-toothbrush:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:gb:electric-toothbrush:1",
+          "type": "urn:gb-iish:property:battery:0000006a:gb:electric-toothbrush:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",
@@ -74,7 +74,7 @@
         },
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:charging-status:0000006b:gb:electric-toothbrush:1",
+          "type": "urn:gb-iish:property:charging-status:0000006b:gb:electric-toothbrush:1",
           "description": {
             "en-US": "Battery charging status",
             "zh-CN": "电池充电状态",
@@ -118,7 +118,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:low-battery-alarm:00000065:gb:electric-toothbrush:1",
+          "type": "urn:gb-iish:event:low-battery-alarm:00000065:gb:electric-toothbrush:1",
           "description": {
             "en-US": "Low battery alarm",
             "zh-CN": "低电量告警",
@@ -132,7 +132,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:tooth-brush:00000600:gb:electric-toothbrush:1",
+      "type": "urn:gb-iish:service:tooth-brush:00000600:gb:electric-toothbrush:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -144,7 +144,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:brush-duration:000034bd:gb:electric-toothbrush:1",
+          "type": "urn:gb-iish:property:brush-duration:000034bd:gb:electric-toothbrush:1",
           "description": {
             "en-US": "Brushing duration",
             "zh-CN": "刷牙时长",

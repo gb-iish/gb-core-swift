@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:switch-lighting:00000000:gb:switch-lighting:1",
+  "type": "urn:gb-iish:device:switch-lighting:00000000:gb:switch-lighting:1",
   "lifecycle": "released",
   "description": {
     "en-US": "On-off lighting product",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:switch-lighting:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:switch-lighting:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:switch-lighting:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:switch-lighting:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off-light:000007d0:gb:switch-lighting:1",
+      "type": "urn:gb-iish:service:on-off-light:000007d0:gb:switch-lighting:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:light-on-off:0000006e:gb:switch-lighting:1",
+          "type": "urn:gb-iish:property:light-on-off:0000006e:gb:switch-lighting:1",
           "description": {
             "en-US": "Lighting switch",
             "zh-CN": "照明开关",
@@ -87,7 +87,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:default-power-on-status:00004a42:gb:switch-lighting:1",
+          "type": "urn:gb-iish:property:default-power-on-status:00004a42:gb:switch-lighting:1",
           "description": {
             "en-US": "Default power-on state",
             "zh-CN": "默认上电状态",
@@ -131,7 +131,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:toggle:00000068:gb:switch-lighting:1",
+          "type": "urn:gb-iish:action:toggle:00000068:gb:switch-lighting:1",
           "description": {
             "en-US": "On-off state toggle",
             "zh-CN": "开关状态切换",
@@ -143,7 +143,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:dev-identify:00004a39:gb:switch-lighting:1",
+          "type": "urn:gb-iish:action:dev-identify:00004a39:gb:switch-lighting:1",
           "description": {
             "en-US": "Device identification",
             "zh-CN": "设备识别",
@@ -159,7 +159,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:fault-alert:000007d7:gb:switch-lighting:1",
+      "type": "urn:gb-iish:service:fault-alert:000007d7:gb:switch-lighting:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -171,7 +171,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00004a46:gb:switch-lighting:1",
+          "type": "urn:gb-iish:property:err-list:00004a46:gb:switch-lighting:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

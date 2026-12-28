@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:robot-vacuum:00003141:gb:robot-vacuum:1",
+  "type": "urn:gb-iish:device:robot-vacuum:00003141:gb:robot-vacuum:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Robot vacuum, floor washer",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:robot-vacuum:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:robot-vacuum:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:robot-vacuum:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:robot-vacuum:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:robot-vacuum:00000109:gb:robot-vacuum:1",
+      "type": "urn:gb-iish:service:robot-vacuum:00000109:gb:robot-vacuum:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:work-status:00001839:gb:robot-vacuum:1",
+          "type": "urn:gb-iish:property:work-status:00001839:gb:robot-vacuum:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -158,7 +158,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:task:0000183a:gb:robot-vacuum:1",
+          "type": "urn:gb-iish:property:task:0000183a:gb:robot-vacuum:1",
           "description": {
             "en-US": "Task",
             "zh-CN": "任务",
@@ -222,7 +222,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:work-mode:0000183b:gb:robot-vacuum:1",
+          "type": "urn:gb-iish:property:work-mode:0000183b:gb:robot-vacuum:1",
           "description": {
             "en-US": "Work mode",
             "zh-CN": "工作模式",
@@ -280,7 +280,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:power-level:0000183c:gb:robot-vacuum:1",
+          "type": "urn:gb-iish:property:power-level:0000183c:gb:robot-vacuum:1",
           "description": {
             "en-US": "Suction level",
             "zh-CN": "吸力档位",
@@ -330,7 +330,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:clean-area:0000183d:gb:robot-vacuum:1",
+          "type": "urn:gb-iish:property:clean-area:0000183d:gb:robot-vacuum:1",
           "description": {
             "en-US": "Cleaning area",
             "zh-CN": "清扫面积",
@@ -354,7 +354,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:work-command:00001839:gb:robot-vacuum:1",
+          "type": "urn:gb-iish:action:work-command:00001839:gb:robot-vacuum:1",
           "description": {
             "en-US": "Work command",
             "zh-CN": "工作指令",
@@ -363,7 +363,7 @@
           "x-required": true,
           "in": [
             {
-              "type": "urn:gb-t-46456:property:task:0000183a:gb:robot-vacuum:1",
+              "type": "urn:gb-iish:property:task:0000183a:gb:robot-vacuum:1",
               "repeat": [
                 1,
                 1
@@ -376,7 +376,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:clean-finished:00001839:gb:robot-vacuum:1",
+          "type": "urn:gb-iish:event:clean-finished:00001839:gb:robot-vacuum:1",
           "description": {
             "en-US": "Cleaning complete",
             "zh-CN": "清扫完成",
@@ -387,7 +387,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:clear-water-tank-uninstalled:0000183a:gb:robot-vacuum:1",
+          "type": "urn:gb-iish:event:clear-water-tank-uninstalled:0000183a:gb:robot-vacuum:1",
           "description": {
             "en-US": "Clean water tank not installed",
             "zh-CN": "清水箱未安装",
@@ -401,7 +401,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:battery:00000005:gb:robot-vacuum:1",
+      "type": "urn:gb-iish:service:battery:00000005:gb:robot-vacuum:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -413,7 +413,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:gb:robot-vacuum:1",
+          "type": "urn:gb-iish:property:battery:0000006a:gb:robot-vacuum:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",
@@ -439,7 +439,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:notification:00000008:gb:robot-vacuum:1",
+      "type": "urn:gb-iish:service:notification:00000008:gb:robot-vacuum:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -451,7 +451,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:volume:0000006c:gb:robot-vacuum:1",
+          "type": "urn:gb-iish:property:volume:0000006c:gb:robot-vacuum:1",
           "description": {
             "en-US": "Volume",
             "zh-CN": "音量",
@@ -478,7 +478,7 @@
     {
       "x-required": true,
       "iid": 5,
-      "type": "urn:gb-t-46456:service:filter:0000000b:gb:robot-vacuum:1",
+      "type": "urn:gb-iish:service:filter:0000000b:gb:robot-vacuum:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -490,7 +490,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:filter-life-remained:0000183e:gb:robot-vacuum:1",
+          "type": "urn:gb-iish:property:filter-life-remained:0000183e:gb:robot-vacuum:1",
           "description": {
             "en-US": "Filter/filter cartridge remaining life",
             "zh-CN": "滤网/滤芯剩余寿命",
@@ -516,7 +516,7 @@
     {
       "x-required": true,
       "iid": 6,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:gb:robot-vacuum:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:gb:robot-vacuum:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -528,7 +528,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:gb:robot-vacuum:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:gb:robot-vacuum:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",

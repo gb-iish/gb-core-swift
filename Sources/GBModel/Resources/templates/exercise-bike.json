@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:exercise-bike:00006832:gb:exercise-bike:1",
+  "type": "urn:gb-iish:device:exercise-bike:00006832:gb:exercise-bike:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Exercise bike",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:exercise-bike:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:exercise-bike:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:exercise-bike:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:exercise-bike:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:spin-bike:00001303:gb:exercise-bike:1",
+      "type": "urn:gb-iish:service:spin-bike:00001303:gb:exercise-bike:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:work-status:0000878d:gb:exercise-bike:1",
+          "type": "urn:gb-iish:property:work-status:0000878d:gb:exercise-bike:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -102,7 +102,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:exercise-distance:000087f4:gb:exercise-bike:1",
+          "type": "urn:gb-iish:property:exercise-distance:000087f4:gb:exercise-bike:1",
           "description": {
             "en-US": "Exercise distance",
             "zh-CN": "运动距离",
@@ -123,7 +123,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:exercise-duration:000087f3:gb:exercise-bike:1",
+          "type": "urn:gb-iish:property:exercise-duration:000087f3:gb:exercise-bike:1",
           "description": {
             "en-US": "Exercise duration",
             "zh-CN": "运动时长",
@@ -144,7 +144,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:current-calories:000087f2:gb:exercise-bike:1",
+          "type": "urn:gb-iish:property:current-calories:000087f2:gb:exercise-bike:1",
           "description": {
             "en-US": "Current calorie consumption",
             "zh-CN": "当前热量消耗",
@@ -165,7 +165,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:pedal-speed:000087f5:gb:exercise-bike:1",
+          "type": "urn:gb-iish:property:pedal-speed:000087f5:gb:exercise-bike:1",
           "description": {
             "en-US": "Cadence",
             "zh-CN": "踏频",
@@ -186,7 +186,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:resistance-level:000087f6:gb:exercise-bike:1",
+          "type": "urn:gb-iish:property:resistance-level:000087f6:gb:exercise-bike:1",
           "description": {
             "en-US": "Resistance level",
             "zh-CN": "阻力档位",
@@ -209,7 +209,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:start:00000065:gb:exercise-bike:1",
+          "type": "urn:gb-iish:action:start:00000065:gb:exercise-bike:1",
           "description": {
             "en-US": "Start",
             "zh-CN": "启动",
@@ -221,7 +221,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:stop:00000067:gb:exercise-bike:1",
+          "type": "urn:gb-iish:action:stop:00000067:gb:exercise-bike:1",
           "description": {
             "en-US": "Stop",
             "zh-CN": "停止",
@@ -235,7 +235,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:exercise-finished:000087f1:gb:exercise-bike:1",
+          "type": "urn:gb-iish:event:exercise-finished:000087f1:gb:exercise-bike:1",
           "description": {
             "en-US": "Exercise ended",
             "zh-CN": "运动结束",

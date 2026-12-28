@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:weight-scale:00006730:gb:weight-scale:1",
+  "type": "urn:gb-iish:device:weight-scale:00006730:gb:weight-scale:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Body weight scale",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:weight-scale:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:weight-scale:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:weight-scale:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:weight-scale:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:weight-scale:00001301:gb:weight-scale:1",
+      "type": "urn:gb-iish:service:weight-scale:00001301:gb:weight-scale:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:weight:00007f59:gb:weight-scale:1",
+          "type": "urn:gb-iish:property:weight:00007f59:gb:weight-scale:1",
           "description": {
             "en-US": "Weight",
             "zh-CN": "体重",
@@ -75,7 +75,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:weight-unit:00007f5a:gb:weight-scale:1",
+          "type": "urn:gb-iish:property:weight-unit:00007f5a:gb:weight-scale:1",
           "description": {
             "en-US": "Weight unit",
             "zh-CN": "体重单位",
@@ -112,7 +112,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:low-battery-alarm:00000065:gb:weight-scale:1",
+          "type": "urn:gb-iish:event:low-battery-alarm:00000065:gb:weight-scale:1",
           "description": {
             "en-US": "Low battery alarm",
             "zh-CN": "低电量告警",

@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:treadmill:00006830:sydaj:tltqg:1",
+  "type": "urn:gb-iish:device:treadmill:00006830:sydaj:tltqg:1",
   "description": {
     "en-US": "Treadmill",
     "zh-CN": "跑步机",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:sydaj:tltqg:1",
+      "type": "urn:gb-iish:service:device-info:00000000:sydaj:tltqg:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:sydaj:tltqg:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:sydaj:tltqg:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:sydaj:tltqg:1",
+      "type": "urn:gb-iish:service:on-off:00000001:sydaj:tltqg:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:sydaj:tltqg:1",
+          "type": "urn:gb-iish:property:on:00000065:sydaj:tltqg:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:treadmill:00001302:sydaj:tltqg:1",
+      "type": "urn:gb-iish:service:treadmill:00001302:sydaj:tltqg:1",
       "description": {
         "en-US": "Treadmill",
         "zh-CN": "跑步机",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:work-status:0000878d:sydaj:tltqg:1",
+          "type": "urn:gb-iish:property:work-status:0000878d:sydaj:tltqg:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -137,7 +137,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:operation-mode:0000878e:sydaj:tltqg:1",
+          "type": "urn:gb-iish:property:operation-mode:0000878e:sydaj:tltqg:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -194,7 +194,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:target-time:0000878f:sydaj:tltqg:1",
+          "type": "urn:gb-iish:property:target-time:0000878f:sydaj:tltqg:1",
           "description": {
             "en-US": "Target time",
             "zh-CN": "目标时间",
@@ -215,7 +215,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:target-distance:00008790:sydaj:tltqg:1",
+          "type": "urn:gb-iish:property:target-distance:00008790:sydaj:tltqg:1",
           "description": {
             "en-US": "Target distance",
             "zh-CN": "目标距离",
@@ -236,7 +236,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:target-calories:00008791:sydaj:tltqg:1",
+          "type": "urn:gb-iish:property:target-calories:00008791:sydaj:tltqg:1",
           "description": {
             "en-US": "Target calorie consumption",
             "zh-CN": "目标热量消耗",
@@ -257,7 +257,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:speed:00008792:sydaj:tltqg:1",
+          "type": "urn:gb-iish:property:speed:00008792:sydaj:tltqg:1",
           "description": {
             "en-US": "Speed",
             "zh-CN": "速度",
@@ -279,7 +279,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:exercise-distance:00008793:sydaj:tltqg:1",
+          "type": "urn:gb-iish:property:exercise-distance:00008793:sydaj:tltqg:1",
           "description": {
             "en-US": "Exercise distance",
             "zh-CN": "运动距离",
@@ -299,7 +299,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:exercise-duration:00008794:sydaj:tltqg:1",
+          "type": "urn:gb-iish:property:exercise-duration:00008794:sydaj:tltqg:1",
           "description": {
             "en-US": "Exercise duration",
             "zh-CN": "运动时长",
@@ -319,7 +319,7 @@
         },
         {
           "iid": 9,
-          "type": "urn:gb-t-46456:property:current-calories:00008795:sydaj:tltqg:1",
+          "type": "urn:gb-iish:property:current-calories:00008795:sydaj:tltqg:1",
           "description": {
             "en-US": "Current calorie consumption",
             "zh-CN": "当前热量消耗",
@@ -339,7 +339,7 @@
         },
         {
           "iid": 10,
-          "type": "urn:gb-t-46456:property:current-steps:00008796:sydaj:tltqg:1",
+          "type": "urn:gb-iish:property:current-steps:00008796:sydaj:tltqg:1",
           "description": {
             "en-US": "Current steps",
             "zh-CN": "当前步数",
@@ -360,7 +360,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:start:00000065:sydaj:tltqg:1",
+          "type": "urn:gb-iish:action:start:00000065:sydaj:tltqg:1",
           "description": {
             "en-US": "Start",
             "zh-CN": "启动",
@@ -371,7 +371,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:stop:00000067:sydaj:tltqg:1",
+          "type": "urn:gb-iish:action:stop:00000067:sydaj:tltqg:1",
           "description": {
             "en-US": "Stop",
             "zh-CN": "停止",
@@ -384,7 +384,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:obstruction-alarm:0000878d:sydaj:tltqg:1",
+          "type": "urn:gb-iish:event:obstruction-alarm:0000878d:sydaj:tltqg:1",
           "description": {
             "en-US": "Obstruction reminder",
             "zh-CN": "遇阻提醒",

@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:disinfection-cabinet:00003349:gb:disinfection-cabinet:1",
+  "type": "urn:gb-iish:device:disinfection-cabinet:00003349:gb:disinfection-cabinet:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Disinfection cabinet",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:disinfection-cabinet:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:disinfection-cabinet:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:disinfection-cabinet:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:disinfection-cabinet:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:gb:disinfection-cabinet:1",
+      "type": "urn:gb-iish:service:on-off:00000001:gb:disinfection-cabinet:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gb:disinfection-cabinet:1",
+          "type": "urn:gb-iish:property:on:00000065:gb:disinfection-cabinet:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -92,7 +92,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:disinfecting-cabinet:0000030b:gb:disinfection-cabinet:1",
+      "type": "urn:gb-iish:service:disinfecting-cabinet:0000030b:gb:disinfection-cabinet:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -104,7 +104,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:00002711:gb:disinfection-cabinet:1",
+          "type": "urn:gb-iish:property:operation-mode:00002711:gb:disinfection-cabinet:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -154,7 +154,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:work-status:00002712:gb:disinfection-cabinet:1",
+          "type": "urn:gb-iish:property:work-status:00002712:gb:disinfection-cabinet:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -195,7 +195,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:remaining-time:00002713:gb:disinfection-cabinet:1",
+          "type": "urn:gb-iish:property:remaining-time:00002713:gb:disinfection-cabinet:1",
           "description": {
             "en-US": "Remaining run time",
             "zh-CN": "剩余运行时间",
@@ -216,7 +216,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:door-status:00001713:gb:disinfection-cabinet:1",
+          "type": "urn:gb-iish:property:door-status:00001713:gb:disinfection-cabinet:1",
           "description": {
             "en-US": "Door status",
             "zh-CN": "门状态",
@@ -251,7 +251,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:start:00000065:gb:disinfection-cabinet:1",
+          "type": "urn:gb-iish:action:start:00000065:gb:disinfection-cabinet:1",
           "description": {
             "en-US": "Start",
             "zh-CN": "启动",
@@ -263,7 +263,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:pause:00000066:gb:disinfection-cabinet:1",
+          "type": "urn:gb-iish:action:pause:00000066:gb:disinfection-cabinet:1",
           "description": {
             "en-US": "Pause",
             "zh-CN": "暂停",
@@ -275,7 +275,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:action:stop:00000067:gb:disinfection-cabinet:1",
+          "type": "urn:gb-iish:action:stop:00000067:gb:disinfection-cabinet:1",
           "description": {
             "en-US": "Stop",
             "zh-CN": "停止",
@@ -287,7 +287,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:action:start-working:00002711:gb:disinfection-cabinet:1",
+          "type": "urn:gb-iish:action:start-working:00002711:gb:disinfection-cabinet:1",
           "description": {
             "en-US": "Start working",
             "zh-CN": "开始工作",
@@ -296,7 +296,7 @@
           "x-required": true,
           "in": [
             {
-              "type": "urn:gb-t-46456:property:operation-mode:00002711:gb:disinfection-cabinet:1",
+              "type": "urn:gb-iish:property:operation-mode:00002711:gb:disinfection-cabinet:1",
               "repeat": [
                 1,
                 1
@@ -309,7 +309,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:work-finished:00002711:gb:disinfection-cabinet:1",
+          "type": "urn:gb-iish:event:work-finished:00002711:gb:disinfection-cabinet:1",
           "description": {
             "en-US": "Work complete",
             "zh-CN": "工作完成",
@@ -323,7 +323,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:remote-control:00000003:gb:disinfection-cabinet:1",
+      "type": "urn:gb-iish:service:remote-control:00000003:gb:disinfection-cabinet:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -335,7 +335,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:remote-control:00000066:gb:disinfection-cabinet:1",
+          "type": "urn:gb-iish:property:remote-control:00000066:gb:disinfection-cabinet:1",
           "description": {
             "en-US": "Remote control authorization",
             "zh-CN": "远程控制授权",
@@ -373,7 +373,7 @@
     {
       "x-required": true,
       "iid": 5,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:gb:disinfection-cabinet:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:gb:disinfection-cabinet:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -385,7 +385,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:gb:disinfection-cabinet:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:gb:disinfection-cabinet:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",

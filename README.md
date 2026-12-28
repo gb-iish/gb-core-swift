@@ -34,12 +34,12 @@ Sources/GBInspectorKit/  控制器协议引擎：GBInspectorClient（含 NetConf
 Tests/                   GBCodecTests、GBCryptoTests、GBTransportTests、
                          GBStackTests、GBPairingTests、GBInspectorKitTests
 doc/DESIGN.md            架构设计说明
-doc/PAIRING_QR.md        配网二维码格式规范（附录 E.1，兼容旧版 gb:// / gb-t-46456://）
+doc/PAIRING_QR.md        配网二维码格式规范（附录 E.1，兼容解析旧版 gb://）
 ```
 
 - 纯 Swift 实现，不使用 Java / xiot-core 运行时或任何第三方 Swift 依赖；仅依赖系统框架（Foundation、CryptoKit、CommonCrypto、dnssd、Network）。库代码不引入 CoreBluetooth；BLE 连接由 App 层 CoreBluetooth 管理并通过 `GBInspectorClient.connectBLE` / `handleBLEFrame` 注入。
 - Swift 5 语言模式（`swiftLanguageModes: [.v5]`），最低 macOS 14 / iOS 17。
-- 物模型 URN 命名空间为 `gb-t-46456`；模板与产品 JSON 的 `description` 支持 `en-US` / `zh-CN` / `zh-TW`。
+- 物模型 URN 命名空间为 `gb-iish`；模板与产品 JSON 的 `description` 支持 `en-US` / `zh-CN` / `zh-TW`。
 - 资源通过 SwiftPM `Bundle.module` 加载，作为 Xcode Package 依赖时资源 bundle 会自动打包进 App。
 
 ## 使用方式

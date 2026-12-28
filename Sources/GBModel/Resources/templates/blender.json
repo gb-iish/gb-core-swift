@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:blender:00003347:gb:blender:1",
+  "type": "urn:gb-iish:device:blender:00003347:gb:blender:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Food processor",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:blender:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:blender:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:blender:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:blender:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:cooking-machine:0000030a:gb:blender:1",
+      "type": "urn:gb-iish:service:cooking-machine:0000030a:gb:blender:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:000026ad:gb:blender:1",
+          "type": "urn:gb-iish:property:operation-mode:000026ad:gb:blender:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -183,7 +183,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:work-status:000026ae:gb:blender:1",
+          "type": "urn:gb-iish:property:work-status:000026ae:gb:blender:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -248,7 +248,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:cook-time:000026af:gb:blender:1",
+          "type": "urn:gb-iish:property:cook-time:000026af:gb:blender:1",
           "description": {
             "en-US": "Set cooking time",
             "zh-CN": "设置烹饪时间",
@@ -270,7 +270,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:remaining-cook-time:000026b0:gb:blender:1",
+          "type": "urn:gb-iish:property:remaining-cook-time:000026b0:gb:blender:1",
           "description": {
             "en-US": "Remaining cooking time",
             "zh-CN": "剩余烹饪时间",
@@ -291,7 +291,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:target-cook-temperature:000026b1:gb:blender:1",
+          "type": "urn:gb-iish:property:target-cook-temperature:000026b1:gb:blender:1",
           "description": {
             "en-US": "Set cooking temperature",
             "zh-CN": "设置烹饪温度",
@@ -313,7 +313,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:current-cook-temperature:000026b2:gb:blender:1",
+          "type": "urn:gb-iish:property:current-cook-temperature:000026b2:gb:blender:1",
           "description": {
             "en-US": "Current cooking temperature",
             "zh-CN": "当前烹饪温度",
@@ -334,7 +334,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:target-heat-keeping-time:000026b3:gb:blender:1",
+          "type": "urn:gb-iish:property:target-heat-keeping-time:000026b3:gb:blender:1",
           "description": {
             "en-US": "Set keep-warm time",
             "zh-CN": "设置保温时间",
@@ -356,7 +356,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:rotate-speed:000026b4:gb:blender:1",
+          "type": "urn:gb-iish:property:rotate-speed:000026b4:gb:blender:1",
           "description": {
             "en-US": "Speed level",
             "zh-CN": "转速档位",
@@ -377,7 +377,7 @@
         },
         {
           "iid": 9,
-          "type": "urn:gb-t-46456:property:reservation-time:000026b5:gb:blender:1",
+          "type": "urn:gb-iish:property:reservation-time:000026b5:gb:blender:1",
           "description": {
             "en-US": "Reservation time",
             "zh-CN": "预约时间",
@@ -399,7 +399,7 @@
         },
         {
           "iid": 10,
-          "type": "urn:gb-t-46456:property:remaining-reservation-time:000026b6:gb:blender:1",
+          "type": "urn:gb-iish:property:remaining-reservation-time:000026b6:gb:blender:1",
           "description": {
             "en-US": "Remaining preset time",
             "zh-CN": "剩余预约时间",
@@ -420,7 +420,7 @@
         },
         {
           "iid": 11,
-          "type": "urn:gb-t-46456:property:taste:000026b7:gb:blender:1",
+          "type": "urn:gb-iish:property:taste:000026b7:gb:blender:1",
           "description": {
             "en-US": "Flavor",
             "zh-CN": "口感",
@@ -464,7 +464,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:pause:00000066:gb:blender:1",
+          "type": "urn:gb-iish:action:pause:00000066:gb:blender:1",
           "description": {
             "en-US": "Pause",
             "zh-CN": "暂停",
@@ -476,7 +476,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:stop:00000067:gb:blender:1",
+          "type": "urn:gb-iish:action:stop:00000067:gb:blender:1",
           "description": {
             "en-US": "Stop",
             "zh-CN": "停止",
@@ -488,7 +488,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:action:start-cooking:000026ad:gb:blender:1",
+          "type": "urn:gb-iish:action:start-cooking:000026ad:gb:blender:1",
           "description": {
             "en-US": "Start cooking program",
             "zh-CN": "开始烹饪程序",
@@ -497,7 +497,7 @@
           "x-required": true,
           "in": [
             {
-              "type": "urn:gb-t-46456:property:operation-mode:000026ad:gb:blender:1",
+              "type": "urn:gb-iish:property:operation-mode:000026ad:gb:blender:1",
               "repeat": [
                 1,
                 1
@@ -510,7 +510,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:cook-finished:0000238d:gb:blender:1",
+          "type": "urn:gb-iish:event:cook-finished:0000238d:gb:blender:1",
           "description": {
             "en-US": "Cooking complete",
             "zh-CN": "烹饪完成",
@@ -524,7 +524,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:remote-control:00000003:gb:blender:1",
+      "type": "urn:gb-iish:service:remote-control:00000003:gb:blender:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -536,7 +536,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:remote-control:00000066:gb:blender:1",
+          "type": "urn:gb-iish:property:remote-control:00000066:gb:blender:1",
           "description": {
             "en-US": "Remote control authorization",
             "zh-CN": "远程控制授权",

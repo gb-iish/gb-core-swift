@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:litter-box:00003934:gb:litter-box:1",
+  "type": "urn:gb-iish:device:litter-box:00003934:gb:litter-box:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Litter box",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:litter-box:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:litter-box:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:litter-box:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:litter-box:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:gb:litter-box:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:gb:litter-box:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:gb:litter-box:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:gb:litter-box:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",
@@ -92,7 +92,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:litter-box:00000803:gb:litter-box:1",
+      "type": "urn:gb-iish:service:litter-box:00000803:gb:litter-box:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -104,7 +104,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:work-status:00003c29:gb:litter-box:1",
+          "type": "urn:gb-iish:property:work-status:00003c29:gb:litter-box:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -161,7 +161,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:litter-remained:00003c2a:gb:litter-box:1",
+          "type": "urn:gb-iish:property:litter-remained:00003c2a:gb:litter-box:1",
           "description": {
             "en-US": "Cat litter remaining",
             "zh-CN": "猫砂余量",
@@ -182,7 +182,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:auto-clean-status:00003c2b:gb:litter-box:1",
+          "type": "urn:gb-iish:property:auto-clean-status:00003c2b:gb:litter-box:1",
           "description": {
             "en-US": "Auto cleaning switch",
             "zh-CN": "自动清理开关",
@@ -216,7 +216,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:waste-bin-status:00003c2c:gb:litter-box:1",
+          "type": "urn:gb-iish:property:waste-bin-status:00003c2c:gb:litter-box:1",
           "description": {
             "en-US": "Waste bin status",
             "zh-CN": "集便仓状态",
@@ -249,7 +249,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:deodorization-module-status:00003c2d:gb:litter-box:1",
+          "type": "urn:gb-iish:property:deodorization-module-status:00003c2d:gb:litter-box:1",
           "description": {
             "en-US": "Deodorization module status",
             "zh-CN": "除臭模块状态",
@@ -290,7 +290,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:pet-weight:00003c2e:gb:litter-box:1",
+          "type": "urn:gb-iish:property:pet-weight:00003c2e:gb:litter-box:1",
           "description": {
             "en-US": "Pet weight",
             "zh-CN": "宠物重量",
@@ -311,7 +311,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:radar-trigger-distance:00003c2f:gb:litter-box:1",
+          "type": "urn:gb-iish:property:radar-trigger-distance:00003c2f:gb:litter-box:1",
           "description": {
             "en-US": "Safety radar trigger distance",
             "zh-CN": "安全雷达触发距离",
@@ -332,7 +332,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:delay-clean-time:00003c30:gb:litter-box:1",
+          "type": "urn:gb-iish:property:delay-clean-time:00003c30:gb:litter-box:1",
           "description": {
             "en-US": "Delayed cleaning time",
             "zh-CN": "延时清理时间",
@@ -353,7 +353,7 @@
         },
         {
           "iid": 9,
-          "type": "urn:gb-t-46456:property:auto-deodorize-status:00003c31:gb:litter-box:1",
+          "type": "urn:gb-iish:property:auto-deodorize-status:00003c31:gb:litter-box:1",
           "description": {
             "en-US": "Auto odor removal switch",
             "zh-CN": "自动净味开关",
@@ -387,7 +387,7 @@
         },
         {
           "iid": 10,
-          "type": "urn:gb-t-46456:property:delay-deodorize-time:00003c32:gb:litter-box:1",
+          "type": "urn:gb-iish:property:delay-deodorize-time:00003c32:gb:litter-box:1",
           "description": {
             "en-US": "Deodorize delay time",
             "zh-CN": "净味延时时间",
@@ -408,7 +408,7 @@
         },
         {
           "iid": 11,
-          "type": "urn:gb-t-46456:property:litter-action:00003c33:gb:litter-box:1",
+          "type": "urn:gb-iish:property:litter-action:00003c33:gb:litter-box:1",
           "description": {
             "en-US": "Control command",
             "zh-CN": "控制指令",
@@ -448,7 +448,7 @@
         },
         {
           "iid": 12,
-          "type": "urn:gb-t-46456:property:safety-braking-reason:00003c34:gb:litter-box:1",
+          "type": "urn:gb-iish:property:safety-braking-reason:00003c34:gb:litter-box:1",
           "description": {
             "en-US": "Safety braking reason",
             "zh-CN": "安全制动原因",
@@ -504,7 +504,7 @@
         },
         {
           "iid": 13,
-          "type": "urn:gb-t-46456:property:excretion-duration:00003c35:gb:litter-box:1",
+          "type": "urn:gb-iish:property:excretion-duration:00003c35:gb:litter-box:1",
           "description": {
             "en-US": "Pet toilet duration",
             "zh-CN": "宠物如厕时长",
@@ -526,7 +526,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:immediate-clean:00003c29:gb:litter-box:1",
+          "type": "urn:gb-iish:action:immediate-clean:00003c29:gb:litter-box:1",
           "description": {
             "en-US": "Clean now",
             "zh-CN": "立即清理",
@@ -538,7 +538,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:flat-litter:00003c2a:gb:litter-box:1",
+          "type": "urn:gb-iish:action:flat-litter:00003c2a:gb:litter-box:1",
           "description": {
             "en-US": "Level cat litter",
             "zh-CN": "平整猫砂",
@@ -550,7 +550,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:action:empty-litter:00003c2b:gb:litter-box:1",
+          "type": "urn:gb-iish:action:empty-litter:00003c2b:gb:litter-box:1",
           "description": {
             "en-US": "Cat litter cleaning",
             "zh-CN": "猫砂清理",
@@ -559,7 +559,7 @@
           "x-required": true,
           "in": [
             {
-              "type": "urn:gb-t-46456:property:litter-action:00003c33:gb:litter-box:1",
+              "type": "urn:gb-iish:property:litter-action:00003c33:gb:litter-box:1",
               "repeat": [
                 1,
                 1
@@ -570,7 +570,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:action:filter-replace-reset:00001e15:gb:litter-box:1",
+          "type": "urn:gb-iish:action:filter-replace-reset:00001e15:gb:litter-box:1",
           "description": {
             "en-US": "Filter/filter cartridge replacement reset",
             "zh-CN": "滤网/滤芯更换复位",
@@ -584,7 +584,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:clean-finished:00003c29:gb:litter-box:1",
+          "type": "urn:gb-iish:event:clean-finished:00003c29:gb:litter-box:1",
           "description": {
             "en-US": "Cleaning task complete",
             "zh-CN": "清理任务完成",
@@ -595,7 +595,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:waste-bin-full-alarm:00003c2a:gb:litter-box:1",
+          "type": "urn:gb-iish:event:waste-bin-full-alarm:00003c2a:gb:litter-box:1",
           "description": {
             "en-US": "Waste bin full alarm",
             "zh-CN": "集便仓满告警",
@@ -606,7 +606,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:event:pet-entered:00003c2b:gb:litter-box:1",
+          "type": "urn:gb-iish:event:pet-entered:00003c2b:gb:litter-box:1",
           "description": {
             "en-US": "Pet enters",
             "zh-CN": "宠物进入",
@@ -615,7 +615,7 @@
           "x-required": true,
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:pet-weight:00003c2e:gb:litter-box:1",
+              "type": "urn:gb-iish:property:pet-weight:00003c2e:gb:litter-box:1",
               "repeat": [
                 1,
                 1
@@ -625,7 +625,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:event:safety-braking:00003c2c:gb:litter-box:1",
+          "type": "urn:gb-iish:event:safety-braking:00003c2c:gb:litter-box:1",
           "description": {
             "en-US": "Cabin entry safety brake",
             "zh-CN": "入舱安全制动",
@@ -634,7 +634,7 @@
           "x-required": true,
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:safety-braking-reason:00003c34:gb:litter-box:1",
+              "type": "urn:gb-iish:property:safety-braking-reason:00003c34:gb:litter-box:1",
               "repeat": [
                 1,
                 1
@@ -644,7 +644,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:event:pet-excretion-record:00003c2d:gb:litter-box:1",
+          "type": "urn:gb-iish:event:pet-excretion-record:00003c2d:gb:litter-box:1",
           "description": {
             "en-US": "Pet toilet record",
             "zh-CN": "宠物如厕记录",
@@ -653,14 +653,14 @@
           "x-required": true,
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:excretion-duration:00003c35:gb:litter-box:1",
+              "type": "urn:gb-iish:property:excretion-duration:00003c35:gb:litter-box:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:pet-weight:00003c2e:gb:litter-box:1",
+              "type": "urn:gb-iish:property:pet-weight:00003c2e:gb:litter-box:1",
               "repeat": [
                 1,
                 1
@@ -673,7 +673,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:filter:0000000b:gb:litter-box:1",
+      "type": "urn:gb-iish:service:filter:0000000b:gb:litter-box:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -685,7 +685,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:filter-life-remained:0000183e:gb:litter-box:1",
+          "type": "urn:gb-iish:property:filter-life-remained:0000183e:gb:litter-box:1",
           "description": {
             "en-US": "Filter/filter cartridge remaining life",
             "zh-CN": "滤网/滤芯剩余寿命",

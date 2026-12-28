@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:motion-sensor-light:00004b30:gb:motion-sensor-light:1",
+  "type": "urn:gb-iish:device:motion-sensor-light:00004b30:gb:motion-sensor-light:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Sensor light product",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:motion-sensor-light:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:motion-sensor-light:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:motion-sensor-light:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:motion-sensor-light:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off-light:000007d0:gb:motion-sensor-light:1",
+      "type": "urn:gb-iish:service:on-off-light:000007d0:gb:motion-sensor-light:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:light-on-off:0000006e:gb:motion-sensor-light:1",
+          "type": "urn:gb-iish:property:light-on-off:0000006e:gb:motion-sensor-light:1",
           "description": {
             "en-US": "Lighting switch",
             "zh-CN": "照明开关",
@@ -87,7 +87,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:default-power-on-status:00004a42:gb:motion-sensor-light:1",
+          "type": "urn:gb-iish:property:default-power-on-status:00004a42:gb:motion-sensor-light:1",
           "description": {
             "en-US": "Default power-on state",
             "zh-CN": "默认上电状态",
@@ -131,7 +131,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:toggle:00000068:gb:motion-sensor-light:1",
+          "type": "urn:gb-iish:action:toggle:00000068:gb:motion-sensor-light:1",
           "description": {
             "en-US": "On-off state toggle",
             "zh-CN": "开关状态切换",
@@ -143,7 +143,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:dev-identify:00004a39:gb:motion-sensor-light:1",
+          "type": "urn:gb-iish:action:dev-identify:00004a39:gb:motion-sensor-light:1",
           "description": {
             "en-US": "Device identification",
             "zh-CN": "设备识别",
@@ -159,7 +159,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:sensor:00000b00:gb:motion-sensor-light:1",
+      "type": "urn:gb-iish:service:sensor:00000b00:gb:motion-sensor-light:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -171,7 +171,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:sensor-enabled:00004a9d:gb:motion-sensor-light:1",
+          "type": "urn:gb-iish:property:sensor-enabled:00004a9d:gb:motion-sensor-light:1",
           "description": {
             "en-US": "Sensor enable",
             "zh-CN": "传感器使能",
@@ -205,7 +205,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:delay-off-time:00004a9e:gb:motion-sensor-light:1",
+          "type": "urn:gb-iish:property:delay-off-time:00004a9e:gb:motion-sensor-light:1",
           "description": {
             "en-US": "Delayed light-off duration",
             "zh-CN": "延迟关灯时长",
@@ -232,7 +232,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:fault-alert:000007d7:gb:motion-sensor-light:1",
+      "type": "urn:gb-iish:service:fault-alert:000007d7:gb:motion-sensor-light:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -244,7 +244,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00004a46:gb:motion-sensor-light:1",
+          "type": "urn:gb-iish:property:err-list:00004a46:gb:motion-sensor-light:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

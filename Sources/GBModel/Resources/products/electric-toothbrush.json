@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:electric-toothbrush:00003630:egfhqm:ftq2d:1",
+  "type": "urn:gb-iish:device:electric-toothbrush:00003630:egfhqm:ftq2d:1",
   "description": {
     "en-US": "Electric toothbrush",
     "zh-CN": "电动牙刷",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:egfhqm:ftq2d:1",
+      "type": "urn:gb-iish:service:device-info:00000000:egfhqm:ftq2d:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:egfhqm:ftq2d:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:egfhqm:ftq2d:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:battery:00000005:egfhqm:ftq2d:1",
+      "type": "urn:gb-iish:service:battery:00000005:egfhqm:ftq2d:1",
       "description": {
         "en-US": "Battery",
         "zh-CN": "电池",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:egfhqm:ftq2d:1",
+          "type": "urn:gb-iish:property:battery:0000006a:egfhqm:ftq2d:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",
@@ -63,7 +63,7 @@
         },
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:charging-status:0000006b:egfhqm:ftq2d:1",
+          "type": "urn:gb-iish:property:charging-status:0000006b:egfhqm:ftq2d:1",
           "description": {
             "en-US": "Battery charging status",
             "zh-CN": "电池充电状态",
@@ -106,7 +106,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:low-battery-alarm:00000065:egfhqm:ftq2d:1",
+          "type": "urn:gb-iish:event:low-battery-alarm:00000065:egfhqm:ftq2d:1",
           "description": {
             "en-US": "Low battery alarm",
             "zh-CN": "低电量告警",
@@ -118,7 +118,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:tooth-brush:00000600:egfhqm:ftq2d:1",
+      "type": "urn:gb-iish:service:tooth-brush:00000600:egfhqm:ftq2d:1",
       "description": {
         "en-US": "Toothbrush",
         "zh-CN": "牙刷",
@@ -127,7 +127,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:brush-duration:000034bd:egfhqm:ftq2d:1",
+          "type": "urn:gb-iish:property:brush-duration:000034bd:egfhqm:ftq2d:1",
           "description": {
             "en-US": "Brushing duration",
             "zh-CN": "刷牙时长",

@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:electric-shaver:00003632:qzhr:iiis92:1",
+  "type": "urn:gb-iish:device:electric-shaver:00003632:qzhr:iiis92:1",
   "description": {
     "en-US": "Electric shaver",
     "zh-CN": "电动剃须刀",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:qzhr:iiis92:1",
+      "type": "urn:gb-iish:service:device-info:00000000:qzhr:iiis92:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:qzhr:iiis92:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:qzhr:iiis92:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:qzhr:iiis92:1",
+      "type": "urn:gb-iish:service:on-off:00000001:qzhr:iiis92:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:qzhr:iiis92:1",
+          "type": "urn:gb-iish:property:on:00000065:qzhr:iiis92:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:battery:00000005:qzhr:iiis92:1",
+      "type": "urn:gb-iish:service:battery:00000005:qzhr:iiis92:1",
       "description": {
         "en-US": "Battery",
         "zh-CN": "电池",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:qzhr:iiis92:1",
+          "type": "urn:gb-iish:property:battery:0000006a:qzhr:iiis92:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",
@@ -109,7 +109,7 @@
         },
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:charging-status:0000006b:qzhr:iiis92:1",
+          "type": "urn:gb-iish:property:charging-status:0000006b:qzhr:iiis92:1",
           "description": {
             "en-US": "Battery charging status",
             "zh-CN": "电池充电状态",
@@ -152,7 +152,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:low-battery-alarm:00000065:qzhr:iiis92:1",
+          "type": "urn:gb-iish:event:low-battery-alarm:00000065:qzhr:iiis92:1",
           "description": {
             "en-US": "Low battery alarm",
             "zh-CN": "低电量告警",
@@ -164,7 +164,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:razor:00000601:qzhr:iiis92:1",
+      "type": "urn:gb-iish:service:razor:00000601:qzhr:iiis92:1",
       "description": {
         "en-US": "Shaver",
         "zh-CN": "剃须刀",
@@ -173,7 +173,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:razor-duration:00003521:qzhr:iiis92:1",
+          "type": "urn:gb-iish:property:razor-duration:00003521:qzhr:iiis92:1",
           "description": {
             "en-US": "Blade life",
             "zh-CN": "刀头寿命",

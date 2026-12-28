@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:tv:00006230:gb:tv:1",
+  "type": "urn:gb-iish:device:tv:00006230:gb:tv:1",
   "lifecycle": "released",
   "description": {
     "en-US": "TV",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:tv:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:tv:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:tv:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:tv:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:speaker:0000000a:gb:tv:1",
+      "type": "urn:gb-iish:service:speaker:0000000a:gb:tv:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:volume:0000006c:gb:tv:1",
+          "type": "urn:gb-iish:property:volume:0000006c:gb:tv:1",
           "description": {
             "en-US": "Volume",
             "zh-CN": "音量",
@@ -80,7 +80,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:tv-control:00001203:gb:tv:1",
+      "type": "urn:gb-iish:service:tv-control:00001203:gb:tv:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -92,7 +92,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:keyboard-operation:00007b0e:gb:tv:1",
+          "type": "urn:gb-iish:property:keyboard-operation:00007b0e:gb:tv:1",
           "description": {
             "en-US": "Keypad operation",
             "zh-CN": "键盘操作",
@@ -228,7 +228,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:screen-on-off:0000006d:gb:tv:1",
+          "type": "urn:gb-iish:property:screen-on-off:0000006d:gb:tv:1",
           "description": {
             "en-US": "Screen switch",
             "zh-CN": "屏幕开关",
@@ -264,7 +264,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:keyboard-control:00007b0d:gb:tv:1",
+          "type": "urn:gb-iish:action:keyboard-control:00007b0d:gb:tv:1",
           "description": {
             "en-US": "Button control",
             "zh-CN": "按键控制",
@@ -273,7 +273,7 @@
           "x-required": true,
           "in": [
             {
-              "type": "urn:gb-t-46456:property:keyboard-operation:00007b0e:gb:tv:1",
+              "type": "urn:gb-iish:property:keyboard-operation:00007b0e:gb:tv:1",
               "repeat": [
                 1,
                 1

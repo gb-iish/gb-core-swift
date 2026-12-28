@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:rice-cooker:0000334f:gqbhzc:ng5o:1",
+  "type": "urn:gb-iish:device:rice-cooker:0000334f:gqbhzc:ng5o:1",
   "description": {
     "en-US": "Rice cooker (pot)",
     "zh-CN": "电饭锅（煲）",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gqbhzc:ng5o:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gqbhzc:ng5o:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gqbhzc:ng5o:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gqbhzc:ng5o:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:rice-cooker:00000303:gqbhzc:ng5o:1",
+      "type": "urn:gb-iish:service:rice-cooker:00000303:gqbhzc:ng5o:1",
       "description": {
         "en-US": "Rice cooker",
         "zh-CN": "电饭煲",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:work-status:000024ba:gqbhzc:ng5o:1",
+          "type": "urn:gb-iish:property:work-status:000024ba:gqbhzc:ng5o:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -107,7 +107,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:operation-mode:000024b9:gqbhzc:ng5o:1",
+          "type": "urn:gb-iish:property:operation-mode:000024b9:gqbhzc:ng5o:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -212,7 +212,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:cook-time:000024bb:gqbhzc:ng5o:1",
+          "type": "urn:gb-iish:property:cook-time:000024bb:gqbhzc:ng5o:1",
           "description": {
             "en-US": "Set cooking time",
             "zh-CN": "设置烹饪时间",
@@ -233,7 +233,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:heat-keeping-time:000024bc:gqbhzc:ng5o:1",
+          "type": "urn:gb-iish:property:heat-keeping-time:000024bc:gqbhzc:ng5o:1",
           "description": {
             "en-US": "Keep-warm elapsed time",
             "zh-CN": "已保温时间",
@@ -253,7 +253,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:taste:000024bd:gqbhzc:ng5o:1",
+          "type": "urn:gb-iish:property:taste:000024bd:gqbhzc:ng5o:1",
           "description": {
             "en-US": "Flavor",
             "zh-CN": "口感",
@@ -310,7 +310,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:rice-type:000024be:gqbhzc:ng5o:1",
+          "type": "urn:gb-iish:property:rice-type:000024be:gqbhzc:ng5o:1",
           "description": {
             "en-US": "Rice type",
             "zh-CN": "米种",
@@ -367,7 +367,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:reservation-time:000024bf:gqbhzc:ng5o:1",
+          "type": "urn:gb-iish:property:reservation-time:000024bf:gqbhzc:ng5o:1",
           "description": {
             "en-US": "Reservation time",
             "zh-CN": "预约时间",
@@ -390,7 +390,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:stop:00000067:gqbhzc:ng5o:1",
+          "type": "urn:gb-iish:action:stop:00000067:gqbhzc:ng5o:1",
           "description": {
             "en-US": "Stop",
             "zh-CN": "停止",
@@ -401,7 +401,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:start-cooking:000024b9:gqbhzc:ng5o:1",
+          "type": "urn:gb-iish:action:start-cooking:000024b9:gqbhzc:ng5o:1",
           "description": {
             "en-US": "Start cooking program",
             "zh-CN": "开始烹饪程序",
@@ -409,28 +409,28 @@
           },
           "in": [
             {
-              "type": "urn:gb-t-46456:property:operation-mode:000024b9:gqbhzc:ng5o:1",
+              "type": "urn:gb-iish:property:operation-mode:000024b9:gqbhzc:ng5o:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:cook-time:000024bb:gqbhzc:ng5o:1",
+              "type": "urn:gb-iish:property:cook-time:000024bb:gqbhzc:ng5o:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:taste:000024bd:gqbhzc:ng5o:1",
+              "type": "urn:gb-iish:property:taste:000024bd:gqbhzc:ng5o:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:rice-type:000024be:gqbhzc:ng5o:1",
+              "type": "urn:gb-iish:property:rice-type:000024be:gqbhzc:ng5o:1",
               "repeat": [
                 1,
                 1
@@ -443,7 +443,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:cook-finished:0000238d:gqbhzc:ng5o:1",
+          "type": "urn:gb-iish:event:cook-finished:0000238d:gqbhzc:ng5o:1",
           "description": {
             "en-US": "Cooking complete",
             "zh-CN": "烹饪完成",
@@ -453,7 +453,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:no-pot-warning:000024ba:gqbhzc:ng5o:1",
+          "type": "urn:gb-iish:event:no-pot-warning:000024ba:gqbhzc:ng5o:1",
           "description": {
             "en-US": "No inner pot alarm",
             "zh-CN": "无内锅报警",
@@ -465,7 +465,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:remote-control:00000003:gqbhzc:ng5o:1",
+      "type": "urn:gb-iish:service:remote-control:00000003:gqbhzc:ng5o:1",
       "description": {
         "en-US": "Remote control authorization",
         "zh-CN": "远程控制授权",
@@ -474,7 +474,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:remote-control:00000066:gqbhzc:ng5o:1",
+          "type": "urn:gb-iish:property:remote-control:00000066:gqbhzc:ng5o:1",
           "description": {
             "en-US": "Remote control authorization",
             "zh-CN": "远程控制授权",

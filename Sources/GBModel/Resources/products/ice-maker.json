@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:ice-maker:00003041:kjrar:lqkxuy:1",
+  "type": "urn:gb-iish:device:ice-maker:00003041:kjrar:lqkxuy:1",
   "description": {
     "en-US": "Ice maker",
     "zh-CN": "制冰机",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:kjrar:lqkxuy:1",
+      "type": "urn:gb-iish:service:device-info:00000000:kjrar:lqkxuy:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:kjrar:lqkxuy:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:kjrar:lqkxuy:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:ice-maker:0000040c:kjrar:lqkxuy:1",
+      "type": "urn:gb-iish:service:ice-maker:0000040c:kjrar:lqkxuy:1",
       "description": {
         "en-US": "Ice maker",
         "zh-CN": "制冰机",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:ice-size:00001451:kjrar:lqkxuy:1",
+          "type": "urn:gb-iish:property:ice-size:00001451:kjrar:lqkxuy:1",
           "description": {
             "en-US": "Ice cube size",
             "zh-CN": "制冰尺寸",
@@ -76,7 +76,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:work-status:00001452:kjrar:lqkxuy:1",
+          "type": "urn:gb-iish:property:work-status:00001452:kjrar:lqkxuy:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -108,7 +108,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:ice-maker-status:00001453:kjrar:lqkxuy:1",
+          "type": "urn:gb-iish:property:ice-maker-status:00001453:kjrar:lqkxuy:1",
           "description": {
             "en-US": "Ice maker status",
             "zh-CN": "制冰机状态",

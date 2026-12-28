@@ -20,9 +20,9 @@
 4. **设计与代码对齐 xiot-core 思路**：产品规范（`GBSpecification` / `gb-spec.json`）→ 产品模板（`GBDeviceTemplate`）→ 产品定义（`GBProductDefinition`）→ 运行时设备实例（`GBDeviceInstance` / `GBService` / `GBProperty`），约束与访问控制（`GBAccess` / `GBPropertyConstraint`）与数值缩放（`scale` 系数）统一校验。
 5. **规格以 Part 1 Markdown 为准**：`/Users/ouyang/works/gb-iish/gb-docs/gb-iot/智能家居互联互通_第1部分_局域网接入要求_12221500_清稿.md`。第 1 部分与第 2 部分操作码/mDNS 键不一致时以第 1 部分为准。**不要读取 `gb-iot/doc/` 里的 docx（用户明确要求）；只有用户明确核对原件时才动它**。
 6. 语言模式：Swift 5（`swiftLanguageModes: [.v5]`），最低 macOS 14 / iOS 17；库代码不得依赖 AppKit / UIKit / SwiftUI。
-7. 物模型 URN 命名空间固定为 `gb-t-46456`，不要再写回 `gb-spec`。
+7. 物模型 URN 命名空间固定为 `gb-iish`，不要再写回 `gb-spec`。
 8. 改动实现必须同步文档：`doc/DESIGN.md`、`doc/PAIRING_QR.md`（二维码格式）、本文件、`README.md`（如涉及）。
-10. **配网二维码格式属于共享契约**：模拟器展示二维码与 iPhone 扫描二维码必须通过 `GBDeviceQRCode.encodedString()` / `GBDeviceQRCode.parse(_:)`，不要在 App 内重复解析；修改格式需保持 `parse(_:)` 对旧格式向后兼容并同步文档与测试。
+10. **配网二维码格式属于共享契约**：模拟器展示二维码与 iPhone 扫描二维码必须通过 `GBDeviceQRCode.encodedString()` / `GBDeviceQRCode.parse(_:)`，不要在 App 内重复解析；修改格式需保持 `parse(_:)` 对 `gb://` 精简格式向后兼容并同步文档与测试。
 9. **所有 shell 命令使用绝对路径或先 `cd` 到本仓库目录**，避免 cwd 漂移写错文件。
 
 ## 模块速查
@@ -40,7 +40,7 @@ Sources/GBStack/        GBProtocol、GBStackEvent、GBACL、GBDeviceConfiguratio
                         GBDeviceServer+BLE（BLE 帧入口/断开）、GBDeviceServer+NetConfig（配网回调/结果上报）、
                         GBOTA（0x62–0x6E 模型/TLV8 编解码）、GBDeviceServer+OTA（OTA 回调/状态/上报与补报队列）
 Sources/GBPairing/      GBDeviceQRCode 配网二维码（附录 E.1 表 E.1 + base64url + m 厂商扩展，
-                        兼容旧版 gb://?... 与 gb-t-46456://add?v=1|2）编解码与校验；
+                        兼容解析旧版 gb://?... 精简格式）编解码与校验；
                         GBBLEAdvertisement 是 §8.1.2.1 表 8-1-7 BLE 广播解析/构造（服务 FFF0，特征 FFF1/FFF2）
 Sources/GBDeviceCoreKit/ 聚合 library product（@_exported 全部共享模块）
 Sources/GBInspectorKit/
@@ -65,7 +65,7 @@ Tests/                        GBCodecTests、GBCryptoTests、GBTransportTests、
 - BLE 配网（Part 1 §7.1.5 / §8.1.2.1 / §8.10）：GATT 服务 `0xFFF0`，特征 `0xFFF1`（Read+Notify，设备→控制器）与 `0xFFF2`（Write Without Response+Write，控制器→设备）；每条 ATT 写/通知承载一个完整传输帧（Group_Flag=0）。应用层 MSS = `max(23, ATT_MTU) - 7`（`GBStackConstants.bleMSS(forAttMTU:)`）。广播 AD0 Flags `02 01 06`，AD1 `0x16` 服务数据（UUID FFF0 LE、Version 1B、DID 11B、BrandID 1B、CategoryID 2B、DescriptionCode 3B、Capability 2B LE，能力位 10 置位时为 4 字符 ProductInfoQueryID，否则 0-4 字符 ExtendData；总长 27...31B）。已关联时能力位 11（`notConfigurable`）由设备置位。BLE（非 IP 承载）会话建立后加密帧使用 **4 字节 MIC**（`GBSessionCodec.nonIPMICLength`），关联与会话建立帧仍为 8 字节 MIC。
 - OTA（Part 1 §8.12，IF-12）：全部操作码仅在加密会话内处理，明文收到一律告警忽略。路径 A 为设备自升级：`0x62 AvailableUpdateReq`（`[TxID, HasUpdate]` + TLV8 0x01 NewVersion 1-64B、0x02 ReleaseNote ≤255B）→ 控制器 `0x63 AvailableUpdateRsp`（`[TxID, RetCode]`，仅匹配最近一次成功发送的 TxID）；`0x64/0x65` 读当前版本（成功 TLV8 0x01 CurrentVersion，缺失/空/无回调回 37，无读权限回 15）；`0x66` 升级指令 TLV8（0x01 Size u32LE 4B、0x02 Hash 32B、0x03 HashAlg 1B：1=SM3 2=SHA256 其他回 37、0x04 CurrentVersion 1-64B、0x05 NewVersion 1-64B、0x06 Url 1-255B 且必须以 `https://` 开头否则回 11、0x07 ReleaseNote 0-255B、0x08 Extend 0-255B；未知 tag 忽略，重复/长度/解析错误回 11，空 body 合法）→ `0x67`（`[TxID, RetCode]` + 成功 TLV8：0x01 UpgradeReady 1B 0 不升级/1 立即/2 延迟（>2 归一为 0）、0x02 JobID u32LE 仅 ready=1、0x03 DelaySeconds u32LE 仅 ready=2、0x04 Reason 非空截断 255B）；控制权限不足回 15。路径 A 不支持 `0x68/0x6A`：回 `0x69`/`0x6B` 固定结构，控制权限回 37，否则回 15。`0x6C ProgressReport`（`[0x6C, Progress 0-100]` + TLV8：最终结果才带 0x01 UpgradeStatus，有任务且 JobID≠0 带 0x02 JobID，失败带 0x03 Errno u16LE，成功带 0x04 NewVersion；无响应，发送给所有活跃读会话；无读会话时仅保留最新进度/最终结果，待新读会话建立后补报）→ `0x6D/0x6E` 状态查询（`[TxID, RetCode, DID11, Progress]` + 成功 TLV8：0x01 UpgradeStatus、0x02 JobID、0x03 Errno（仅失败）、0x04 NewVersion（仅成功）；无任务/无结果回 19，无读权限回 15，queryStatus 回调可覆盖内部状态；setOTAStatus 恢复状态但不发送 0x6C）。
 - NetConfig（§8.10）：`0x4F NetConfigReq`（TLV8：SSID 0x01 必填 1-32B、Password 0x02 必填 8-64B、Country 0x03 可选 2 大写字母、BSSID 0x04 可选 6B、Channel 0x05 可选 u16 LE、VendorData 0x0F 可选，未知 tag 忽略；截断/必填缺失或重复报错）→ `0x50 NetConfigResp`（`[retCode, statusReport]` 2 字节；仅 retCode=0 且设备 `netconfigStatusReport=true` 时 StatusReport=1）→ 当 StatusReport=1 设备在最近活跃的加密非 IP 会话上报 `0x51 NetConfigResult`（1 字节 StatusCode，控制器最多等 5 分钟）。IP 承载/权限不足/格式错误/未注册回调返回 RetCode 11。设备侧通过 `setNetConfigHandler` 接收请求，异步结果用 `reportNetConfigResult(_:)` 上报。
-- 配网二维码（附录 E.1）：`GBDeviceQRCode` 编码输出 `gb=<base64url(表 E.1 载荷)>&m=<v1. 厂商扩展>`；表 E.1 含 3B 头部（MSB 优先 Version/Capability/RFU）、VendorID 3B、BrandID 1B、PIQ、DescriptionCode 3B、11B E.1.7 静态口令、可选 Manu、2B 小端 CRC16/IH。能力位 2（`0x0004`）与 5（`0x0020`）必须同时置位，口令来源为 `0x03 scanProductQR`，No-OOB 禁止携带。`m` 的 `v1.` 扩展承载 DID 后 8B + 地址类型/长度/地址 + 大端端口。旧格式解析兼容但编码统一输出 E.1。细节与实现假设见 `doc/PAIRING_QR.md`。
+- 配网二维码（附录 E.1）：`GBDeviceQRCode` 编码输出 `gb=<base64url(表 E.1 载荷)>&m=<v1. 厂商扩展>`；表 E.1 含 3B 头部（MSB 优先 Version/Capability/RFU）、VendorID 3B、BrandID 1B、PIQ、DescriptionCode 3B、11B E.1.7 静态口令、可选 Manu、2B 小端 CRC16/IH。能力位 2（`0x0004`）与 5（`0x0020`）必须同时置位，口令来源为 `0x03 scanProductQR`，No-OOB 禁止携带。`m` 的 `v1.` 扩展承载 DID 后 8B + 地址类型/长度/地址 + 大端端口。`gb://` 精简格式解析兼容但编码统一输出 E.1；不再支持 `gb-t-46456://`。细节与实现假设见 `doc/PAIRING_QR.md`。
 - PAKE：`GBPAKE.kae` 32 字节 = Ka||Ke；`keyDerivationMaterial(ke:)` 内部取 IKM 前缀 16 字节，所以调用方传 `Data(kae.suffix(16))`。AttestReq 25 字节（I2RKey、nonce `0x41||0x00[11]`、明文 `Nonce16 | CertChainFlag1`，MIC8）。ProvisionConfig 用 Provision 密钥（`HKDF(ikm: kae.suffix(16), salt: kae(full32), info:"provision", 32)` → LTK 前 16、SK 后 16），nonce `0x43||0x00[11]`，TLV8：0x00 DID(11)、0x01 UTC(4 LE)、0x02 UnitID(11)、0x03 UnitName(≤16 UTF-8)；ProvisionResult nonce `0x44||0x00[11]`，成功 `0 | Enc(LTK_ID4)` 共 13 字节。LTK_ID = `SHA256(LTK)` 前 4 字节。
 - ACL：记录含 `cfgLTKID、ltkID、ltk、perm、ctrID、unitID、unitName`；权限 1 读、2 控制、3 全部。AssocQuery/AssocDelete 仅 ALL 权限；无权限时 Query 返回 NUM=0、Delete 逐条返回 RetCode=1 不删除。删除最后一条记录在回复/通知后执行恢复出厂设置（清会话、ACL、默认值、时间同步，并重开配置关联窗口）。
 - 业务层 TLV：业务 tag 2 字节 `CID<<8 | PID/AID/EID`（CID 高字节在前），嵌套 tag 1 字节 PID；变长长度 1 字节 <0x80，2 字节 `110xxxxx 10xxxxxx`，3 字节 `1110xxxx 10xxxxxx 10xxxxxx`（2048 编码为 `E0 A0 80`）。响应失败项 `[tag2][0x00][feedback u16 LE]`，成功项 `[tag2][varLen][value]`。定时写/调用校验顺序：14 时间未同步 → 12 Validtime 过期 → 13 不支持定时。
@@ -99,7 +99,7 @@ swift test
 
 测试位于 `Tests/`：
 
-- 协议栈测试（Codec / Crypto / Transport / Stack / Pairing）覆盖设备端与共享协议实现；`Tests/GBPairingTests/GBDeviceQRCodeTests.swift` 覆盖附录 E.1 载荷、CRC16/IH、E.1.7 口令、base64url、HTTPS fragment、`m` 厂商扩展、No-OOB 限制、旧版兼容与配置来源选择。
+- 协议栈测试（Codec / Crypto / Transport / Stack / Pairing）覆盖设备端与共享协议实现；`Tests/GBPairingTests/GBDeviceQRCodeTests.swift` 覆盖附录 E.1 载荷、CRC16/IH、E.1.7 口令、base64url、HTTPS fragment、`m` 厂商扩展、No-OOB 限制、`gb://` 精简格式兼容、`gb-t-46456://` 方案拒绝与配置来源选择。
 - BLE 测试：`Tests/GBPairingTests/GBBLEAdvertisementTests.swift` 覆盖广播布局/解析/校验；`Tests/GBStackTests/GBNetConfigTests.swift` 覆盖 TLV/响应/结果编解码与 MSS；`Tests/GBInspectorKitTests/GBInspectorBLEProvisioningTests.swift` 用 `handleBLEFrame`/`sendDatagram` 回环验证 BLE 同步、关联、4 字节 MIC 会话、NetConfig 成功/拒绝/失败/超时、StatusReport=0、ATT MTU 更新、断开清理及 IP 承载拒绝。
 - OTA 测试：`Tests/GBStackTests/GBOTATests.swift` 覆盖 0x62–0x6E 模型/TLV8 编解码与严格校验；`GBStackTests.swift` 覆盖设备端回调、版本/升级/状态、路径 A 0x68/0x6A 不支持、0x62/0x63 匹配、0x6C 进度/结果与待补报队列；`GBInspectorClientTests.swift` 的 `testOTAFlowWithLoopbackServer` 覆盖控制器 OTA 全流程。
 - 控制器测试位于 `Tests/GBInspectorKitTests/GBInspectorClientTests.swift`，全部为回环集成测试：用 `GBDeviceServer` 的真实协议实现配合 `sendDatagram` 重定向与客户端直连，无需真实网络或 mDNS：

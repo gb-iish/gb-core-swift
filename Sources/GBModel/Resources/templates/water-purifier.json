@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:water-purifier:00003434:gb:water-purifier:1",
+  "type": "urn:gb-iish:device:water-purifier:00003434:gb:water-purifier:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Water purifier product",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:water-purifier:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:water-purifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:water-purifier:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:water-purifier:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:water-purifier:00000403:gb:water-purifier:1",
+      "type": "urn:gb-iish:service:water-purifier:00000403:gb:water-purifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:work-status:00002ced:gb:water-purifier:1",
+          "type": "urn:gb-iish:property:work-status:00002ced:gb:water-purifier:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -118,7 +118,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:flush-status:00002cf0:gb:water-purifier:1",
+          "type": "urn:gb-iish:property:flush-status:00002cf0:gb:water-purifier:1",
           "description": {
             "en-US": "Filter cartridge rinse",
             "zh-CN": "滤芯冲洗",
@@ -157,7 +157,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:filter:0000000b:gb:water-purifier:1",
+      "type": "urn:gb-iish:service:filter:0000000b:gb:water-purifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -169,7 +169,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:filter-life-remained:0000183e:gb:water-purifier:1",
+          "type": "urn:gb-iish:property:filter-life-remained:0000183e:gb:water-purifier:1",
           "description": {
             "en-US": "Filter/filter cartridge remaining life",
             "zh-CN": "滤网/滤芯剩余寿命",
@@ -192,7 +192,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:filter-replace-reset:00001e15:gb:water-purifier:1",
+          "type": "urn:gb-iish:action:filter-replace-reset:00001e15:gb:water-purifier:1",
           "description": {
             "en-US": "Filter/filter cartridge replacement reset",
             "zh-CN": "滤网/滤芯更换复位",
@@ -208,7 +208,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:tds-detection:00000404:gb:water-purifier:1",
+      "type": "urn:gb-iish:service:tds-detection:00000404:gb:water-purifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -220,7 +220,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:purified-tds:00002cee:gb:water-purifier:1",
+          "type": "urn:gb-iish:property:purified-tds:00002cee:gb:water-purifier:1",
           "description": {
             "en-US": "Outlet water TDS",
             "zh-CN": "出水TDS",
@@ -241,7 +241,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:raw-tds:00002cef:gb:water-purifier:1",
+          "type": "urn:gb-iish:property:raw-tds:00002cef:gb:water-purifier:1",
           "description": {
             "en-US": "Inlet water TDS",
             "zh-CN": "入水TDS",

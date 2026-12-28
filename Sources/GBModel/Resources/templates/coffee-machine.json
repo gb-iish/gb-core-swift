@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:coffee-machine:00003438:gb:coffee-machine:1",
+  "type": "urn:gb-iish:device:coffee-machine:00003438:gb:coffee-machine:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Coffee machine",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:coffee-machine:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:coffee-machine:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:coffee-machine:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:coffee-machine:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:gb:coffee-machine:1",
+      "type": "urn:gb-iish:service:on-off:00000001:gb:coffee-machine:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gb:coffee-machine:1",
+          "type": "urn:gb-iish:property:on:00000065:gb:coffee-machine:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -92,7 +92,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:coffee-machine:00000406:gb:coffee-machine:1",
+      "type": "urn:gb-iish:service:coffee-machine:00000406:gb:coffee-machine:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -104,7 +104,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:00002db5:gb:coffee-machine:1",
+          "type": "urn:gb-iish:property:operation-mode:00002db5:gb:coffee-machine:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -186,7 +186,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:work-status:00002db6:gb:coffee-machine:1",
+          "type": "urn:gb-iish:property:work-status:00002db6:gb:coffee-machine:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -253,7 +253,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:start-brewing:00002db5:gb:coffee-machine:1",
+          "type": "urn:gb-iish:action:start-brewing:00002db5:gb:coffee-machine:1",
           "description": {
             "en-US": "Start making",
             "zh-CN": "开始制作",
@@ -262,7 +262,7 @@
           "x-required": true,
           "in": [
             {
-              "type": "urn:gb-t-46456:property:operation-mode:00002db5:gb:coffee-machine:1",
+              "type": "urn:gb-iish:property:operation-mode:00002db5:gb:coffee-machine:1",
               "repeat": [
                 1,
                 1
@@ -273,7 +273,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:stop:00000067:gb:coffee-machine:1",
+          "type": "urn:gb-iish:action:stop:00000067:gb:coffee-machine:1",
           "description": {
             "en-US": "Stop",
             "zh-CN": "停止",
@@ -287,7 +287,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:coffee-finished:00002db5:gb:coffee-machine:1",
+          "type": "urn:gb-iish:event:coffee-finished:00002db5:gb:coffee-machine:1",
           "description": {
             "en-US": "Coffee brewing complete",
             "zh-CN": "咖啡制作完成",
@@ -301,7 +301,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:remote-control:00000003:gb:coffee-machine:1",
+      "type": "urn:gb-iish:service:remote-control:00000003:gb:coffee-machine:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -313,7 +313,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:remote-control:00000066:gb:coffee-machine:1",
+          "type": "urn:gb-iish:property:remote-control:00000066:gb:coffee-machine:1",
           "description": {
             "en-US": "Remote control authorization",
             "zh-CN": "远程控制授权",

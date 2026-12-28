@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:air-purifier:00003241:gb:air-purifier:1",
+  "type": "urn:gb-iish:device:air-purifier:00003241:gb:air-purifier:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Air purifier",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:air-purifier:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:air-purifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:air-purifier:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:air-purifier:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:gb:air-purifier:1",
+      "type": "urn:gb-iish:service:on-off:00000001:gb:air-purifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gb:air-purifier:1",
+          "type": "urn:gb-iish:property:on:00000065:gb:air-purifier:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -92,7 +92,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:air-purifier:00000209:gb:air-purifier:1",
+      "type": "urn:gb-iish:service:air-purifier:00000209:gb:air-purifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -104,7 +104,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:00001f41:gb:air-purifier:1",
+          "type": "urn:gb-iish:property:operation-mode:00001f41:gb:air-purifier:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -146,7 +146,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:anion-status:00001f43:gb:air-purifier:1",
+          "type": "urn:gb-iish:property:anion-status:00001f43:gb:air-purifier:1",
           "description": {
             "en-US": "Negative ion function",
             "zh-CN": "负离子功能",
@@ -183,7 +183,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:door-open-alarm:00001f41:gb:air-purifier:1",
+          "type": "urn:gb-iish:event:door-open-alarm:00001f41:gb:air-purifier:1",
           "description": {
             "en-US": "Door/lid opened",
             "zh-CN": "门盖被打开",
@@ -197,7 +197,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:fan-control:0000020a:gb:air-purifier:1",
+      "type": "urn:gb-iish:service:fan-control:0000020a:gb:air-purifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -209,7 +209,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:wind-speed:00001f46:gb:air-purifier:1",
+          "type": "urn:gb-iish:property:wind-speed:00001f46:gb:air-purifier:1",
           "description": {
             "en-US": "Wind speed level",
             "zh-CN": "风速档位",
@@ -264,7 +264,7 @@
     {
       "x-required": true,
       "iid": 5,
-      "type": "urn:gb-t-46456:service:environment-data:00000006:gb:air-purifier:1",
+      "type": "urn:gb-iish:service:environment-data:00000006:gb:air-purifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -276,7 +276,7 @@
       "properties": [
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:air-quality:00001f42:gb:air-purifier:1",
+          "type": "urn:gb-iish:property:air-quality:00001f42:gb:air-purifier:1",
           "description": {
             "en-US": "Air quality level",
             "zh-CN": "空气质量等级",
@@ -341,7 +341,7 @@
         },
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:indoor-pm2p5-value:00001e17:gb:air-purifier:1",
+          "type": "urn:gb-iish:property:indoor-pm2p5-value:00001e17:gb:air-purifier:1",
           "description": {
             "en-US": "Indoor PM2.5 concentration",
             "zh-CN": "室内PM2.5浓度",
@@ -362,7 +362,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:indoor-pm10-value:00001f45:gb:air-purifier:1",
+          "type": "urn:gb-iish:property:indoor-pm10-value:00001f45:gb:air-purifier:1",
           "description": {
             "en-US": "Indoor PM10 concentration",
             "zh-CN": "室内PM10浓度",
@@ -383,7 +383,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:ch2o-value:00001f44:gb:air-purifier:1",
+          "type": "urn:gb-iish:property:ch2o-value:00001f44:gb:air-purifier:1",
           "description": {
             "en-US": "Formaldehyde concentration",
             "zh-CN": "甲醛浓度",
@@ -410,7 +410,7 @@
     {
       "x-required": true,
       "iid": 6,
-      "type": "urn:gb-t-46456:service:filter:0000000b:gb:air-purifier:1",
+      "type": "urn:gb-iish:service:filter:0000000b:gb:air-purifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -422,7 +422,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:filter-life-remained:0000183e:gb:air-purifier:1",
+          "type": "urn:gb-iish:property:filter-life-remained:0000183e:gb:air-purifier:1",
           "description": {
             "en-US": "Filter/filter cartridge remaining life",
             "zh-CN": "滤网/滤芯剩余寿命",
@@ -445,7 +445,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:filter-replace-reset:00001e15:gb:air-purifier:1",
+          "type": "urn:gb-iish:action:filter-replace-reset:00001e15:gb:air-purifier:1",
           "description": {
             "en-US": "Filter/filter cartridge replacement reset",
             "zh-CN": "滤网/滤芯更换复位",
@@ -459,7 +459,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:filter-replace-reminder:00001e15:gb:air-purifier:1",
+          "type": "urn:gb-iish:event:filter-replace-reminder:00001e15:gb:air-purifier:1",
           "description": {
             "en-US": "Filter/filter cartridge replacement reminder",
             "zh-CN": "滤网/滤芯更换提醒",
@@ -473,7 +473,7 @@
     {
       "x-required": true,
       "iid": 7,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:gb:air-purifier:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:gb:air-purifier:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -485,7 +485,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:gb:air-purifier:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:gb:air-purifier:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",

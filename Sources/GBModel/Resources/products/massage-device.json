@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:massage-device:00003730:shbw:ixmbj8:1",
+  "type": "urn:gb-iish:device:massage-device:00003730:shbw:ixmbj8:1",
   "description": {
     "en-US": "Massage appliance",
     "zh-CN": "按摩器具",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:shbw:ixmbj8:1",
+      "type": "urn:gb-iish:service:device-info:00000000:shbw:ixmbj8:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:shbw:ixmbj8:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:shbw:ixmbj8:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:massager:00001300:shbw:ixmbj8:1",
+      "type": "urn:gb-iish:service:massager:00001300:shbw:ixmbj8:1",
       "description": {
         "en-US": "Massager",
         "zh-CN": "按摩器",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:target-water-temperature:00003779:shbw:ixmbj8:1",
+          "type": "urn:gb-iish:property:target-water-temperature:00003779:shbw:ixmbj8:1",
           "description": {
             "en-US": "Set water temperature",
             "zh-CN": "设置水温",
@@ -65,7 +65,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:water-temperature:00002070:shbw:ixmbj8:1",
+          "type": "urn:gb-iish:property:water-temperature:00002070:shbw:ixmbj8:1",
           "description": {
             "en-US": "Current water temperature",
             "zh-CN": "当前水温",
@@ -86,7 +86,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:target-time:0000377d:shbw:ixmbj8:1",
+          "type": "urn:gb-iish:property:target-time:0000377d:shbw:ixmbj8:1",
           "description": {
             "en-US": "Set time",
             "zh-CN": "设置时间",
@@ -107,7 +107,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:remaining-time:0000377e:shbw:ixmbj8:1",
+          "type": "urn:gb-iish:property:remaining-time:0000377e:shbw:ixmbj8:1",
           "description": {
             "en-US": "Remaining run time",
             "zh-CN": "剩余运行时间",
@@ -127,7 +127,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:massage-status:0000377b:shbw:ixmbj8:1",
+          "type": "urn:gb-iish:property:massage-status:0000377b:shbw:ixmbj8:1",
           "description": {
             "en-US": "Massage function",
             "zh-CN": "按摩功能",
@@ -160,7 +160,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:massage-strength:0000377c:shbw:ixmbj8:1",
+          "type": "urn:gb-iish:property:massage-strength:0000377c:shbw:ixmbj8:1",
           "description": {
             "en-US": "Massage intensity",
             "zh-CN": "按摩强度",

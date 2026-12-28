@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:microwave-oven:00003334:gb:microwave-oven:1",
+  "type": "urn:gb-iish:device:microwave-oven:00003334:gb:microwave-oven:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Microwave oven",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:microwave-oven:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:microwave-oven:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:microwave-oven:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:microwave-oven:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:microwave-oven:00000301:gb:microwave-oven:1",
+      "type": "urn:gb-iish:service:microwave-oven:00000301:gb:microwave-oven:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:work-status:000023f3:gb:microwave-oven:1",
+          "type": "urn:gb-iish:property:work-status:000023f3:gb:microwave-oven:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -110,7 +110,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:power-level:000023f1:gb:microwave-oven:1",
+          "type": "urn:gb-iish:property:power-level:000023f1:gb:microwave-oven:1",
           "description": {
             "en-US": "Heat level",
             "zh-CN": "火力档位",
@@ -168,7 +168,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:target-cook-temperature:000023f2:gb:microwave-oven:1",
+          "type": "urn:gb-iish:property:target-cook-temperature:000023f2:gb:microwave-oven:1",
           "description": {
             "en-US": "Set cooking temperature",
             "zh-CN": "设置烹饪温度",
@@ -190,7 +190,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:cook-time:000023f4:gb:microwave-oven:1",
+          "type": "urn:gb-iish:property:cook-time:000023f4:gb:microwave-oven:1",
           "description": {
             "en-US": "Set cooking time",
             "zh-CN": "设置烹饪时间",
@@ -214,7 +214,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:start:00000065:gb:microwave-oven:1",
+          "type": "urn:gb-iish:action:start:00000065:gb:microwave-oven:1",
           "description": {
             "en-US": "Start",
             "zh-CN": "启动",
@@ -226,7 +226,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:pause:00000066:gb:microwave-oven:1",
+          "type": "urn:gb-iish:action:pause:00000066:gb:microwave-oven:1",
           "description": {
             "en-US": "Pause",
             "zh-CN": "暂停",
@@ -238,7 +238,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:action:stop:00000067:gb:microwave-oven:1",
+          "type": "urn:gb-iish:action:stop:00000067:gb:microwave-oven:1",
           "description": {
             "en-US": "Stop",
             "zh-CN": "停止",
@@ -250,7 +250,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:action:start-cooking:000023f1:gb:microwave-oven:1",
+          "type": "urn:gb-iish:action:start-cooking:000023f1:gb:microwave-oven:1",
           "description": {
             "en-US": "Start cooking program",
             "zh-CN": "开始烹饪程序",
@@ -259,21 +259,21 @@
           "x-required": true,
           "in": [
             {
-              "type": "urn:gb-t-46456:property:power-level:000023f1:gb:microwave-oven:1",
+              "type": "urn:gb-iish:property:power-level:000023f1:gb:microwave-oven:1",
               "repeat": [
                 0,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:target-cook-temperature:000023f2:gb:microwave-oven:1",
+              "type": "urn:gb-iish:property:target-cook-temperature:000023f2:gb:microwave-oven:1",
               "repeat": [
                 0,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:cook-time:000023f4:gb:microwave-oven:1",
+              "type": "urn:gb-iish:property:cook-time:000023f4:gb:microwave-oven:1",
               "repeat": [
                 1,
                 1
@@ -286,7 +286,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:cook-finished:0000238d:gb:microwave-oven:1",
+          "type": "urn:gb-iish:event:cook-finished:0000238d:gb:microwave-oven:1",
           "description": {
             "en-US": "Cooking complete",
             "zh-CN": "烹饪完成",
@@ -300,7 +300,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:remote-control:00000003:gb:microwave-oven:1",
+      "type": "urn:gb-iish:service:remote-control:00000003:gb:microwave-oven:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -312,7 +312,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:remote-control:00000066:gb:microwave-oven:1",
+          "type": "urn:gb-iish:property:remote-control:00000066:gb:microwave-oven:1",
           "description": {
             "en-US": "Remote control authorization",
             "zh-CN": "远程控制授权",

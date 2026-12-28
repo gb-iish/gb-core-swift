@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:central-air-conditioner:00003232:kikoxb:byu4e1:1",
+  "type": "urn:gb-iish:device:central-air-conditioner:00003232:kikoxb:byu4e1:1",
   "description": {
     "en-US": "Household central air conditioner",
     "zh-CN": "家用中央空调",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:kikoxb:byu4e1:1",
+      "type": "urn:gb-iish:service:device-info:00000000:kikoxb:byu4e1:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:kikoxb:byu4e1:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:kikoxb:byu4e1:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:kikoxb:byu4e1:1",
+      "type": "urn:gb-iish:service:on-off:00000001:kikoxb:byu4e1:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:kikoxb:byu4e1:1",
+          "type": "urn:gb-iish:property:on:00000065:kikoxb:byu4e1:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:central-air-conditioner:00000204:kikoxb:byu4e1:1",
+      "type": "urn:gb-iish:service:central-air-conditioner:00000204:kikoxb:byu4e1:1",
       "description": {
         "en-US": "Central air conditioner",
         "zh-CN": "中央空调",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:00001d4d:kikoxb:byu4e1:1",
+          "type": "urn:gb-iish:property:operation-mode:00001d4d:kikoxb:byu4e1:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -146,7 +146,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:target-temperature:00001d4e:kikoxb:byu4e1:1",
+          "type": "urn:gb-iish:property:target-temperature:00001d4e:kikoxb:byu4e1:1",
           "description": {
             "en-US": "Set temperature",
             "zh-CN": "设置温度",
@@ -168,7 +168,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:sleep-mode:00001d54:kikoxb:byu4e1:1",
+          "type": "urn:gb-iish:property:sleep-mode:00001d54:kikoxb:byu4e1:1",
           "description": {
             "en-US": "Sleep mode",
             "zh-CN": "睡眠模式",
@@ -201,7 +201,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:eco-mode:00001d56:kikoxb:byu4e1:1",
+          "type": "urn:gb-iish:property:eco-mode:00001d56:kikoxb:byu4e1:1",
           "description": {
             "en-US": "ECO mode",
             "zh-CN": "ECO模式",
@@ -234,7 +234,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:rapid-mode:00001db1:kikoxb:byu4e1:1",
+          "type": "urn:gb-iish:property:rapid-mode:00001db1:kikoxb:byu4e1:1",
           "description": {
             "en-US": "High-power mode",
             "zh-CN": "强力模式",
@@ -267,7 +267,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:auto-wind-status:00001d58:kikoxb:byu4e1:1",
+          "type": "urn:gb-iish:property:auto-wind-status:00001d58:kikoxb:byu4e1:1",
           "description": {
             "en-US": "Auto airflow switch",
             "zh-CN": "自动风开关",
@@ -304,7 +304,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:wind-speed:00000203:kikoxb:byu4e1:1",
+      "type": "urn:gb-iish:service:wind-speed:00000203:kikoxb:byu4e1:1",
       "description": {
         "en-US": "Wind speed",
         "zh-CN": "风速",
@@ -313,7 +313,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:wind-speed:00001d4f:kikoxb:byu4e1:1",
+          "type": "urn:gb-iish:property:wind-speed:00001d4f:kikoxb:byu4e1:1",
           "description": {
             "en-US": "Wind speed level",
             "zh-CN": "风速档位",
@@ -362,7 +362,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:wind-speed-value:00001d50:kikoxb:byu4e1:1",
+          "type": "urn:gb-iish:property:wind-speed-value:00001d50:kikoxb:byu4e1:1",
           "description": {
             "en-US": "Stepless airflow control",
             "zh-CN": "无级调风",
@@ -387,7 +387,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:wind-direction:00000202:kikoxb:byu4e1:1",
+      "type": "urn:gb-iish:service:wind-direction:00000202:kikoxb:byu4e1:1",
       "description": {
         "en-US": "Wind direction",
         "zh-CN": "风向",
@@ -396,7 +396,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:wind-direction-vertical:00001d51:kikoxb:byu4e1:1",
+          "type": "urn:gb-iish:property:wind-direction-vertical:00001d51:kikoxb:byu4e1:1",
           "description": {
             "en-US": "Vertical swing",
             "zh-CN": "上下摆风",
@@ -469,7 +469,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:wind-direction-horizontal:00001d52:kikoxb:byu4e1:1",
+          "type": "urn:gb-iish:property:wind-direction-horizontal:00001d52:kikoxb:byu4e1:1",
           "description": {
             "en-US": "Horizontal swing",
             "zh-CN": "左右摆风",
@@ -546,7 +546,7 @@
     },
     {
       "iid": 6,
-      "type": "urn:gb-t-46456:service:fault-alert:00000213:kikoxb:byu4e1:1",
+      "type": "urn:gb-iish:service:fault-alert:00000213:kikoxb:byu4e1:1",
       "description": {
         "en-US": "Faults and alerts",
         "zh-CN": "故障与提醒",
@@ -555,7 +555,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00001db2:kikoxb:byu4e1:1",
+          "type": "urn:gb-iish:property:err-list:00001db2:kikoxb:byu4e1:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

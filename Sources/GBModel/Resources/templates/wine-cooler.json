@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:wine-cooler:00003038:gb:wine-cooler:1",
+  "type": "urn:gb-iish:device:wine-cooler:00003038:gb:wine-cooler:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Wine cooler",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:wine-cooler:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:wine-cooler:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:wine-cooler:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:wine-cooler:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:wine-storage-compartment:00000104:gb:wine-cooler:1",
+      "type": "urn:gb-iish:service:wine-storage-compartment:00000104:gb:wine-cooler:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:target-temperature:000013ed:gb:wine-cooler:1",
+          "type": "urn:gb-iish:property:target-temperature:000013ed:gb:wine-cooler:1",
           "description": {
             "en-US": "Wine compartment set temperature",
             "zh-CN": "储酒间室设置温度",
@@ -76,7 +76,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:current-temperature:000013ee:gb:wine-cooler:1",
+          "type": "urn:gb-iish:property:current-temperature:000013ee:gb:wine-cooler:1",
           "description": {
             "en-US": "Wine compartment current temperature",
             "zh-CN": "储酒间室当前温度",
@@ -103,7 +103,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:fault-alert:0000010c:gb:wine-cooler:1",
+      "type": "urn:gb-iish:service:fault-alert:0000010c:gb:wine-cooler:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -115,7 +115,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:000013f0:gb:wine-cooler:1",
+          "type": "urn:gb-iish:property:err-list:000013f0:gb:wine-cooler:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",
@@ -140,7 +140,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:chamber-type:000013ef:gb:wine-cooler:1",
+          "type": "urn:gb-iish:property:chamber-type:000013ef:gb:wine-cooler:1",
           "description": {
             "en-US": "Wine compartment type",
             "zh-CN": "储酒间室类型",
@@ -191,7 +191,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:door-open-overtime:000013ed:gb:wine-cooler:1",
+          "type": "urn:gb-iish:event:door-open-overtime:000013ed:gb:wine-cooler:1",
           "description": {
             "en-US": "Door-open timeout reminder",
             "zh-CN": "开门超时提醒",
@@ -200,7 +200,7 @@
           "x-required": true,
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:chamber-type:000013ef:gb:wine-cooler:1",
+              "type": "urn:gb-iish:property:chamber-type:000013ef:gb:wine-cooler:1",
               "repeat": [
                 1,
                 1

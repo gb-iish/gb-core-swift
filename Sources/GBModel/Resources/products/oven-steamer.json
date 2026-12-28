@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:oven-steamer:00003330:gdmyt:zqw0f7:1",
+  "type": "urn:gb-iish:device:oven-steamer:00003330:gdmyt:zqw0f7:1",
   "description": {
     "en-US": "Electric oven, electric steamer, microwave-steam-bake combi oven",
     "zh-CN": "电烤箱、电蒸箱、微蒸烤一体机",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gdmyt:zqw0f7:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gdmyt:zqw0f7:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gdmyt:zqw0f7:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gdmyt:zqw0f7:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:gdmyt:zqw0f7:1",
+      "type": "urn:gb-iish:service:on-off:00000001:gdmyt:zqw0f7:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gdmyt:zqw0f7:1",
+          "type": "urn:gb-iish:property:on:00000065:gdmyt:zqw0f7:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:cooking:00000300:gdmyt:zqw0f7:1",
+      "type": "urn:gb-iish:service:cooking:00000300:gdmyt:zqw0f7:1",
       "description": {
         "en-US": "Steam and bake cooking",
         "zh-CN": "蒸烤烹饪",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:0000238d:gdmyt:zqw0f7:1",
+          "type": "urn:gb-iish:property:operation-mode:0000238d:gdmyt:zqw0f7:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -258,7 +258,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:work-status:0000238e:gdmyt:zqw0f7:1",
+          "type": "urn:gb-iish:property:work-status:0000238e:gdmyt:zqw0f7:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -354,7 +354,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:target-cook-temperature:0000238f:gdmyt:zqw0f7:1",
+          "type": "urn:gb-iish:property:target-cook-temperature:0000238f:gdmyt:zqw0f7:1",
           "description": {
             "en-US": "Set cooking temperature",
             "zh-CN": "设置烹饪温度",
@@ -375,7 +375,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:current-cook-temperature:00002390:gdmyt:zqw0f7:1",
+          "type": "urn:gb-iish:property:current-cook-temperature:00002390:gdmyt:zqw0f7:1",
           "description": {
             "en-US": "Current cooking temperature",
             "zh-CN": "当前烹饪温度",
@@ -395,7 +395,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:cook-time:00002391:gdmyt:zqw0f7:1",
+          "type": "urn:gb-iish:property:cook-time:00002391:gdmyt:zqw0f7:1",
           "description": {
             "en-US": "Set cooking time",
             "zh-CN": "设置烹饪时间",
@@ -416,7 +416,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:remaining-cook-time:00002392:gdmyt:zqw0f7:1",
+          "type": "urn:gb-iish:property:remaining-cook-time:00002392:gdmyt:zqw0f7:1",
           "description": {
             "en-US": "Remaining cooking time",
             "zh-CN": "剩余烹饪时间",
@@ -436,7 +436,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:door-status:00001713:gdmyt:zqw0f7:1",
+          "type": "urn:gb-iish:property:door-status:00001713:gdmyt:zqw0f7:1",
           "description": {
             "en-US": "Door status",
             "zh-CN": "门状态",
@@ -470,7 +470,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:start:00000065:gdmyt:zqw0f7:1",
+          "type": "urn:gb-iish:action:start:00000065:gdmyt:zqw0f7:1",
           "description": {
             "en-US": "Start",
             "zh-CN": "启动",
@@ -481,7 +481,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:pause:00000066:gdmyt:zqw0f7:1",
+          "type": "urn:gb-iish:action:pause:00000066:gdmyt:zqw0f7:1",
           "description": {
             "en-US": "Pause",
             "zh-CN": "暂停",
@@ -492,7 +492,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:action:stop:00000067:gdmyt:zqw0f7:1",
+          "type": "urn:gb-iish:action:stop:00000067:gdmyt:zqw0f7:1",
           "description": {
             "en-US": "Stop",
             "zh-CN": "停止",
@@ -503,7 +503,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:action:start-cooking:0000238d:gdmyt:zqw0f7:1",
+          "type": "urn:gb-iish:action:start-cooking:0000238d:gdmyt:zqw0f7:1",
           "description": {
             "en-US": "Start cooking program",
             "zh-CN": "开始烹饪程序",
@@ -511,21 +511,21 @@
           },
           "in": [
             {
-              "type": "urn:gb-t-46456:property:operation-mode:0000238d:gdmyt:zqw0f7:1",
+              "type": "urn:gb-iish:property:operation-mode:0000238d:gdmyt:zqw0f7:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:target-cook-temperature:0000238f:gdmyt:zqw0f7:1",
+              "type": "urn:gb-iish:property:target-cook-temperature:0000238f:gdmyt:zqw0f7:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:cook-time:00002391:gdmyt:zqw0f7:1",
+              "type": "urn:gb-iish:property:cook-time:00002391:gdmyt:zqw0f7:1",
               "repeat": [
                 1,
                 1
@@ -538,7 +538,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:cook-finished:0000238d:gdmyt:zqw0f7:1",
+          "type": "urn:gb-iish:event:cook-finished:0000238d:gdmyt:zqw0f7:1",
           "description": {
             "en-US": "Cooking complete",
             "zh-CN": "烹饪完成",
@@ -548,7 +548,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:water-lack-alarm:00001e79:gdmyt:zqw0f7:1",
+          "type": "urn:gb-iish:event:water-lack-alarm:00001e79:gdmyt:zqw0f7:1",
           "description": {
             "en-US": "Water shortage alarm",
             "zh-CN": "缺水告警",
@@ -560,7 +560,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:remote-control:00000003:gdmyt:zqw0f7:1",
+      "type": "urn:gb-iish:service:remote-control:00000003:gdmyt:zqw0f7:1",
       "description": {
         "en-US": "Remote control authorization",
         "zh-CN": "远程控制授权",
@@ -569,7 +569,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:remote-control:00000066:gdmyt:zqw0f7:1",
+          "type": "urn:gb-iish:property:remote-control:00000066:gdmyt:zqw0f7:1",
           "description": {
             "en-US": "Remote control authorization",
             "zh-CN": "远程控制授权",
@@ -605,7 +605,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:lighting:00000004:gdmyt:zqw0f7:1",
+      "type": "urn:gb-iish:service:lighting:00000004:gdmyt:zqw0f7:1",
       "description": {
         "en-US": "Lighting",
         "zh-CN": "照明",
@@ -614,7 +614,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:light-on-off:0000006e:gdmyt:zqw0f7:1",
+          "type": "urn:gb-iish:property:light-on-off:0000006e:gdmyt:zqw0f7:1",
           "description": {
             "en-US": "Lighting switch",
             "zh-CN": "照明开关",

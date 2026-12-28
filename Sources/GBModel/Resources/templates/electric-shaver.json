@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:electric-shaver:00003632:gb:electric-shaver:1",
+  "type": "urn:gb-iish:device:electric-shaver:00003632:gb:electric-shaver:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Electric shaver",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:electric-shaver:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:electric-shaver:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:electric-shaver:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:electric-shaver:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:gb:electric-shaver:1",
+      "type": "urn:gb-iish:service:on-off:00000001:gb:electric-shaver:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gb:electric-shaver:1",
+          "type": "urn:gb-iish:property:on:00000065:gb:electric-shaver:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -92,7 +92,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:battery:00000005:gb:electric-shaver:1",
+      "type": "urn:gb-iish:service:battery:00000005:gb:electric-shaver:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -104,7 +104,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:gb:electric-shaver:1",
+          "type": "urn:gb-iish:property:battery:0000006a:gb:electric-shaver:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",
@@ -125,7 +125,7 @@
         },
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:charging-status:0000006b:gb:electric-shaver:1",
+          "type": "urn:gb-iish:property:charging-status:0000006b:gb:electric-shaver:1",
           "description": {
             "en-US": "Battery charging status",
             "zh-CN": "电池充电状态",
@@ -169,7 +169,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:low-battery-alarm:00000065:gb:electric-shaver:1",
+          "type": "urn:gb-iish:event:low-battery-alarm:00000065:gb:electric-shaver:1",
           "description": {
             "en-US": "Low battery alarm",
             "zh-CN": "低电量告警",
@@ -183,7 +183,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:razor:00000601:gb:electric-shaver:1",
+      "type": "urn:gb-iish:service:razor:00000601:gb:electric-shaver:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -195,7 +195,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:razor-duration:00003521:gb:electric-shaver:1",
+          "type": "urn:gb-iish:property:razor-duration:00003521:gb:electric-shaver:1",
           "description": {
             "en-US": "Blade life",
             "zh-CN": "刀头寿命",

@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:range-hood:00003343:fmrz:afmw:1",
+  "type": "urn:gb-iish:device:range-hood:00003343:fmrz:afmw:1",
   "description": {
     "en-US": "Range hood",
     "zh-CN": "吸油烟机",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:fmrz:afmw:1",
+      "type": "urn:gb-iish:service:device-info:00000000:fmrz:afmw:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:fmrz:afmw:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:fmrz:afmw:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:fmrz:afmw:1",
+      "type": "urn:gb-iish:service:on-off:00000001:fmrz:afmw:1",
       "description": {
         "en-US": "On-off",
         "zh-CN": "开关",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:fmrz:afmw:1",
+          "type": "urn:gb-iish:property:on:00000065:fmrz:afmw:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -80,7 +80,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:range-hood:00000305:fmrz:afmw:1",
+      "type": "urn:gb-iish:service:range-hood:00000305:fmrz:afmw:1",
       "description": {
         "en-US": "Range hood",
         "zh-CN": "油烟机",
@@ -89,7 +89,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:work-status:00002581:fmrz:afmw:1",
+          "type": "urn:gb-iish:property:work-status:00002581:fmrz:afmw:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -137,7 +137,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:gesture-ctr-status:00002583:fmrz:afmw:1",
+          "type": "urn:gb-iish:property:gesture-ctr-status:00002583:fmrz:afmw:1",
           "description": {
             "en-US": "Gesture control function",
             "zh-CN": "手势控制功能",
@@ -170,7 +170,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:delay-status:00002584:fmrz:afmw:1",
+          "type": "urn:gb-iish:property:delay-status:00002584:fmrz:afmw:1",
           "description": {
             "en-US": "Delayed power-off function",
             "zh-CN": "延时关机功能",
@@ -203,7 +203,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:delay-time:00002585:fmrz:afmw:1",
+          "type": "urn:gb-iish:property:delay-time:00002585:fmrz:afmw:1",
           "description": {
             "en-US": "Delayed power-off time",
             "zh-CN": "延时关机时间",
@@ -228,7 +228,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:wind-speed:00000306:fmrz:afmw:1",
+      "type": "urn:gb-iish:service:wind-speed:00000306:fmrz:afmw:1",
       "description": {
         "en-US": "Wind speed",
         "zh-CN": "风速",
@@ -237,7 +237,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:wind-speed:00002582:fmrz:afmw:1",
+          "type": "urn:gb-iish:property:wind-speed:00002582:fmrz:afmw:1",
           "description": {
             "en-US": "Wind speed level",
             "zh-CN": "风速档位",
@@ -290,7 +290,7 @@
     },
     {
       "iid": 5,
-      "type": "urn:gb-t-46456:service:lighting:00000004:fmrz:afmw:1",
+      "type": "urn:gb-iish:service:lighting:00000004:fmrz:afmw:1",
       "description": {
         "en-US": "Lighting",
         "zh-CN": "照明",
@@ -299,7 +299,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:light-on-off:0000006e:fmrz:afmw:1",
+          "type": "urn:gb-iish:property:light-on-off:0000006e:fmrz:afmw:1",
           "description": {
             "en-US": "Lighting switch",
             "zh-CN": "照明开关",
@@ -336,7 +336,7 @@
     },
     {
       "iid": 6,
-      "type": "urn:gb-t-46456:service:range-hood-stove-linkage:00000307:fmrz:afmw:1",
+      "type": "urn:gb-iish:service:range-hood-stove-linkage:00000307:fmrz:afmw:1",
       "description": {
         "en-US": "Cooker hood-stove linkage",
         "zh-CN": "烟灶联动",
@@ -345,7 +345,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:rs-linkage-switch:00002586:fmrz:afmw:1",
+          "type": "urn:gb-iish:property:rs-linkage-switch:00002586:fmrz:afmw:1",
           "description": {
             "en-US": "Cooker hood-stove linkage function switch",
             "zh-CN": "烟灶联动功能开关",
@@ -378,7 +378,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:rs-linkage-status:00002587:fmrz:afmw:1",
+          "type": "urn:gb-iish:property:rs-linkage-status:00002587:fmrz:afmw:1",
           "description": {
             "en-US": "Cooker hood-stove linkage binding status",
             "zh-CN": "烟灶联动绑定状态",

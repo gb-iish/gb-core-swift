@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:smart-lock:00004f30:yurj:cb9y5o:1",
+  "type": "urn:gb-iish:device:smart-lock:00004f30:yurj:cb9y5o:1",
   "description": {
     "en-US": "Smart lock",
     "zh-CN": "智能锁",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:yurj:cb9y5o:1",
+      "type": "urn:gb-iish:service:device-info:00000000:yurj:cb9y5o:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:yurj:cb9y5o:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:yurj:cb9y5o:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:door:00000c00:yurj:cb9y5o:1",
+      "type": "urn:gb-iish:service:door:00000c00:yurj:cb9y5o:1",
       "description": {
         "en-US": "Door",
         "zh-CN": "门",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:entry-lock-status:000059d9:yurj:cb9y5o:1",
+          "type": "urn:gb-iish:property:entry-lock-status:000059d9:yurj:cb9y5o:1",
           "description": {
             "en-US": "Entry door lock status",
             "zh-CN": "入户门锁状态",
@@ -119,7 +119,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:battery:00000005:yurj:cb9y5o:1",
+      "type": "urn:gb-iish:service:battery:00000005:yurj:cb9y5o:1",
       "description": {
         "en-US": "Battery",
         "zh-CN": "电池",
@@ -128,7 +128,7 @@
       "properties": [
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:battery:0000006a:yurj:cb9y5o:1",
+          "type": "urn:gb-iish:property:battery:0000006a:yurj:cb9y5o:1",
           "description": {
             "en-US": "Battery level",
             "zh-CN": "电池电量",
@@ -152,7 +152,7 @@
     },
     {
       "iid": 4,
-      "type": "urn:gb-t-46456:service:door-lock:00000c01:yurj:cb9y5o:1",
+      "type": "urn:gb-iish:service:door-lock:00000c01:yurj:cb9y5o:1",
       "description": {
         "en-US": "Door lock",
         "zh-CN": "门锁",
@@ -161,7 +161,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:open-way:000059da:yurj:cb9y5o:1",
+          "type": "urn:gb-iish:property:open-way:000059da:yurj:cb9y5o:1",
           "description": {
             "en-US": "Unlock type",
             "zh-CN": "开锁类型",
@@ -256,7 +256,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:alarm-type:000059db:yurj:cb9y5o:1",
+          "type": "urn:gb-iish:property:alarm-type:000059db:yurj:cb9y5o:1",
           "description": {
             "en-US": "Alarm type",
             "zh-CN": "告警类型",
@@ -343,7 +343,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:cert-id:000059dc:yurj:cb9y5o:1",
+          "type": "urn:gb-iish:property:cert-id:000059dc:yurj:cb9y5o:1",
           "description": {
             "en-US": "Credential number",
             "zh-CN": "凭证编号",
@@ -360,7 +360,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:doorbell-ring:000059d9:yurj:cb9y5o:1",
+          "type": "urn:gb-iish:event:doorbell-ring:000059d9:yurj:cb9y5o:1",
           "description": {
             "en-US": "Doorbell call",
             "zh-CN": "门铃呼叫",
@@ -370,7 +370,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:unlock-notice:000059da:yurj:cb9y5o:1",
+          "type": "urn:gb-iish:event:unlock-notice:000059da:yurj:cb9y5o:1",
           "description": {
             "en-US": "Unlock notification",
             "zh-CN": "开锁通知",
@@ -378,14 +378,14 @@
           },
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:open-way:000059da:yurj:cb9y5o:1",
+              "type": "urn:gb-iish:property:open-way:000059da:yurj:cb9y5o:1",
               "repeat": [
                 1,
                 1
               ]
             },
             {
-              "type": "urn:gb-t-46456:property:cert-id:000059dc:yurj:cb9y5o:1",
+              "type": "urn:gb-iish:property:cert-id:000059dc:yurj:cb9y5o:1",
               "repeat": [
                 1,
                 1
@@ -395,7 +395,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:event:door-lock-alarm:000059db:yurj:cb9y5o:1",
+          "type": "urn:gb-iish:event:door-lock-alarm:000059db:yurj:cb9y5o:1",
           "description": {
             "en-US": "Door lock alarm",
             "zh-CN": "门锁报警",
@@ -403,7 +403,7 @@
           },
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:alarm-type:000059db:yurj:cb9y5o:1",
+              "type": "urn:gb-iish:property:alarm-type:000059db:yurj:cb9y5o:1",
               "repeat": [
                 1,
                 1

@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:smart-sofa:00004430:foil:lzxe:1",
+  "type": "urn:gb-iish:device:smart-sofa:00004430:foil:lzxe:1",
   "description": {
     "en-US": "Smart sofa",
     "zh-CN": "智能沙发",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:foil:lzxe:1",
+      "type": "urn:gb-iish:service:device-info:00000000:foil:lzxe:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:foil:lzxe:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:foil:lzxe:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:smart-sofa:00000902:foil:lzxe:1",
+      "type": "urn:gb-iish:service:smart-sofa:00000902:foil:lzxe:1",
       "description": {
         "en-US": "Smart sofa",
         "zh-CN": "智能沙发",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:00004395:foil:lzxe:1",
+          "type": "urn:gb-iish:property:operation-mode:00004395:foil:lzxe:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -100,7 +100,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:back-motor-control:0000426a:foil:lzxe:1",
+          "type": "urn:gb-iish:property:back-motor-control:0000426a:foil:lzxe:1",
           "description": {
             "en-US": "Back control",
             "zh-CN": "背部控制",
@@ -141,7 +141,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:back-angle:00004396:foil:lzxe:1",
+          "type": "urn:gb-iish:property:back-angle:00004396:foil:lzxe:1",
           "description": {
             "en-US": "Back angle",
             "zh-CN": "背部角度",
@@ -162,7 +162,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:massage-part:00004397:foil:lzxe:1",
+          "type": "urn:gb-iish:property:massage-part:00004397:foil:lzxe:1",
           "description": {
             "en-US": "Massage area",
             "zh-CN": "按摩部位",
@@ -195,7 +195,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:massage-strength:0000426f:foil:lzxe:1",
+          "type": "urn:gb-iish:property:massage-strength:0000426f:foil:lzxe:1",
           "description": {
             "en-US": "Massage intensity",
             "zh-CN": "按摩强度",
@@ -215,7 +215,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:heating-level:00004398:foil:lzxe:1",
+          "type": "urn:gb-iish:property:heating-level:00004398:foil:lzxe:1",
           "description": {
             "en-US": "Heating level",
             "zh-CN": "加热档位",
@@ -264,7 +264,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:wind-level:00004399:foil:lzxe:1",
+          "type": "urn:gb-iish:property:wind-level:00004399:foil:lzxe:1",
           "description": {
             "en-US": "Ventilation level",
             "zh-CN": "通风档位",
@@ -313,7 +313,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:wind-mode:0000439a:foil:lzxe:1",
+          "type": "urn:gb-iish:property:wind-mode:0000439a:foil:lzxe:1",
           "description": {
             "en-US": "Ventilation mode",
             "zh-CN": "通风模式",
@@ -346,7 +346,7 @@
         },
         {
           "iid": 9,
-          "type": "urn:gb-t-46456:property:air-bag-ctrl:0000439b:foil:lzxe:1",
+          "type": "urn:gb-iish:property:air-bag-ctrl:0000439b:foil:lzxe:1",
           "description": {
             "en-US": "Airbag control",
             "zh-CN": "气囊控制",
@@ -387,7 +387,7 @@
         },
         {
           "iid": 10,
-          "type": "urn:gb-t-46456:property:auto-lumbar-status:0000439d:foil:lzxe:1",
+          "type": "urn:gb-iish:property:auto-lumbar-status:0000439d:foil:lzxe:1",
           "description": {
             "en-US": "Adaptive lumbar support function",
             "zh-CN": "腰托自适应功能",
@@ -422,7 +422,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:return-home-position:00004395:foil:lzxe:1",
+          "type": "urn:gb-iish:action:return-home-position:00004395:foil:lzxe:1",
           "description": {
             "en-US": "Return to home position",
             "zh-CN": "回到初始位置",
@@ -433,7 +433,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:one-touch-deflate:00004396:foil:lzxe:1",
+          "type": "urn:gb-iish:action:one-touch-deflate:00004396:foil:lzxe:1",
           "description": {
             "en-US": "One-touch venting",
             "zh-CN": "一键放气",
@@ -447,7 +447,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:fault-alert:000008fe:foil:lzxe:1",
+      "type": "urn:gb-iish:service:fault-alert:000008fe:foil:lzxe:1",
       "description": {
         "en-US": "Faults and alerts",
         "zh-CN": "故障与提醒",
@@ -456,7 +456,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:0000439c:foil:lzxe:1",
+          "type": "urn:gb-iish:property:err-list:0000439c:foil:lzxe:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

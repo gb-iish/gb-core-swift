@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:wine-cooler:00003038:grbrg:swvf:1",
+  "type": "urn:gb-iish:device:wine-cooler:00003038:grbrg:swvf:1",
   "description": {
     "en-US": "Wine cooler",
     "zh-CN": "葡萄酒冷藏柜",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:grbrg:swvf:1",
+      "type": "urn:gb-iish:service:device-info:00000000:grbrg:swvf:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:grbrg:swvf:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:grbrg:swvf:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:wine-storage-compartment:00000104:grbrg:swvf:1",
+      "type": "urn:gb-iish:service:wine-storage-compartment:00000104:grbrg:swvf:1",
       "description": {
         "en-US": "Wine storage compartment",
         "zh-CN": "储酒间室",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:target-temperature:000013ed:grbrg:swvf:1",
+          "type": "urn:gb-iish:property:target-temperature:000013ed:grbrg:swvf:1",
           "description": {
             "en-US": "Wine compartment set temperature",
             "zh-CN": "储酒间室设置温度",
@@ -65,7 +65,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:current-temperature:000013ee:grbrg:swvf:1",
+          "type": "urn:gb-iish:property:current-temperature:000013ee:grbrg:swvf:1",
           "description": {
             "en-US": "Wine compartment current temperature",
             "zh-CN": "储酒间室当前温度",
@@ -90,7 +90,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:fault-alert:0000010c:grbrg:swvf:1",
+      "type": "urn:gb-iish:service:fault-alert:0000010c:grbrg:swvf:1",
       "description": {
         "en-US": "Faults and alerts",
         "zh-CN": "故障与提醒",
@@ -99,7 +99,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:000013f0:grbrg:swvf:1",
+          "type": "urn:gb-iish:property:err-list:000013f0:grbrg:swvf:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",
@@ -123,7 +123,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:chamber-type:000013ef:grbrg:swvf:1",
+          "type": "urn:gb-iish:property:chamber-type:000013ef:grbrg:swvf:1",
           "description": {
             "en-US": "Wine compartment type",
             "zh-CN": "储酒间室类型",
@@ -173,7 +173,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:door-open-overtime:000013ed:grbrg:swvf:1",
+          "type": "urn:gb-iish:event:door-open-overtime:000013ed:grbrg:swvf:1",
           "description": {
             "en-US": "Door-open timeout reminder",
             "zh-CN": "开门超时提醒",
@@ -181,7 +181,7 @@
           },
           "arguments": [
             {
-              "type": "urn:gb-t-46456:property:chamber-type:000013ef:grbrg:swvf:1",
+              "type": "urn:gb-iish:property:chamber-type:000013ef:grbrg:swvf:1",
               "repeat": [
                 1,
                 1

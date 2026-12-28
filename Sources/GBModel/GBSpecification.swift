@@ -42,7 +42,7 @@ public struct GBSpecification: Codable, Sendable {
         return try JSONDecoder().decode(GBSpecification.self, from: data)
     }
 
-    /// Resolves a definition URN such as `urn:gb-t-46456:property:on:00000065`
+    /// Resolves a definition URN such as `urn:gb-iish:property:on:00000065`
     /// without the template suffix.
     public func propertyDefinition(forTypeURN urn: String) -> GBPropertyDefinition? {
         let base = GBSpecification.stripSuffix(urn)
@@ -84,7 +84,7 @@ public struct GBSpecification: Codable, Sendable {
         // Templates append `:<vendor>:<model>:<version>` after the 8-hex code.
         let parts = urn.split(separator: ":").map(String.init)
         guard parts.count >= 6 else { return urn }
-        // urn:gb-t-46456:<kind>:<name>:<8hex>[:<vendor>:<model>:<version>]
+        // urn:gb-iish:<kind>:<name>:<8hex>[:<vendor>:<model>:<version>]
         return parts[0..<5].joined(separator: ":")
     }
 }

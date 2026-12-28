@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:smart-bed:00004330:gb:smart-bed:1",
+  "type": "urn:gb-iish:device:smart-bed:00004330:gb:smart-bed:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Smart bed",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:smart-bed:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:smart-bed:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:smart-bed:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:smart-bed:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:smart-bed:00000900:gb:smart-bed:1",
+      "type": "urn:gb-iish:service:smart-bed:00000900:gb:smart-bed:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:00004269:gb:smart-bed:1",
+          "type": "urn:gb-iish:property:operation-mode:00004269:gb:smart-bed:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -111,7 +111,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:back-motor-control:0000426a:gb:smart-bed:1",
+          "type": "urn:gb-iish:property:back-motor-control:0000426a:gb:smart-bed:1",
           "description": {
             "en-US": "Back control",
             "zh-CN": "背部控制",
@@ -153,7 +153,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:back-angle:0000426b:gb:smart-bed:1",
+          "type": "urn:gb-iish:property:back-angle:0000426b:gb:smart-bed:1",
           "description": {
             "en-US": "Back angle",
             "zh-CN": "背部角度",
@@ -175,7 +175,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:leg-motor-control:0000426c:gb:smart-bed:1",
+          "type": "urn:gb-iish:property:leg-motor-control:0000426c:gb:smart-bed:1",
           "description": {
             "en-US": "Leg control",
             "zh-CN": "腿部控制",
@@ -217,7 +217,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:leg-angle:0000426d:gb:smart-bed:1",
+          "type": "urn:gb-iish:property:leg-angle:0000426d:gb:smart-bed:1",
           "description": {
             "en-US": "Leg angle",
             "zh-CN": "腿部角度",
@@ -239,7 +239,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:waist-height:0000426e:gb:smart-bed:1",
+          "type": "urn:gb-iish:property:waist-height:0000426e:gb:smart-bed:1",
           "description": {
             "en-US": "Lumbar support height",
             "zh-CN": "腰部支撑高度",
@@ -261,7 +261,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:massage-strength:0000426f:gb:smart-bed:1",
+          "type": "urn:gb-iish:property:massage-strength:0000426f:gb:smart-bed:1",
           "description": {
             "en-US": "Massage intensity",
             "zh-CN": "按摩强度",
@@ -282,7 +282,7 @@
         },
         {
           "iid": 8,
-          "type": "urn:gb-t-46456:property:memory-position-id:00004273:gb:smart-bed:1",
+          "type": "urn:gb-iish:property:memory-position-id:00004273:gb:smart-bed:1",
           "description": {
             "en-US": "Memory position",
             "zh-CN": "记忆位置",
@@ -303,7 +303,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:stop:00000067:gb:smart-bed:1",
+          "type": "urn:gb-iish:action:stop:00000067:gb:smart-bed:1",
           "description": {
             "en-US": "Stop",
             "zh-CN": "停止",
@@ -315,7 +315,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:set-memory-position:00004269:gb:smart-bed:1",
+          "type": "urn:gb-iish:action:set-memory-position:00004269:gb:smart-bed:1",
           "description": {
             "en-US": "Save remembered position",
             "zh-CN": "保存记忆位置",
@@ -324,7 +324,7 @@
           "x-required": true,
           "in": [
             {
-              "type": "urn:gb-t-46456:property:memory-position-id:00004273:gb:smart-bed:1",
+              "type": "urn:gb-iish:property:memory-position-id:00004273:gb:smart-bed:1",
               "repeat": [
                 1,
                 1
@@ -335,7 +335,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:action:recall-memory-position:0000426a:gb:smart-bed:1",
+          "type": "urn:gb-iish:action:recall-memory-position:0000426a:gb:smart-bed:1",
           "description": {
             "en-US": "Recall memory position",
             "zh-CN": "调用记忆位置",
@@ -344,7 +344,7 @@
           "x-required": true,
           "in": [
             {
-              "type": "urn:gb-t-46456:property:memory-position-id:00004273:gb:smart-bed:1",
+              "type": "urn:gb-iish:property:memory-position-id:00004273:gb:smart-bed:1",
               "repeat": [
                 1,
                 1
@@ -359,7 +359,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:alarm-clock:00000901:gb:smart-bed:1",
+      "type": "urn:gb-iish:service:alarm-clock:00000901:gb:smart-bed:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -371,7 +371,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:alarm-on-off:00004271:gb:smart-bed:1",
+          "type": "urn:gb-iish:property:alarm-on-off:00004271:gb:smart-bed:1",
           "description": {
             "en-US": "Alarm clock switch",
             "zh-CN": "闹钟开关",
@@ -405,7 +405,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:alarm-time:00004272:gb:smart-bed:1",
+          "type": "urn:gb-iish:property:alarm-time:00004272:gb:smart-bed:1",
           "description": {
             "en-US": "Alarm time (hour:minute)",
             "zh-CN": "闹钟时间（时:分）",
@@ -427,7 +427,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:lighting:00000004:gb:smart-bed:1",
+      "type": "urn:gb-iish:service:lighting:00000004:gb:smart-bed:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -439,7 +439,7 @@
       "properties": [
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:night-light-on-off:0000190a:gb:smart-bed:1",
+          "type": "urn:gb-iish:property:night-light-on-off:0000190a:gb:smart-bed:1",
           "description": {
             "en-US": "Night light function",
             "zh-CN": "夜灯功能",
@@ -473,7 +473,7 @@
         },
         {
           "iid": 7,
-          "type": "urn:gb-t-46456:property:ambient-light-on-off:00004270:gb:smart-bed:1",
+          "type": "urn:gb-iish:property:ambient-light-on-off:00004270:gb:smart-bed:1",
           "description": {
             "en-US": "Ambient light switch",
             "zh-CN": "氛围灯开关",
@@ -512,7 +512,7 @@
     {
       "x-required": true,
       "iid": 5,
-      "type": "urn:gb-t-46456:service:fault-alert:000008fd:gb:smart-bed:1",
+      "type": "urn:gb-iish:service:fault-alert:000008fd:gb:smart-bed:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -524,7 +524,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00004274:gb:smart-bed:1",
+          "type": "urn:gb-iish:property:err-list:00004274:gb:smart-bed:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

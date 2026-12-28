@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:central-air-conditioner:00003232:gb:central-air-conditioner:1",
+  "type": "urn:gb-iish:device:central-air-conditioner:00003232:gb:central-air-conditioner:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Household central air conditioner",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:central-air-conditioner:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:central-air-conditioner:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:central-air-conditioner:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:central-air-conditioner:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:gb:central-air-conditioner:1",
+      "type": "urn:gb-iish:service:on-off:00000001:gb:central-air-conditioner:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gb:central-air-conditioner:1",
+          "type": "urn:gb-iish:property:on:00000065:gb:central-air-conditioner:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -92,7 +92,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:central-air-conditioner:00000204:gb:central-air-conditioner:1",
+      "type": "urn:gb-iish:service:central-air-conditioner:00000204:gb:central-air-conditioner:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -104,7 +104,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:00001d4d:gb:central-air-conditioner:1",
+          "type": "urn:gb-iish:property:operation-mode:00001d4d:gb:central-air-conditioner:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -162,7 +162,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:target-temperature:00001d4e:gb:central-air-conditioner:1",
+          "type": "urn:gb-iish:property:target-temperature:00001d4e:gb:central-air-conditioner:1",
           "description": {
             "en-US": "Set temperature",
             "zh-CN": "设置温度",
@@ -185,7 +185,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:sleep-mode:00001d54:gb:central-air-conditioner:1",
+          "type": "urn:gb-iish:property:sleep-mode:00001d54:gb:central-air-conditioner:1",
           "description": {
             "en-US": "Sleep mode",
             "zh-CN": "睡眠模式",
@@ -219,7 +219,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:eco-mode:00001d56:gb:central-air-conditioner:1",
+          "type": "urn:gb-iish:property:eco-mode:00001d56:gb:central-air-conditioner:1",
           "description": {
             "en-US": "ECO mode",
             "zh-CN": "ECO模式",
@@ -253,7 +253,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:rapid-mode:00001db1:gb:central-air-conditioner:1",
+          "type": "urn:gb-iish:property:rapid-mode:00001db1:gb:central-air-conditioner:1",
           "description": {
             "en-US": "High-power mode",
             "zh-CN": "强力模式",
@@ -287,7 +287,7 @@
         },
         {
           "iid": 6,
-          "type": "urn:gb-t-46456:property:auto-wind-status:00001d58:gb:central-air-conditioner:1",
+          "type": "urn:gb-iish:property:auto-wind-status:00001d58:gb:central-air-conditioner:1",
           "description": {
             "en-US": "Auto airflow switch",
             "zh-CN": "自动风开关",
@@ -326,7 +326,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:wind-speed:00000203:gb:central-air-conditioner:1",
+      "type": "urn:gb-iish:service:wind-speed:00000203:gb:central-air-conditioner:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -338,7 +338,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:wind-speed:00001d4f:gb:central-air-conditioner:1",
+          "type": "urn:gb-iish:property:wind-speed:00001d4f:gb:central-air-conditioner:1",
           "description": {
             "en-US": "Wind speed level",
             "zh-CN": "风速档位",
@@ -388,7 +388,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:wind-speed-value:00001d50:gb:central-air-conditioner:1",
+          "type": "urn:gb-iish:property:wind-speed-value:00001d50:gb:central-air-conditioner:1",
           "description": {
             "en-US": "Stepless airflow control",
             "zh-CN": "无级调风",
@@ -415,7 +415,7 @@
     {
       "x-required": true,
       "iid": 5,
-      "type": "urn:gb-t-46456:service:wind-direction:00000202:gb:central-air-conditioner:1",
+      "type": "urn:gb-iish:service:wind-direction:00000202:gb:central-air-conditioner:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -427,7 +427,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:wind-direction-vertical:00001d51:gb:central-air-conditioner:1",
+          "type": "urn:gb-iish:property:wind-direction-vertical:00001d51:gb:central-air-conditioner:1",
           "description": {
             "en-US": "Vertical swing",
             "zh-CN": "上下摆风",
@@ -501,7 +501,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:wind-direction-horizontal:00001d52:gb:central-air-conditioner:1",
+          "type": "urn:gb-iish:property:wind-direction-horizontal:00001d52:gb:central-air-conditioner:1",
           "description": {
             "en-US": "Horizontal swing",
             "zh-CN": "左右摆风",
@@ -580,7 +580,7 @@
     {
       "x-required": true,
       "iid": 6,
-      "type": "urn:gb-t-46456:service:fault-alert:00000213:gb:central-air-conditioner:1",
+      "type": "urn:gb-iish:service:fault-alert:00000213:gb:central-air-conditioner:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -592,7 +592,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00001db2:gb:central-air-conditioner:1",
+          "type": "urn:gb-iish:property:err-list:00001db2:gb:central-air-conditioner:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",

@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:dishwasher:00003138:gb:dishwasher:1",
+  "type": "urn:gb-iish:device:dishwasher:00003138:gb:dishwasher:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Dishwasher",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:dishwasher:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:dishwasher:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:dishwasher:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:dishwasher:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:gb:dishwasher:1",
+      "type": "urn:gb-iish:service:on-off:00000001:gb:dishwasher:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gb:dishwasher:1",
+          "type": "urn:gb-iish:property:on:00000065:gb:dishwasher:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -92,7 +92,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:dishwasher:00000107:gb:dishwasher:1",
+      "type": "urn:gb-iish:service:dishwasher:00000107:gb:dishwasher:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -104,7 +104,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:wash-prog:000017d5:gb:dishwasher:1",
+          "type": "urn:gb-iish:property:wash-prog:000017d5:gb:dishwasher:1",
           "description": {
             "en-US": "Wash program",
             "zh-CN": "洗涤程序",
@@ -226,7 +226,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:work-status:000017d6:gb:dishwasher:1",
+          "type": "urn:gb-iish:property:work-status:000017d6:gb:dishwasher:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -299,7 +299,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:remaining-time:000017d7:gb:dishwasher:1",
+          "type": "urn:gb-iish:property:remaining-time:000017d7:gb:dishwasher:1",
           "description": {
             "en-US": "Remaining run time",
             "zh-CN": "剩余运行时间",
@@ -320,7 +320,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:storage-time:000017db:gb:dishwasher:1",
+          "type": "urn:gb-iish:property:storage-time:000017db:gb:dishwasher:1",
           "description": {
             "en-US": "Set storage time",
             "zh-CN": "设置存储时间",
@@ -342,7 +342,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:door-lock-status:00001714:gb:dishwasher:1",
+          "type": "urn:gb-iish:property:door-lock-status:00001714:gb:dishwasher:1",
           "description": {
             "en-US": "Door lock status",
             "zh-CN": "门锁状态",
@@ -377,7 +377,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:start:00000065:gb:dishwasher:1",
+          "type": "urn:gb-iish:action:start:00000065:gb:dishwasher:1",
           "description": {
             "en-US": "Start",
             "zh-CN": "启动",
@@ -389,7 +389,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:pause:00000066:gb:dishwasher:1",
+          "type": "urn:gb-iish:action:pause:00000066:gb:dishwasher:1",
           "description": {
             "en-US": "Pause",
             "zh-CN": "暂停",
@@ -401,7 +401,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:action:stop:00000067:gb:dishwasher:1",
+          "type": "urn:gb-iish:action:stop:00000067:gb:dishwasher:1",
           "description": {
             "en-US": "Stop",
             "zh-CN": "停止",
@@ -415,7 +415,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:wash-finished:0000170d:gb:dishwasher:1",
+          "type": "urn:gb-iish:event:wash-finished:0000170d:gb:dishwasher:1",
           "description": {
             "en-US": "Wash complete",
             "zh-CN": "洗涤完成",
@@ -429,7 +429,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:consumables:00000108:gb:dishwasher:1",
+      "type": "urn:gb-iish:service:consumables:00000108:gb:dishwasher:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -441,7 +441,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:salt-lack-flag:000017d8:gb:dishwasher:1",
+          "type": "urn:gb-iish:property:salt-lack-flag:000017d8:gb:dishwasher:1",
           "description": {
             "en-US": "Water softener salt status",
             "zh-CN": "软水盐状态",
@@ -474,7 +474,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:brightener-lack-flag:000017d9:gb:dishwasher:1",
+          "type": "urn:gb-iish:property:brightener-lack-flag:000017d9:gb:dishwasher:1",
           "description": {
             "en-US": "Rinse aid status",
             "zh-CN": "漂洗剂状态",
@@ -507,7 +507,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:detergent-lack-flag:000017da:gb:dishwasher:1",
+          "type": "urn:gb-iish:property:detergent-lack-flag:000017da:gb:dishwasher:1",
           "description": {
             "en-US": "Dishwasher detergent status",
             "zh-CN": "洗碗液状态",
@@ -545,7 +545,7 @@
     {
       "x-required": true,
       "iid": 5,
-      "type": "urn:gb-t-46456:service:child-lock:00000002:gb:dishwasher:1",
+      "type": "urn:gb-iish:service:child-lock:00000002:gb:dishwasher:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -557,7 +557,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:child-lock-status:00000067:gb:dishwasher:1",
+          "type": "urn:gb-iish:property:child-lock-status:00000067:gb:dishwasher:1",
           "description": {
             "en-US": "Child lock",
             "zh-CN": "童锁",
@@ -596,7 +596,7 @@
     {
       "x-required": true,
       "iid": 6,
-      "type": "urn:gb-t-46456:service:remote-control:00000003:gb:dishwasher:1",
+      "type": "urn:gb-iish:service:remote-control:00000003:gb:dishwasher:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -608,7 +608,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:remote-control:00000066:gb:dishwasher:1",
+          "type": "urn:gb-iish:property:remote-control:00000066:gb:dishwasher:1",
           "description": {
             "en-US": "Remote control authorization",
             "zh-CN": "远程控制授权",

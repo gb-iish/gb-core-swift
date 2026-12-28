@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:smart-speaker:00006430:gb:smart-speaker:1",
+  "type": "urn:gb-iish:device:smart-speaker:00006430:gb:smart-speaker:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Smart speaker",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:smart-speaker:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:smart-speaker:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:smart-speaker:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:smart-speaker:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:playback-control:00001202:gb:smart-speaker:1",
+      "type": "urn:gb-iish:service:playback-control:00001202:gb:smart-speaker:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:play-status:00007b0d:gb:smart-speaker:1",
+          "type": "urn:gb-iish:property:play-status:00007b0d:gb:smart-speaker:1",
           "description": {
             "en-US": "Playback status",
             "zh-CN": "播放状态",
@@ -97,7 +97,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:previous:00007c39:gb:smart-speaker:1",
+          "type": "urn:gb-iish:action:previous:00007c39:gb:smart-speaker:1",
           "description": {
             "en-US": "Previous track",
             "zh-CN": "上一首",
@@ -109,7 +109,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:action:next:00007c3a:gb:smart-speaker:1",
+          "type": "urn:gb-iish:action:next:00007c3a:gb:smart-speaker:1",
           "description": {
             "en-US": "Next track",
             "zh-CN": "下一首",
@@ -125,7 +125,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:microphone:00001205:gb:smart-speaker:1",
+      "type": "urn:gb-iish:service:microphone:00001205:gb:smart-speaker:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -137,7 +137,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:microphone-status:00007c39:gb:smart-speaker:1",
+          "type": "urn:gb-iish:property:microphone-status:00007c39:gb:smart-speaker:1",
           "description": {
             "en-US": "Microphone switch",
             "zh-CN": "麦克风开关",
@@ -176,7 +176,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:speaker:0000000a:gb:smart-speaker:1",
+      "type": "urn:gb-iish:service:speaker:0000000a:gb:smart-speaker:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -188,7 +188,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:volume:0000006c:gb:smart-speaker:1",
+          "type": "urn:gb-iish:property:volume:0000006c:gb:smart-speaker:1",
           "description": {
             "en-US": "Volume",
             "zh-CN": "音量",

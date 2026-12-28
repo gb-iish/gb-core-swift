@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:electric-kettle:00003441:emsd:lt2x:1",
+  "type": "urn:gb-iish:device:electric-kettle:00003441:emsd:lt2x:1",
   "description": {
     "en-US": "Electric kettle (pot)",
     "zh-CN": "电水壶（瓶）",
@@ -8,7 +8,7 @@
   "services": [
     {
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:emsd:lt2x:1",
+      "type": "urn:gb-iish:service:device-info:00000000:emsd:lt2x:1",
       "description": {
         "en-US": "Product information",
         "zh-CN": "产品信息",
@@ -17,7 +17,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:emsd:lt2x:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:emsd:lt2x:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -34,7 +34,7 @@
     },
     {
       "iid": 2,
-      "type": "urn:gb-t-46456:service:electric-kettle:00000407:emsd:lt2x:1",
+      "type": "urn:gb-iish:service:electric-kettle:00000407:emsd:lt2x:1",
       "description": {
         "en-US": "Electric kettle (pot)",
         "zh-CN": "电水壶（瓶）",
@@ -43,7 +43,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:work-status:00002e1b:emsd:lt2x:1",
+          "type": "urn:gb-iish:property:work-status:00002e1b:emsd:lt2x:1",
           "description": {
             "en-US": "Work status",
             "zh-CN": "工作状态",
@@ -83,7 +83,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:water-temperature:00002070:emsd:lt2x:1",
+          "type": "urn:gb-iish:property:water-temperature:00002070:emsd:lt2x:1",
           "description": {
             "en-US": "Current water temperature",
             "zh-CN": "当前水温",
@@ -104,7 +104,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:heat-keeping-temperature:00002e19:emsd:lt2x:1",
+          "type": "urn:gb-iish:property:heat-keeping-temperature:00002e19:emsd:lt2x:1",
           "description": {
             "en-US": "Keep-warm temperature",
             "zh-CN": "保温温度",
@@ -126,7 +126,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:heat-keeping-status:00002e1a:emsd:lt2x:1",
+          "type": "urn:gb-iish:property:heat-keeping-status:00002e1a:emsd:lt2x:1",
           "description": {
             "en-US": "Keep-warm function",
             "zh-CN": "保温功能",
@@ -159,7 +159,7 @@
         },
         {
           "iid": 5,
-          "type": "urn:gb-t-46456:property:out-water-flow:00002e1c:emsd:lt2x:1",
+          "type": "urn:gb-iish:property:out-water-flow:00002e1c:emsd:lt2x:1",
           "description": {
             "en-US": "Water dispense volume",
             "zh-CN": "出水量",
@@ -182,7 +182,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:stop:00000067:emsd:lt2x:1",
+          "type": "urn:gb-iish:action:stop:00000067:emsd:lt2x:1",
           "description": {
             "en-US": "Stop",
             "zh-CN": "停止",
@@ -196,7 +196,7 @@
     },
     {
       "iid": 3,
-      "type": "urn:gb-t-46456:service:remote-control:00000003:emsd:lt2x:1",
+      "type": "urn:gb-iish:service:remote-control:00000003:emsd:lt2x:1",
       "description": {
         "en-US": "Remote control authorization",
         "zh-CN": "远程控制授权",
@@ -205,7 +205,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:remote-control:00000066:emsd:lt2x:1",
+          "type": "urn:gb-iish:property:remote-control:00000066:emsd:lt2x:1",
           "description": {
             "en-US": "Remote control authorization",
             "zh-CN": "远程控制授权",

@@ -1,5 +1,5 @@
 {
-  "type": "urn:gb-t-46456:device:fresh-air-ventilator:00003234:gb:fresh-air-ventilator:1",
+  "type": "urn:gb-iish:device:fresh-air-ventilator:00003234:gb:fresh-air-ventilator:1",
   "lifecycle": "released",
   "description": {
     "en-US": "Fresh air unit",
@@ -10,7 +10,7 @@
     {
       "x-required": true,
       "iid": 1,
-      "type": "urn:gb-t-46456:service:device-info:00000000:gb:fresh-air-ventilator:1",
+      "type": "urn:gb-iish:service:device-info:00000000:gb:fresh-air-ventilator:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -22,7 +22,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:firm-version:00000005:gb:fresh-air-ventilator:1",
+          "type": "urn:gb-iish:property:firm-version:00000005:gb:fresh-air-ventilator:1",
           "description": {
             "en-US": "Firmware version",
             "zh-CN": "固件版本号",
@@ -41,7 +41,7 @@
     {
       "x-required": true,
       "iid": 2,
-      "type": "urn:gb-t-46456:service:on-off:00000001:gb:fresh-air-ventilator:1",
+      "type": "urn:gb-iish:service:on-off:00000001:gb:fresh-air-ventilator:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -53,7 +53,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:on:00000065:gb:fresh-air-ventilator:1",
+          "type": "urn:gb-iish:property:on:00000065:gb:fresh-air-ventilator:1",
           "description": {
             "en-US": "On-off",
             "zh-CN": "开关",
@@ -92,7 +92,7 @@
     {
       "x-required": true,
       "iid": 3,
-      "type": "urn:gb-t-46456:service:fresh-air-ventilator:00000205:gb:fresh-air-ventilator:1",
+      "type": "urn:gb-iish:service:fresh-air-ventilator:00000205:gb:fresh-air-ventilator:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -104,7 +104,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:operation-mode:00001e15:gb:fresh-air-ventilator:1",
+          "type": "urn:gb-iish:property:operation-mode:00001e15:gb:fresh-air-ventilator:1",
           "description": {
             "en-US": "Function mode",
             "zh-CN": "功能模式",
@@ -170,7 +170,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:wind-speed:00001e19:gb:fresh-air-ventilator:1",
+          "type": "urn:gb-iish:property:wind-speed:00001e19:gb:fresh-air-ventilator:1",
           "description": {
             "en-US": "Wind speed level",
             "zh-CN": "风速档位",
@@ -223,7 +223,7 @@
       "events": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:event:filter-replace-reminder:00001e15:gb:fresh-air-ventilator:1",
+          "type": "urn:gb-iish:event:filter-replace-reminder:00001e15:gb:fresh-air-ventilator:1",
           "description": {
             "en-US": "Filter/filter cartridge replacement reminder",
             "zh-CN": "滤网/滤芯更换提醒",
@@ -234,7 +234,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:event:filter-clean-reminder:00001e16:gb:fresh-air-ventilator:1",
+          "type": "urn:gb-iish:event:filter-clean-reminder:00001e16:gb:fresh-air-ventilator:1",
           "description": {
             "en-US": "Filter/filter cartridge cleaning reminder",
             "zh-CN": "滤网/滤芯清洁提醒",
@@ -248,7 +248,7 @@
     {
       "x-required": true,
       "iid": 4,
-      "type": "urn:gb-t-46456:service:environment-data:00000006:gb:fresh-air-ventilator:1",
+      "type": "urn:gb-iish:service:environment-data:00000006:gb:fresh-air-ventilator:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -260,7 +260,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:indoor-pm2p5-value:00001e17:gb:fresh-air-ventilator:1",
+          "type": "urn:gb-iish:property:indoor-pm2p5-value:00001e17:gb:fresh-air-ventilator:1",
           "description": {
             "en-US": "Indoor PM2.5 concentration",
             "zh-CN": "室内PM2.5浓度",
@@ -281,7 +281,7 @@
         },
         {
           "iid": 2,
-          "type": "urn:gb-t-46456:property:co2-value:00001e18:gb:fresh-air-ventilator:1",
+          "type": "urn:gb-iish:property:co2-value:00001e18:gb:fresh-air-ventilator:1",
           "description": {
             "en-US": "Indoor CO2 concentration",
             "zh-CN": "室内CO2浓度",
@@ -302,7 +302,7 @@
         },
         {
           "iid": 3,
-          "type": "urn:gb-t-46456:property:current-temperature:00000068:gb:fresh-air-ventilator:1",
+          "type": "urn:gb-iish:property:current-temperature:00000068:gb:fresh-air-ventilator:1",
           "description": {
             "en-US": "Current temperature",
             "zh-CN": "当前温度",
@@ -324,7 +324,7 @@
         },
         {
           "iid": 4,
-          "type": "urn:gb-t-46456:property:current-humidity:00000069:gb:fresh-air-ventilator:1",
+          "type": "urn:gb-iish:property:current-humidity:00000069:gb:fresh-air-ventilator:1",
           "description": {
             "en-US": "Current humidity",
             "zh-CN": "当前湿度",
@@ -351,7 +351,7 @@
     {
       "x-required": true,
       "iid": 5,
-      "type": "urn:gb-t-46456:service:filter:0000000b:gb:fresh-air-ventilator:1",
+      "type": "urn:gb-iish:service:filter:0000000b:gb:fresh-air-ventilator:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -363,7 +363,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:filter-life-remained:0000183e:gb:fresh-air-ventilator:1",
+          "type": "urn:gb-iish:property:filter-life-remained:0000183e:gb:fresh-air-ventilator:1",
           "description": {
             "en-US": "Filter/filter cartridge remaining life",
             "zh-CN": "滤网/滤芯剩余寿命",
@@ -386,7 +386,7 @@
       "actions": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:action:filter-replace-reset:00001e15:gb:fresh-air-ventilator:1",
+          "type": "urn:gb-iish:action:filter-replace-reset:00001e15:gb:fresh-air-ventilator:1",
           "description": {
             "en-US": "Filter/filter cartridge replacement reset",
             "zh-CN": "滤网/滤芯更换复位",
@@ -402,7 +402,7 @@
     {
       "x-required": true,
       "iid": 6,
-      "type": "urn:gb-t-46456:service:humidification:00000206:gb:fresh-air-ventilator:1",
+      "type": "urn:gb-iish:service:humidification:00000206:gb:fresh-air-ventilator:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -414,7 +414,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:humidification-status:00001e16:gb:fresh-air-ventilator:1",
+          "type": "urn:gb-iish:property:humidification-status:00001e16:gb:fresh-air-ventilator:1",
           "description": {
             "en-US": "Humidify function",
             "zh-CN": "加湿功能",
@@ -453,7 +453,7 @@
     {
       "x-required": true,
       "iid": 7,
-      "type": "urn:gb-t-46456:service:fault-alert:00000214:gb:fresh-air-ventilator:1",
+      "type": "urn:gb-iish:service:fault-alert:00000214:gb:fresh-air-ventilator:1",
       "x-action-addable": false,
       "x-event-addable": false,
       "x-property-addable": false,
@@ -465,7 +465,7 @@
       "properties": [
         {
           "iid": 1,
-          "type": "urn:gb-t-46456:property:err-list:00001e1a:gb:fresh-air-ventilator:1",
+          "type": "urn:gb-iish:property:err-list:00001e1a:gb:fresh-air-ventilator:1",
           "description": {
             "en-US": "Fault list",
             "zh-CN": "故障列表",
