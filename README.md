@@ -48,7 +48,7 @@ Swift Package：
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/gb-iish/gb-core-swift.git", from: "0.8.0"),
+    .package(url: "https://github.com/gb-iish/gb-core-swift.git", from: "0.9.0"),
 ],
 targets: [
     .target(
@@ -66,7 +66,7 @@ XcodeGen：
 packages:
   GBDeviceCore:
     url: https://github.com/gb-iish/gb-core-swift.git
-    from: 0.8.0
+    from: 0.9.0
 
 targets:
   YourApp:
