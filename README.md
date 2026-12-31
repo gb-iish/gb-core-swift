@@ -1,4 +1,4 @@
-# gb-core-swift
+# iish-core-swift
 
 智能家居互联互通（GB/T 46456 第 1 部分：局域网接入要求）协议栈、物模型、配网二维码编解码与控制器协议引擎的 Swift 共享库，供 macOS 设备模拟器、macOS 调试器与 iPhone 调试器共同依赖。
 
@@ -9,9 +9,9 @@
 | `GBDeviceCoreKit` | 聚合库（`@_exported` 导出 `GBCodec` / `GBCrypto` / `GBModel` / `GBTransport` / `GBStack` / `GBPairing`），设备端应用与控制器应用都优先依赖它 |
 | `GBInspectorKit` | 控制器协议引擎：连接/关联/会话/业务/ACL 状态机、DNS-SD 浏览、本地模型解析、分层调试日志；依赖 `GBDeviceCoreKit` |
 
-设备端 App 仓库：[gb-device-simulator-for-mac](https://github.com/gb-iish/gb-device-simulator-for-mac)
+设备端 App 仓库：[iish-simulator-for-mac](https://github.com/gb-iish/iish-simulator-for-mac)
 
-控制器 App 仓库：[gb-device-inspector-for-mac](https://github.com/gb-iish/gb-device-inspector-for-mac)、[gb-device-inspector-for-iphone](https://github.com/gb-iish/gb-device-inspector-for-iphone)
+控制器 App 仓库：[iish-debugger-for-mac](https://github.com/gb-iish/iish-debugger-for-mac)、[iish-debugger-for-iphone](https://github.com/gb-iish/iish-debugger-for-iphone)
 
 ## 模块
 
@@ -48,13 +48,13 @@ Swift Package：
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/gb-iish/gb-core-swift.git", from: "0.9.0"),
+    .package(url: "https://github.com/gb-iish/iish-core-swift.git", from: "0.9.0"),
 ],
 targets: [
     .target(
         name: "YourTarget",
         dependencies: [
-            .product(name: "GBDeviceCoreKit", package: "gb-core-swift"),
+            .product(name: "GBDeviceCoreKit", package: "iish-core-swift"),
         ]
     ),
 ]
@@ -65,7 +65,7 @@ XcodeGen：
 ```yaml
 packages:
   GBDeviceCore:
-    url: https://github.com/gb-iish/gb-core-swift.git
+    url: https://github.com/gb-iish/iish-core-swift.git
     from: 0.9.0
 
 targets:

@@ -2,9 +2,9 @@
 
 本仓库提供 GB 智能家居互联互通（第 1 部分：局域网接入要求）的 Swift 共享实现，最低支持 macOS 14 与 iOS 17，供独立应用依赖：
 
-- 设备模拟器 `gb-device-simulator-for-mac`：依赖 `GBDeviceCoreKit`，使用 `GBStack` 的设备端服务与 `GBModel` 物模型。
-- macOS 设备调试器 `gb-device-inspector-for-mac`：依赖 `GBDeviceCoreKit` 与 `GBInspectorKit`，使用控制器状态机、DNS-SD 浏览、模型解析与日志工具。
-- iPhone 设备调试器 `gb-device-inspector-for-iphone`：依赖 `GBDeviceCoreKit` 与 `GBInspectorKit`，通过扫描模拟器二维码添加设备并复用同一控制器引擎。
+- 设备模拟器 `iish-simulator-for-mac`：依赖 `GBDeviceCoreKit`，使用 `GBStack` 的设备端服务与 `GBModel` 物模型。
+- macOS 设备调试器 `iish-debugger-for-mac`：依赖 `GBDeviceCoreKit` 与 `GBInspectorKit`，使用控制器状态机、DNS-SD 浏览、模型解析与日志工具。
+- iPhone 设备调试器 `iish-debugger-for-iphone`：依赖 `GBDeviceCoreKit` 与 `GBInspectorKit`，通过扫描模拟器二维码添加设备并复用同一控制器引擎。
 
 ## 分层结构
 

@@ -6,9 +6,9 @@
 
 本仓库是 GB 智能家居互联互通（第 1 部分：局域网接入要求）协议的 Swift 共享库，供独立 App 仓库依赖：
 
-- `gb-device-simulator-for-mac`：设备模拟器，只依赖 `GBDeviceCoreKit`。
-- `gb-device-inspector-for-mac`：macOS 设备调试器/控制器，依赖 `GBDeviceCoreKit` 与 `GBInspectorKit`。
-- `gb-device-inspector-for-iphone`：iPhone 设备调试器/控制器，扫码添加设备，依赖 `GBDeviceCoreKit` 与 `GBInspectorKit`。
+- `iish-simulator-for-mac`：设备模拟器，只依赖 `GBDeviceCoreKit`。
+- `iish-debugger-for-mac`：macOS 设备调试器/控制器，依赖 `GBDeviceCoreKit` 与 `GBInspectorKit`。
+- `iish-debugger-for-iphone`：iPhone 设备调试器/控制器，扫码添加设备，依赖 `GBDeviceCoreKit` 与 `GBInspectorKit`。
 
 本仓库只包含协议栈、物模型、配网二维码格式与控制器协议引擎，不包含 SwiftUI/AppKit/UIKit App 代码。
 
